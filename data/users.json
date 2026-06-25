@@ -1,0 +1,52 @@
+{
+  "patient1": {
+    "username": "patient1",
+    "password": "password123",
+    "role": "User",
+    "age": 30,
+    "gender": "female",
+    "allergies": "Penicillin",
+    "pre_existing": "Anxiety",
+    "location": "New York"
+  },
+  "analyst1": {
+    "username": "analyst1",
+    "password": "analyst123",
+    "role": "Analyst",
+    "age": 40,
+    "gender": "male",
+    "allergies": "None",
+    "pre_existing": "None",
+    "location": "Chicago"
+  },
+  "admin1": {
+    "username": "admin1",
+    "password": "admin123",
+    "role": "Admin",
+    "age": 35,
+    "gender": "male",
+    "allergies": "None",
+    "pre_existing": "None",
+    "location": "Houston"
+  },
+  "shivu": {
+    "username": "shivu",
+    "password": "1234",
+    "role": "User",
+    "age": 30,
+    "gender": "male",
+    "allergies": "None",
+    "pre_existing": "None",
+    "location": "New York"
+  },
+  "guru": {
+    "username": "guru",
+    "password": "1234",
+    "role": "Analyst",
+    "age": 30,
+    "gender": "male",
+    "allergies": "None",
+    "pre_existing": "None",
+    "location": "New York"
+  }
+}

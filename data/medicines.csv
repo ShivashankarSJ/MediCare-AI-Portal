@@ -1,0 +1,253 @@
+index,Drug_Name,Reason,Description
+1,Omeppril 50mg,Acne,Maintenance therapy. Helps regulate systemic functions. Take daily at the same time. Specifically formulated for managing Acne.
+2,Omeppril Plus,Acne,Combination therapy option for Acne. Helps enhance efficacy and manage symptoms of Acne.
+3,Metforstatin 50mg,Allergic Rhinitis,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Allergic Rhinitis.
+4,Metforstatin Plus,Allergic Rhinitis,Combination therapy option for Allergic Rhinitis. Helps enhance efficacy and manage symptoms of Allergic Rhinitis.
+5,Donezil 50mg,Alzheimer's Disease,Anticonvulsant or stabilizer. Helps prevent nerve overexcitation. Follow dosage schedule carefully. Specifically formulated for managing Alzheimer's Disease.
+6,Donezil Plus,Alzheimer's Disease,Combination therapy option for Alzheimer's Disease. Helps enhance efficacy and manage symptoms of Alzheimer's Disease.
+7,Metforpril 50mg,Anemia,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Anemia.
+8,Metforpril Plus,Anemia,Combination therapy option for Anemia. Helps enhance efficacy and manage symptoms of Anemia.
+9,Sertraline 50mg,Anxiety Disorders,Specialized treatment for Anxiety Disorders. ⏰ Take Sertraline same time daily
+10,Buspirone 10mg,Anxiety Disorders,"Specialized treatment for Anxiety Disorders. ⚠️ Alprazolam: Use sparingly, addiction risk"
+11,Alprazolam 0.25mg,Anxiety Disorders,Specialized treatment for Anxiety Disorders. 📊 Track anxiety episodes in journal
+12,🧘 Cognitive Behavioral Therapy,Anxiety Disorders,Specialized treatment for Anxiety Disorders. 🚫 Avoid alcohol with medications
+13,Atorstatin 50mg,Appendicitis,Maintenance therapy. Helps regulate systemic functions. Take daily at the same time. Specifically formulated for managing Appendicitis.
+14,Atorstatin Plus,Appendicitis,Combination therapy option for Appendicitis. Helps enhance efficacy and manage symptoms of Appendicitis.
+15,Albuterol (Rescue Inhaler),Asthma,Specialized treatment for Asthma. ⏰ Use controller inhaler even when feeling well
+16,Fluticasone (Controller) 110mcg,Asthma,Specialized treatment for Asthma. 📱 Use spacer device with inhaler for better delivery
+17,Montelukast 10mg,Asthma,Specialized treatment for Asthma. 🫁 Wait 1 minute between puffs
+18,Keep emergency inhaler with you ALWAYS,Asthma,Specialized treatment for Asthma. 👄 Rinse mouth after using steroid inhaler
+19,Dontrigine 50mg,Atherosclerosis,Anticonvulsant or stabilizer. Helps prevent nerve overexcitation. Follow dosage schedule carefully. Specifically formulated for managing Atherosclerosis.
+20,Dontrigine Plus,Atherosclerosis,Combination therapy option for Atherosclerosis. Helps enhance efficacy and manage symptoms of Atherosclerosis.
+21,Albuterol 50mg,Autism Spectrum Disorder (ASD),Maintenance therapy. Helps regulate systemic functions. Take daily at the same time. Specifically formulated for managing Autism Spectrum Disorder (ASD).
+22,Albuterol Plus,Autism Spectrum Disorder (ASD),Combination therapy option for Autism Spectrum Disorder (ASD). Helps enhance efficacy and manage symptoms of Autism Spectrum Disorder (ASD).
+23,Omepstatin 50mg,Bipolar Disorder,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Bipolar Disorder.
+24,Omepstatin Plus,Bipolar Disorder,Combination therapy option for Bipolar Disorder. Helps enhance efficacy and manage symptoms of Bipolar Disorder.
+25,Oncotrex 50mg,Bladder Cancer,Targeted therapy. Inhibits cancer cell growth by targeting specific proteins. Monitor blood counts regularly. Specifically formulated for managing Bladder Cancer.
+26,Oncotrex Plus,Bladder Cancer,Combination therapy option for Bladder Cancer. Helps enhance efficacy and manage symptoms of Bladder Cancer.
+27,Pembrolmab 50mg,Brain Tumor,Chemotherapy agent. Used under strict oncologist supervision. Common side effects include nausea and fatigue. Specifically formulated for managing Brain Tumor.
+28,Pembrolmab Plus,Brain Tumor,Combination therapy option for Brain Tumor. Helps enhance efficacy and manage symptoms of Brain Tumor.
+29,Cytaxstar 50mg,Breast Cancer,Immunotherapy formulation. Boosts body's natural defenses to fight cancer cells. Specifically formulated for managing Breast Cancer.
+30,Cytaxstar Plus,Breast Cancer,Combination therapy option for Breast Cancer. Helps enhance efficacy and manage symptoms of Breast Cancer.
+31,Albuterol inhaler,Bronchitis,Specialized treatment for Bronchitis. 💨 Use inhaler properly with spacer
+32,Prednisone 20mg,Bronchitis,Specialized treatment for Bronchitis. 💊 Take Prednisone with food in morning
+33,Dextromethorphan cough syrup,Bronchitis,Specialized treatment for Bronchitis. ⚠️ Do not stop Prednisone abruptly
+34,Use warm mist humidifier continuously,Bronchitis,Specialized treatment for Bronchitis. 💧 Keep humidifier clean to prevent mold
+35,Lisinterol 50mg,Cataracts,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Cataracts.
+36,Lisinterol Plus,Cataracts,Combination therapy option for Cataracts. Helps enhance efficacy and manage symptoms of Cataracts.
+37,Valpezil 50mg,Cerebral Palsy,Neurotransmitter regulator. Modulates brain activity to control symptoms. Do not stop abruptly. Specifically formulated for managing Cerebral Palsy.
+38,Valpezil Plus,Cerebral Palsy,Combination therapy option for Cerebral Palsy. Helps enhance efficacy and manage symptoms of Cerebral Palsy.
+39,Atormin 50mg,Chickenpox,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Chickenpox.
+40,Atormin Plus,Chickenpox,Combination therapy option for Chickenpox. Helps enhance efficacy and manage symptoms of Chickenpox.
+41,Metforpril 50mg,Cholecystitis,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Cholecystitis.
+42,Metforpril Plus,Cholecystitis,Combination therapy option for Cholecystitis. Helps enhance efficacy and manage symptoms of Cholecystitis.
+43,Cipromycin 50mg,Cholera,Antifungal agent. Targets fungal cell membrane. Apply or take as directed. Specifically formulated for managing Cholera.
+44,Cipromycin Plus,Cholera,Combination therapy option for Cholera. Helps enhance efficacy and manage symptoms of Cholera.
+45,Omepprazole 50mg,Chronic Kidney Disease,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Chronic Kidney Disease.
+46,Omepprazole Plus,Chronic Kidney Disease,Combination therapy option for Chronic Kidney Disease. Helps enhance efficacy and manage symptoms of Chronic Kidney Disease.
+47,Metformin 50mg,Chronic Obstructive Pulmonary Disease (COPD),Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Chronic Obstructive Pulmonary Disease (COPD).
+48,Metformin Plus,Chronic Obstructive Pulmonary Disease (COPD),Combination therapy option for Chronic Obstructive Pulmonary Disease (COPD). Helps enhance efficacy and manage symptoms of Chronic Obstructive Pulmonary Disease (COPD).
+49,Omeppril 50mg,Chronic Obstructive Pulmonary...,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Chronic Obstructive Pulmonary....
+50,Omeppril Plus,Chronic Obstructive Pulmonary...,Combination therapy option for Chronic Obstructive Pulmonary.... Helps enhance efficacy and manage symptoms of Chronic Obstructive Pulmonary....
+51,Omeppril 50mg,Cirrhosis,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Cirrhosis.
+52,Omeppril Plus,Cirrhosis,Combination therapy option for Cirrhosis. Helps enhance efficacy and manage symptoms of Cirrhosis.
+53,Imbrustar 50mg,Colorectal Cancer,Targeted therapy. Inhibits cancer cell growth by targeting specific proteins. Monitor blood counts regularly. Specifically formulated for managing Colorectal Cancer.
+54,Imbrustar Plus,Colorectal Cancer,Combination therapy option for Colorectal Cancer. Helps enhance efficacy and manage symptoms of Colorectal Cancer.
+55,Acetaminophen 500mg,Common Cold,Specialized treatment for Common Cold. ⏰ Take decongestants for max 7 days only
+56,Pseudoephedrine 30mg,Common Cold,Specialized treatment for Common Cold. 💧 Increase fluid intake significantly
+57,Vitamin C 1000mg,Common Cold,Specialized treatment for Common Cold. 🌡️ Alternate Acetaminophen/Ibuprofen if needed
+58,🍯 Honey with warm lemon water,Common Cold,Specialized treatment for Common Cold. 🍯 Honey is natural cough suppressant
+59,Atorprazole 50mg,Conjunctivitis (Pink Eye),Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Conjunctivitis (Pink Eye).
+60,Atorprazole Plus,Conjunctivitis (Pink Eye),Combination therapy option for Conjunctivitis (Pink Eye). Helps enhance efficacy and manage symptoms of Conjunctivitis (Pink Eye).
+61,Albupril 50mg,Coronary Artery Disease,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Coronary Artery Disease.
+62,Albupril Plus,Coronary Artery Disease,Combination therapy option for Coronary Artery Disease. Helps enhance efficacy and manage symptoms of Coronary Artery Disease.
+63,Lisinstatin 50mg,Crohn's Disease,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Crohn's Disease.
+64,Lisinstatin Plus,Crohn's Disease,Combination therapy option for Crohn's Disease. Helps enhance efficacy and manage symptoms of Crohn's Disease.
+65,Albumin 50mg,Cystic Fibrosis,Maintenance therapy. Helps regulate systemic functions. Take daily at the same time. Specifically formulated for managing Cystic Fibrosis.
+66,Albumin Plus,Cystic Fibrosis,Combination therapy option for Cystic Fibrosis. Helps enhance efficacy and manage symptoms of Cystic Fibrosis.
+67,Doneproate 50mg,Dementia,Cognitive support agent. Helps slow progression of cognitive decline. Specifically formulated for managing Dementia.
+68,Doneproate Plus,Dementia,Combination therapy option for Dementia. Helps enhance efficacy and manage symptoms of Dementia.
+69,Atorstatin 50mg,Dengue Fever,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Dengue Fever.
+70,Atorstatin Plus,Dengue Fever,Combination therapy option for Dengue Fever. Helps enhance efficacy and manage symptoms of Dengue Fever.
+71,Sertraline (Zoloft) 50mg,Depression,Specialized treatment for Depression. ⏰ Take at same time daily
+72,Fluoxetine (Prozac) 20mg,Depression,Specialized treatment for Depression. ⚠️ May take 4-6 weeks to feel full effect
+73,🧠 Cognitive Behavioral Therapy (CBT),Depression,Specialized treatment for Depression. 🚫 NEVER stop suddenly - taper under doctor supervision
+74,🏃 Exercise prescription,Depression,Specialized treatment for Depression. 📊 Keep mood journal to track progress
+75,Metformin 500mg,Diabetes,Specialized treatment for Diabetes. 🍽️ Take Metformin with food to reduce stomach upset
+76,Insulin (if prescribed),Diabetes,Specialized treatment for Diabetes. 💉 Rotate insulin injection sites to prevent lumps
+77,📊 Blood glucose test strips,Diabetes,"Specialized treatment for Diabetes. ❄️ Store insulin in refrigerator, not freezer"
+78,🍬 Glucose tablets,Diabetes,Specialized treatment for Diabetes. 📊 Test blood sugar: Fasting and 2 hours after meals
+79,Metforstatin 50mg,Diverticulitis,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Diverticulitis.
+80,Metforstatin Plus,Diverticulitis,Combination therapy option for Diverticulitis. Helps enhance efficacy and manage symptoms of Diverticulitis.
+81,Lisinstatin 50mg,Down Syndrome,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Down Syndrome.
+82,Lisinstatin Plus,Down Syndrome,Combination therapy option for Down Syndrome. Helps enhance efficacy and manage symptoms of Down Syndrome.
+83,Omeppril 50mg,Eating Disorders (Anorexia,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Eating Disorders (Anorexia.
+84,Omeppril Plus,Eating Disorders (Anorexia,Combination therapy option for Eating Disorders (Anorexia. Helps enhance efficacy and manage symptoms of Eating Disorders (Anorexia.
+85,Azithmycin 50mg,Ebola Virus,Antibiotic formulation. Inhibits bacterial cell wall synthesis. Complete the full course of treatment. Specifically formulated for managing Ebola Virus.
+86,Azithmycin Plus,Ebola Virus,Combination therapy option for Ebola Virus. Helps enhance efficacy and manage symptoms of Ebola Virus.
+87,Metforterol 50mg,Eczema,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Eczema.
+88,Metforterol Plus,Eczema,Combination therapy option for Eczema. Helps enhance efficacy and manage symptoms of Eczema.
+89,Lisinmin 50mg,Endometriosis,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Endometriosis.
+90,Lisinmin Plus,Endometriosis,Combination therapy option for Endometriosis. Helps enhance efficacy and manage symptoms of Endometriosis.
+91,Valpopa 50mg,Epilepsy,Cognitive support agent. Helps slow progression of cognitive decline. Specifically formulated for managing Epilepsy.
+92,Valpopa Plus,Epilepsy,Combination therapy option for Epilepsy. Helps enhance efficacy and manage symptoms of Epilepsy.
+93,Pembroltrex 50mg,Esophageal Cancer,Chemotherapy agent. Used under strict oncologist supervision. Common side effects include nausea and fatigue. Specifically formulated for managing Esophageal Cancer.
+94,Pembroltrex Plus,Esophageal Cancer,Combination therapy option for Esophageal Cancer. Helps enhance efficacy and manage symptoms of Esophageal Cancer.
+95,Naproprofen 50mg,Fibromyalgia,NSAID formulation. Targets inflammatory pathways. Do not exceed recommended dosage. Specifically formulated for managing Fibromyalgia.
+96,Naproprofen Plus,Fibromyalgia,Combination therapy option for Fibromyalgia. Helps enhance efficacy and manage symptoms of Fibromyalgia.
+97,Metforterol 50mg,Gastroenteritis,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Gastroenteritis.
+98,Metforterol Plus,Gastroenteritis,Combination therapy option for Gastroenteritis. Helps enhance efficacy and manage symptoms of Gastroenteritis.
+99,Metforterol 50mg,Glaucoma,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Glaucoma.
+100,Metforterol Plus,Glaucoma,Combination therapy option for Glaucoma. Helps enhance efficacy and manage symptoms of Glaucoma.
+101,Naproprofen 50mg,Gout,Analgesic and anti-inflammatory. Relieves acute pain and reduces swelling. Take with food to avoid stomach upset. Specifically formulated for managing Gout.
+102,Naproprofen Plus,Gout,Combination therapy option for Gout. Helps enhance efficacy and manage symptoms of Gout.
+103,Albuprazole 50mg,HIV/AIDS,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing HIV/AIDS.
+104,Albuprazole Plus,HIV/AIDS,Combination therapy option for HIV/AIDS. Helps enhance efficacy and manage symptoms of HIV/AIDS.
+105,Atorstatin 50mg,Hemophilia,Maintenance therapy. Helps regulate systemic functions. Take daily at the same time. Specifically formulated for managing Hemophilia.
+106,Atorstatin Plus,Hemophilia,Combination therapy option for Hemophilia. Helps enhance efficacy and manage symptoms of Hemophilia.
+107,Atorprazole 50mg,Hemorrhoids,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Hemorrhoids.
+108,Atorprazole Plus,Hemorrhoids,Combination therapy option for Hemorrhoids. Helps enhance efficacy and manage symptoms of Hemorrhoids.
+109,Acycmycin 50mg,Hepatitis,Antiviral medication. Retards viral replication. Take with plenty of fluids. Specifically formulated for managing Hepatitis.
+110,Acycmycin Plus,Hepatitis,Combination therapy option for Hepatitis. Helps enhance efficacy and manage symptoms of Hepatitis.
+111,Cipromycin 50mg,Hepatitis B,Antibiotic formulation. Inhibits bacterial cell wall synthesis. Complete the full course of treatment. Specifically formulated for managing Hepatitis B.
+112,Cipromycin Plus,Hepatitis B,Combination therapy option for Hepatitis B. Helps enhance efficacy and manage symptoms of Hepatitis B.
+113,Lisinterol 50mg,Hyperglycemia,Maintenance therapy. Helps regulate systemic functions. Take daily at the same time. Specifically formulated for managing Hyperglycemia.
+114,Lisinterol Plus,Hyperglycemia,Combination therapy option for Hyperglycemia. Helps enhance efficacy and manage symptoms of Hyperglycemia.
+115,Lisinopril 10mg,Hypertension,Specialized treatment for Hypertension. ⏰ Take at the same time daily
+116,Amlodipine 5mg,Hypertension,Specialized treatment for Hypertension. 🚫 NEVER skip doses or stop suddenly
+117,Losartan 50mg,Hypertension,"Specialized treatment for Hypertension. 📊 Monitor BP daily - same time, same arm"
+118,🧂 Low sodium diet (<1500mg/day),Hypertension,"Specialized treatment for Hypertension. 💊 Swallow whole, do not crush or chew"
+119,Albuterol 50mg,Hypertensive Heart Disease,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Hypertensive Heart Disease.
+120,Albuterol Plus,Hypertensive Heart Disease,Combination therapy option for Hypertensive Heart Disease. Helps enhance efficacy and manage symptoms of Hypertensive Heart Disease.
+121,Atorpril 50mg,Hyperthyroidism,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Hyperthyroidism.
+122,Atorpril Plus,Hyperthyroidism,Combination therapy option for Hyperthyroidism. Helps enhance efficacy and manage symptoms of Hyperthyroidism.
+123,Albumin 50mg,Hypoglycemia,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Hypoglycemia.
+124,Albumin Plus,Hypoglycemia,Combination therapy option for Hypoglycemia. Helps enhance efficacy and manage symptoms of Hypoglycemia.
+125,Metforpril 50mg,Hypothyroidism,Maintenance therapy. Helps regulate systemic functions. Take daily at the same time. Specifically formulated for managing Hypothyroidism.
+126,Metforpril Plus,Hypothyroidism,Combination therapy option for Hypothyroidism. Helps enhance efficacy and manage symptoms of Hypothyroidism.
+127,Oseltamivir (Tamiflu) 75mg,Influenza,Specialized treatment for Influenza. ⏰ Take Tamiflu within 48 hours of symptom onset
+128,Acetaminophen 500mg,Influenza,Specialized treatment for Influenza. 🍽️ Can be taken with or without food
+129,Ibuprofen 400mg,Influenza,Specialized treatment for Influenza. ⚠️ Complete the full 5-day course even if feeling better
+130,Plenty of fluids,Influenza,Specialized treatment for Influenza. ⏰ Take Tamiflu within 48 hours of symptom onset
+131,Pembrolstar 50mg,Kidney Cancer,Immunotherapy formulation. Boosts body's natural defenses to fight cancer cells. Specifically formulated for managing Kidney Cancer.
+132,Pembrolstar Plus,Kidney Cancer,Combination therapy option for Kidney Cancer. Helps enhance efficacy and manage symptoms of Kidney Cancer.
+133,Atorprazole 50mg,Kidney Disease,Maintenance therapy. Helps regulate systemic functions. Take daily at the same time. Specifically formulated for managing Kidney Disease.
+134,Atorprazole Plus,Kidney Disease,Combination therapy option for Kidney Disease. Helps enhance efficacy and manage symptoms of Kidney Disease.
+135,Albuterol 50mg,Klinefelter Syndrome,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Klinefelter Syndrome.
+136,Albuterol Plus,Klinefelter Syndrome,Combination therapy option for Klinefelter Syndrome. Helps enhance efficacy and manage symptoms of Klinefelter Syndrome.
+137,Pembrolnib 50mg,Liver Cancer,Chemotherapy agent. Used under strict oncologist supervision. Common side effects include nausea and fatigue. Specifically formulated for managing Liver Cancer.
+138,Pembrolnib Plus,Liver Cancer,Combination therapy option for Liver Cancer. Helps enhance efficacy and manage symptoms of Liver Cancer.
+139,Lisinterol 50mg,Liver Disease,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Liver Disease.
+140,Lisinterol Plus,Liver Disease,Combination therapy option for Liver Disease. Helps enhance efficacy and manage symptoms of Liver Disease.
+141,Pembrolcin 50mg,Lung Cancer,Chemotherapy agent. Used under strict oncologist supervision. Common side effects include nausea and fatigue. Specifically formulated for managing Lung Cancer.
+142,Pembrolcin Plus,Lung Cancer,Combination therapy option for Lung Cancer. Helps enhance efficacy and manage symptoms of Lung Cancer.
+143,Atorprazole 50mg,Lyme Disease,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Lyme Disease.
+144,Atorprazole Plus,Lyme Disease,Combination therapy option for Lyme Disease. Helps enhance efficacy and manage symptoms of Lyme Disease.
+145,Pembrolmab 50mg,Lymphoma,Chemotherapy agent. Used under strict oncologist supervision. Common side effects include nausea and fatigue. Specifically formulated for managing Lymphoma.
+146,Pembrolmab Plus,Lymphoma,Combination therapy option for Lymphoma. Helps enhance efficacy and manage symptoms of Lymphoma.
+147,Clarivir 50mg,Malaria,Antiviral medication. Retards viral replication. Take with plenty of fluids. Specifically formulated for managing Malaria.
+148,Clarivir Plus,Malaria,Combination therapy option for Malaria. Helps enhance efficacy and manage symptoms of Malaria.
+149,Albumin 50mg,Marfan Syndrome,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Marfan Syndrome.
+150,Albumin Plus,Marfan Syndrome,Combination therapy option for Marfan Syndrome. Helps enhance efficacy and manage symptoms of Marfan Syndrome.
+151,Clarifloxacin 50mg,Measles,Antiviral medication. Retards viral replication. Take with plenty of fluids. Specifically formulated for managing Measles.
+152,Clarifloxacin Plus,Measles,Combination therapy option for Measles. Helps enhance efficacy and manage symptoms of Measles.
+153,Doxorcin 50mg,Melanoma,Targeted therapy. Inhibits cancer cell growth by targeting specific proteins. Monitor blood counts regularly. Specifically formulated for managing Melanoma.
+154,Doxorcin Plus,Melanoma,Combination therapy option for Melanoma. Helps enhance efficacy and manage symptoms of Melanoma.
+155,Napropentin 50mg,Migraine,Analgesic and anti-inflammatory. Relieves acute pain and reduces swelling. Take with food to avoid stomach upset. Specifically formulated for managing Migraine.
+156,Napropentin Plus,Migraine,Combination therapy option for Migraine. Helps enhance efficacy and manage symptoms of Migraine.
+157,Lamotrigine 50mg,Multiple Sclerosis,Neurotransmitter regulator. Modulates brain activity to control symptoms. Do not stop abruptly. Specifically formulated for managing Multiple Sclerosis.
+158,Lamotrigine Plus,Multiple Sclerosis,Combination therapy option for Multiple Sclerosis. Helps enhance efficacy and manage symptoms of Multiple Sclerosis.
+159,Omepstatin 50mg,Mumps,Maintenance therapy. Helps regulate systemic functions. Take daily at the same time. Specifically formulated for managing Mumps.
+160,Omepstatin Plus,Mumps,Combination therapy option for Mumps. Helps enhance efficacy and manage symptoms of Mumps.
+161,Levodtrigine 50mg,Muscular Dystrophy,Neurotransmitter regulator. Modulates brain activity to control symptoms. Do not stop abruptly. Specifically formulated for managing Muscular Dystrophy.
+162,Levodtrigine Plus,Muscular Dystrophy,Combination therapy option for Muscular Dystrophy. Helps enhance efficacy and manage symptoms of Muscular Dystrophy.
+163,Lisinmin 50mg,Myocardial Infarction (Heart...,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Myocardial Infarction (Heart....
+164,Lisinmin Plus,Myocardial Infarction (Heart...,Combination therapy option for Myocardial Infarction (Heart.... Helps enhance efficacy and manage symptoms of Myocardial Infarction (Heart....
+165,Metforpril 50mg,Obsessive-Compulsive Disorde...,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Obsessive-Compulsive Disorde....
+166,Metforpril Plus,Obsessive-Compulsive Disorde...,Combination therapy option for Obsessive-Compulsive Disorde.... Helps enhance efficacy and manage symptoms of Obsessive-Compulsive Disorde....
+167,Celetriptan 50mg,Osteoarthritis,Analgesic and anti-inflammatory. Relieves acute pain and reduces swelling. Take with food to avoid stomach upset. Specifically formulated for managing Osteoarthritis.
+168,Celetriptan Plus,Osteoarthritis,Combination therapy option for Osteoarthritis. Helps enhance efficacy and manage symptoms of Osteoarthritis.
+169,Metformin 50mg,Osteomyelitis,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Osteomyelitis.
+170,Metformin Plus,Osteomyelitis,Combination therapy option for Osteomyelitis. Helps enhance efficacy and manage symptoms of Osteomyelitis.
+171,Albuterol 50mg,Osteoporosis,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Osteoporosis.
+172,Albuterol Plus,Osteoporosis,Combination therapy option for Osteoporosis. Helps enhance efficacy and manage symptoms of Osteoporosis.
+173,Clarivir 50mg,Otitis Media (Ear Infection),Antibiotic formulation. Inhibits bacterial cell wall synthesis. Complete the full course of treatment. Specifically formulated for managing Otitis Media (Ear Infection).
+174,Clarivir Plus,Otitis Media (Ear Infection),Combination therapy option for Otitis Media (Ear Infection). Helps enhance efficacy and manage symptoms of Otitis Media (Ear Infection).
+175,Imbrutrex 50mg,Ovarian Cancer,Immunotherapy formulation. Boosts body's natural defenses to fight cancer cells. Specifically formulated for managing Ovarian Cancer.
+176,Imbrutrex Plus,Ovarian Cancer,Combination therapy option for Ovarian Cancer. Helps enhance efficacy and manage symptoms of Ovarian Cancer.
+177,Pembrolmab 50mg,Pancreatic Cancer,Chemotherapy agent. Used under strict oncologist supervision. Common side effects include nausea and fatigue. Specifically formulated for managing Pancreatic Cancer.
+178,Pembrolmab Plus,Pancreatic Cancer,Combination therapy option for Pancreatic Cancer. Helps enhance efficacy and manage symptoms of Pancreatic Cancer.
+179,Omepmin 50mg,Pancreatitis,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Pancreatitis.
+180,Omepmin Plus,Pancreatitis,Combination therapy option for Pancreatitis. Helps enhance efficacy and manage symptoms of Pancreatitis.
+181,Doneproate 50mg,Parkinson's Disease,Cognitive support agent. Helps slow progression of cognitive decline. Specifically formulated for managing Parkinson's Disease.
+182,Doneproate Plus,Parkinson's Disease,Combination therapy option for Parkinson's Disease. Helps enhance efficacy and manage symptoms of Parkinson's Disease.
+183,Azithfloxacin 50mg,Pneumocystis Pneumonia (PCP),Antifungal agent. Targets fungal cell membrane. Apply or take as directed. Specifically formulated for managing Pneumocystis Pneumonia (PCP).
+184,Azithfloxacin Plus,Pneumocystis Pneumonia (PCP),Combination therapy option for Pneumocystis Pneumonia (PCP). Helps enhance efficacy and manage symptoms of Pneumocystis Pneumonia (PCP).
+185,Amoxicillin 500mg,Pneumonia,Specialized treatment for Pneumonia. ⏰ Complete FULL antibiotic course
+186,Azithromycin 500mg,Pneumonia,Specialized treatment for Pneumonia. 🍽️ Take with food if stomach upset
+187,Acetaminophen for fever and pain,Pneumonia,Specialized treatment for Pneumonia. 💧 Drink extra fluids with antibiotics
+188,Oxygen therapy if O2 saturation <92%,Pneumonia,Specialized treatment for Pneumonia. ⚠️ Do not stop early even if feeling better
+189,Atorpril 50mg,Pneumothorax,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Pneumothorax.
+190,Atorpril Plus,Pneumothorax,Combination therapy option for Pneumothorax. Helps enhance efficacy and manage symptoms of Pneumothorax.
+191,Amoxizole 50mg,Polio,Antifungal agent. Targets fungal cell membrane. Apply or take as directed. Specifically formulated for managing Polio.
+192,Amoxizole Plus,Polio,Combination therapy option for Polio. Helps enhance efficacy and manage symptoms of Polio.
+193,Lisinterol 50mg,Polycystic Ovary Syndrome (PCOS),Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Polycystic Ovary Syndrome (PCOS).
+194,Lisinterol Plus,Polycystic Ovary Syndrome (PCOS),Combination therapy option for Polycystic Ovary Syndrome (PCOS). Helps enhance efficacy and manage symptoms of Polycystic Ovary Syndrome (PCOS).
+195,Albupril 50mg,Prader-Willi Syndrome,Maintenance therapy. Helps regulate systemic functions. Take daily at the same time. Specifically formulated for managing Prader-Willi Syndrome.
+196,Albupril Plus,Prader-Willi Syndrome,Combination therapy option for Prader-Willi Syndrome. Helps enhance efficacy and manage symptoms of Prader-Willi Syndrome.
+197,Cytaxcin 50mg,Prostate Cancer,Chemotherapy agent. Used under strict oncologist supervision. Common side effects include nausea and fatigue. Specifically formulated for managing Prostate Cancer.
+198,Cytaxcin Plus,Prostate Cancer,Combination therapy option for Prostate Cancer. Helps enhance efficacy and manage symptoms of Prostate Cancer.
+199,Lisinstatin 50mg,Psoriasis,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Psoriasis.
+200,Lisinstatin Plus,Psoriasis,Combination therapy option for Psoriasis. Helps enhance efficacy and manage symptoms of Psoriasis.
+201,Omepmin 50mg,Rabies,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Rabies.
+202,Omepmin Plus,Rabies,Combination therapy option for Rabies. Helps enhance efficacy and manage symptoms of Rabies.
+203,Sumatpentin 50mg,Rheumatoid Arthritis,NSAID formulation. Targets inflammatory pathways. Do not exceed recommended dosage. Specifically formulated for managing Rheumatoid Arthritis.
+204,Sumatpentin Plus,Rheumatoid Arthritis,Combination therapy option for Rheumatoid Arthritis. Helps enhance efficacy and manage symptoms of Rheumatoid Arthritis.
+205,Albumin 50mg,Rubella,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Rubella.
+206,Albumin Plus,Rubella,Combination therapy option for Rubella. Helps enhance efficacy and manage symptoms of Rubella.
+207,Atorprazole 50mg,Schizophrenia,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Schizophrenia.
+208,Atorprazole Plus,Schizophrenia,Combination therapy option for Schizophrenia. Helps enhance efficacy and manage symptoms of Schizophrenia.
+209,Atorprazole 50mg,Scoliosis,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Scoliosis.
+210,Atorprazole Plus,Scoliosis,Combination therapy option for Scoliosis. Helps enhance efficacy and manage symptoms of Scoliosis.
+211,Acyczole 50mg,Sepsis,Antibiotic formulation. Inhibits bacterial cell wall synthesis. Complete the full course of treatment. Specifically formulated for managing Sepsis.
+212,Acyczole Plus,Sepsis,Combination therapy option for Sepsis. Helps enhance efficacy and manage symptoms of Sepsis.
+213,Metforterol 50mg,Sickle Cell Anemia,Maintenance therapy. Helps regulate systemic functions. Take daily at the same time. Specifically formulated for managing Sickle Cell Anemia.
+214,Metforterol Plus,Sickle Cell Anemia,Combination therapy option for Sickle Cell Anemia. Helps enhance efficacy and manage symptoms of Sickle Cell Anemia.
+215,Lisinmin 50mg,Sinusitis,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Sinusitis.
+216,Lisinmin Plus,Sinusitis,Combination therapy option for Sinusitis. Helps enhance efficacy and manage symptoms of Sinusitis.
+217,Albuprazole 50mg,Sleep Apnea,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Sleep Apnea.
+218,Albuprazole Plus,Sleep Apnea,Combination therapy option for Sleep Apnea. Helps enhance efficacy and manage symptoms of Sleep Apnea.
+219,Lisinterol 50mg,Spina Bifida,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Spina Bifida.
+220,Lisinterol Plus,Spina Bifida,Combination therapy option for Spina Bifida. Helps enhance efficacy and manage symptoms of Spina Bifida.
+221,🚨 EMERGENCY,Stroke,Specialized treatment for Stroke. ⚠️ TIME = BRAIN: Every minute matters
+222,Aspirin 325mg,Stroke,Specialized treatment for Stroke. 🚑 Do NOT drive to hospital - call ambulance
+223,tPA (tissue plasminogen activator),Stroke,"Specialized treatment for Stroke. 💊 Aspirin - chew, do not swallow whole"
+224,Blood pressure medications,Stroke,Specialized treatment for Stroke. ⏱️ Note exact time symptoms started
+225,Lisinmin 50mg,Systemic Lupus Erythematosus...,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Systemic Lupus Erythematosus....
+226,Lisinmin Plus,Systemic Lupus Erythematosus...,Combination therapy option for Systemic Lupus Erythematosus.... Helps enhance efficacy and manage symptoms of Systemic Lupus Erythematosus....
+227,Cytaxnib 50mg,Testicular Cancer,Chemotherapy agent. Used under strict oncologist supervision. Common side effects include nausea and fatigue. Specifically formulated for managing Testicular Cancer.
+228,Cytaxnib Plus,Testicular Cancer,Combination therapy option for Testicular Cancer. Helps enhance efficacy and manage symptoms of Testicular Cancer.
+229,Azithfloxacin 50mg,Tetanus,Antiviral medication. Retards viral replication. Take with plenty of fluids. Specifically formulated for managing Tetanus.
+230,Azithfloxacin Plus,Tetanus,Combination therapy option for Tetanus. Helps enhance efficacy and manage symptoms of Tetanus.
+231,Doxortrex 50mg,Thyroid Cancer,Chemotherapy agent. Used under strict oncologist supervision. Common side effects include nausea and fatigue. Specifically formulated for managing Thyroid Cancer.
+232,Doxortrex Plus,Thyroid Cancer,Combination therapy option for Thyroid Cancer. Helps enhance efficacy and manage symptoms of Thyroid Cancer.
+233,Lisinstatin 50mg,Tonsillitis,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Tonsillitis.
+234,Lisinstatin Plus,Tonsillitis,Combination therapy option for Tonsillitis. Helps enhance efficacy and manage symptoms of Tonsillitis.
+235,Levodroate 50mg,Tourette Syndrome,Cognitive support agent. Helps slow progression of cognitive decline. Specifically formulated for managing Tourette Syndrome.
+236,Levodroate Plus,Tourette Syndrome,Combination therapy option for Tourette Syndrome. Helps enhance efficacy and manage symptoms of Tourette Syndrome.
+237,Lisinprazole 50mg,Tuberculosis,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Tuberculosis.
+238,Lisinprazole Plus,Tuberculosis,Combination therapy option for Tuberculosis. Helps enhance efficacy and manage symptoms of Tuberculosis.
+239,Albuterol 50mg,Turner Syndrome,Maintenance therapy. Helps regulate systemic functions. Take daily at the same time. Specifically formulated for managing Turner Syndrome.
+240,Albuterol Plus,Turner Syndrome,Combination therapy option for Turner Syndrome. Helps enhance efficacy and manage symptoms of Turner Syndrome.
+241,Albupril 50mg,Typhoid Fever,Maintenance therapy. Helps regulate systemic functions. Take daily at the same time. Specifically formulated for managing Typhoid Fever.
+242,Albupril Plus,Typhoid Fever,Combination therapy option for Typhoid Fever. Helps enhance efficacy and manage symptoms of Typhoid Fever.
+243,Albustatin 50mg,Ulcerative Colitis,Beta-blocker or receptor antagonist. Helps regulate cardiovascular function. Specifically formulated for managing Ulcerative Colitis.
+244,Albustatin Plus,Ulcerative Colitis,Combination therapy option for Ulcerative Colitis. Helps enhance efficacy and manage symptoms of Ulcerative Colitis.
+245,Azithvir 50mg,Urinary Tract Infection,Antibiotic formulation. Inhibits bacterial cell wall synthesis. Complete the full course of treatment. Specifically formulated for managing Urinary Tract Infection.
+246,Azithvir Plus,Urinary Tract Infection,Combination therapy option for Urinary Tract Infection. Helps enhance efficacy and manage symptoms of Urinary Tract Infection.
+247,Azithzole 50mg,Urinary Tract Infection (UTI),Antifungal agent. Targets fungal cell membrane. Apply or take as directed. Specifically formulated for managing Urinary Tract Infection (UTI).
+248,Azithzole Plus,Urinary Tract Infection (UTI),Combination therapy option for Urinary Tract Infection (UTI). Helps enhance efficacy and manage symptoms of Urinary Tract Infection (UTI).
+249,Atorpril 50mg,Williams Syndrome,Symptom management medication. Helps control flare-ups and improve quality of life. Specifically formulated for managing Williams Syndrome.
+250,Atorpril Plus,Williams Syndrome,Combination therapy option for Williams Syndrome. Helps enhance efficacy and manage symptoms of Williams Syndrome.
+251,Amoxizole 50mg,Zika Virus,Antiviral medication. Retards viral replication. Take with plenty of fluids. Specifically formulated for managing Zika Virus.
+252,Amoxizole Plus,Zika Virus,Combination therapy option for Zika Virus. Helps enhance efficacy and manage symptoms of Zika Virus.

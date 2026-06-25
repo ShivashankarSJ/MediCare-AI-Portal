@@ -1,0 +1,1008 @@
+user_id,activity_type,target,target_type,timestamp
+83,Review,Imbrustar Plus,Medicine,2026-05-31T19:13:44.056155
+80,Search,Levodtrigine 50mg,Medicine,2026-06-08T03:58:44.115414
+39,Rating,Atorprazole 50mg,Medicine,2026-06-04T01:20:44.115742
+59,Search,Chronic Obstructive Pulmonary Disease (COPD),Disease,2026-06-11T00:09:44.115866
+60,Click,Valpezil 50mg,Medicine,2026-06-14T15:19:44.116055
+94,Recommend,Chickenpox,Disease,2026-06-01T02:07:44.116173
+72,Search,Albuterol Plus,Medicine,2026-06-22T05:11:44.116504
+32,Click,Metformin 500mg,Medicine,2026-05-26T00:44:44.116737
+79,Rating,Aspirin 325mg,Medicine,2026-05-28T07:47:44.116931
+42,Review,Common Cold,Disease,2026-06-01T08:08:44.117025
+66,Rating,Metforstatin 50mg,Medicine,2026-06-10T13:34:44.117198
+51,Review,Albupril Plus,Medicine,2026-06-18T19:17:44.117384
+7,Search,Doxorcin 50mg,Medicine,2026-05-27T16:56:44.117565
+61,Recommend,Tuberculosis,Disease,2026-06-22T00:31:44.117658
+34,Recommend,Hemophilia,Disease,2026-06-24T01:36:44.117739
+73,Review,Pembrolcin Plus,Medicine,2026-06-16T11:15:44.117997
+65,Rating,Eating Disorders (Anorexia,Disease,2026-05-29T17:56:44.118102
+79,Search,Oncotrex 50mg,Medicine,2026-06-13T01:49:44.118278
+44,Review,Sepsis,Disease,2026-06-21T07:01:44.118371
+66,Rating,Appendicitis,Disease,2026-06-24T08:54:44.118449
+43,Rating,Chronic Kidney Disease,Disease,2026-06-05T21:31:44.118526
+42,Review,Naproprofen 50mg,Medicine,2026-06-05T13:46:44.118726
+39,Review,Metforterol 50mg,Medicine,2026-06-08T20:08:44.118993
+91,Review,Atorprazole 50mg,Medicine,2026-06-25T02:18:44.119189
+87,Search,Obsessive-Compulsive Disorde...,Disease,2026-06-15T13:44:44.119282
+89,Search,Diverticulitis,Disease,2026-05-25T16:49:44.119362
+100,Review,Rheumatoid Arthritis,Disease,2026-06-23T19:09:44.119441
+22,Review,Ovarian Cancer,Disease,2026-06-01T01:30:44.119519
+88,Click,Albustatin 50mg,Medicine,2026-06-03T10:27:44.119687
+3,Rating,Atormin 50mg,Medicine,2026-06-11T15:26:44.119952
+53,Review,Liver Cancer,Disease,2026-05-28T13:53:44.120058
+8,Click,Mumps,Disease,2026-06-14T16:09:44.120137
+68,Rating,Omepprazole 50mg,Medicine,2026-06-10T20:18:44.120308
+70,Recommend,Ulcerative Colitis,Disease,2026-06-01T15:58:44.120398
+89,Recommend,Common Cold,Disease,2026-05-26T06:22:44.120476
+72,Recommend,Atorpril Plus,Medicine,2026-06-16T03:54:44.120672
+27,Rating,Lisinmin Plus,Medicine,2026-06-07T14:22:44.120937
+37,Search,Migraine,Disease,2026-06-13T00:47:44.121042
+45,Click,🏃 Exercise prescription,Medicine,2026-05-25T15:34:44.121217
+45,Rating,Scoliosis,Disease,2026-06-10T07:27:44.121306
+69,Recommend,Prostate Cancer,Disease,2026-06-17T09:33:44.121383
+79,Review,Atorstatin 50mg,Medicine,2026-06-03T21:25:44.121551
+82,Click,Atorstatin Plus,Medicine,2026-06-14T15:09:44.121728
+13,Click,Pembrolcin 50mg,Medicine,2026-05-27T08:13:44.121992
+84,Rating,Omeppril Plus,Medicine,2026-06-01T04:19:44.122190
+37,Search,Brain Tumor,Disease,2026-06-04T19:25:44.122281
+69,Search,Cirrhosis,Disease,2026-06-12T07:40:44.122359
+5,Rating,Colorectal Cancer,Disease,2026-05-26T13:44:44.122437
+38,Search,Pembrolmab Plus,Medicine,2026-06-06T09:40:44.122603
+43,Recommend,Metforpril 50mg,Medicine,2026-06-07T21:08:44.122819
+18,Review,Omeppril Plus,Medicine,2026-05-31T10:18:44.123104
+21,Rating,Rabies,Disease,2026-06-20T12:52:44.123198
+44,Recommend,Sepsis,Disease,2026-06-19T08:00:44.123276
+82,Rating,Malaria,Disease,2026-06-15T11:14:44.123352
+86,Search,Lisinterol Plus,Medicine,2026-06-10T02:40:44.123520
+32,Search,Albupril 50mg,Medicine,2026-06-11T05:18:44.123814
+39,Review,Allergic Rhinitis,Disease,2026-06-16T17:16:44.124033
+89,Click,Albuterol inhaler,Medicine,2026-06-11T04:29:44.124231
+52,Review,Urinary Tract Infection (UTI),Disease,2026-06-03T03:55:44.124325
+16,Recommend,Vitamin C 1000mg,Medicine,2026-06-18T09:09:44.124495
+20,Rating,Osteoporosis,Disease,2026-06-13T23:55:44.124583
+71,Rating,Systemic Lupus Erythematosus...,Disease,2026-06-04T06:51:44.124691
+32,Review,Bladder Cancer,Disease,2026-06-08T23:06:44.124780
+91,Recommend,Pembrolmab 50mg,Medicine,2026-06-22T11:46:44.125027
+71,Review,Pembrolnib Plus,Medicine,2026-06-21T08:19:44.125218
+67,Rating,Imbrustar 50mg,Medicine,2026-06-02T19:08:44.125401
+12,Review,Albuterol (Rescue Inhaler),Medicine,2026-06-11T09:07:44.125577
+54,Rating,Mumps,Disease,2026-06-10T15:48:44.125667
+40,Search,Atorprazole Plus,Medicine,2026-06-24T14:26:44.125834
+75,Search,Lisinmin 50mg,Medicine,2026-06-03T11:05:44.126111
+8,Search,Liver Cancer,Disease,2026-06-24T04:13:44.126196
+24,Click,Rubella,Disease,2026-06-05T00:16:44.126266
+49,Rating,Hepatitis,Disease,2026-06-13T10:56:44.126437
+85,Review,🚨 EMERGENCY,Medicine,2026-06-14T10:28:44.126612
+69,Rating,Rubella,Disease,2026-06-18T12:51:44.126723
+3,Recommend,Amoxicillin 500mg,Medicine,2026-06-08T00:05:44.126980
+49,Click,Lisinmin 50mg,Medicine,2026-06-21T05:27:44.127173
+93,Search,Metformin Plus,Medicine,2026-06-11T17:50:44.127360
+3,Click,Oncotrex Plus,Medicine,2026-06-06T12:11:44.127542
+77,Search,🧘 Cognitive Behavioral Therapy,Medicine,2026-06-12T23:25:44.127722
+70,Click,Sleep Apnea,Disease,2026-06-24T09:07:44.127813
+38,Click,Rubella,Disease,2026-06-07T03:03:44.128015
+77,Recommend,Lisinmin 50mg,Medicine,2026-06-20T16:06:44.128217
+29,Rating,Fluticasone (Controller) 110mcg,Medicine,2026-06-07T18:43:44.128399
+95,Click,Hypoglycemia,Disease,2026-06-07T22:36:44.128490
+45,Rating,Esophageal Cancer,Disease,2026-06-03T00:13:44.128571
+20,Recommend,Lisinterol Plus,Medicine,2026-06-07T22:24:44.128776
+29,Recommend,Cholera,Disease,2026-05-30T22:41:44.128998
+8,Review,Atorprazole 50mg,Medicine,2026-06-07T21:31:44.129172
+50,Click,Azithmycin 50mg,Medicine,2026-06-05T10:40:44.129331
+58,Recommend,Azithromycin 500mg,Medicine,2026-05-30T07:36:44.129491
+35,Rating,Osteoporosis,Disease,2026-06-24T11:27:44.129571
+98,Review,Mumps,Disease,2026-06-18T22:26:44.129642
+43,Recommend,Allergic Rhinitis,Disease,2026-06-19T06:52:44.129713
+16,Rating,Prostate Cancer,Disease,2026-06-05T15:26:44.129852
+51,Click,Sleep Apnea,Disease,2026-06-16T01:10:44.129937
+69,Recommend,Pembroltrex 50mg,Medicine,2026-06-08T22:10:44.130093
+13,Rating,Esophageal Cancer,Disease,2026-05-27T07:16:44.130174
+41,Rating,Aspirin 325mg,Medicine,2026-06-17T14:30:44.130325
+3,Recommend,Obsessive-Compulsive Disorde...,Disease,2026-06-06T14:13:44.130403
+38,Click,Atorprazole 50mg,Medicine,2026-06-12T18:46:44.130552
+32,Rating,Polycystic Ovary Syndrome (PCOS),Disease,2026-06-15T04:51:44.130631
+63,Rating,Oxygen therapy if O2 saturation <92%,Medicine,2026-05-31T02:29:44.130870
+18,Review,Levodroate 50mg,Medicine,2026-05-27T19:58:44.131046
+8,Review,Albuprazole 50mg,Medicine,2026-06-22T16:36:44.131206
+98,Search,Lisinmin Plus,Medicine,2026-06-05T06:35:44.131366
+91,Click,Plenty of fluids,Medicine,2026-06-11T02:36:44.131525
+80,Review,Pneumonia,Disease,2026-06-10T13:39:44.131616
+69,Review,Donezil 50mg,Medicine,2026-06-08T14:22:44.131842
+69,Recommend,Atorprazole 50mg,Medicine,2026-06-02T16:12:44.132019
+23,Search,Measles,Disease,2026-06-21T06:27:44.132102
+80,Review,Valpopa 50mg,Medicine,2026-06-17T01:34:44.132253
+48,Rating,Lisinstatin 50mg,Medicine,2026-06-03T06:20:44.132412
+88,Search,Turner Syndrome,Disease,2026-06-05T12:34:44.132492
+52,Rating,Atorpril Plus,Medicine,2026-06-23T17:39:44.132644
+90,Click,Albuprazole 50mg,Medicine,2026-06-11T16:49:44.132906
+43,Review,Breast Cancer,Disease,2026-05-27T20:41:44.132999
+6,Click,tPA (tissue plasminogen activator),Medicine,2026-06-02T19:09:44.133151
+35,Search,Polycystic Ovary Syndrome (PCOS),Disease,2026-05-27T04:42:44.133231
+70,Review,Cirrhosis,Disease,2026-05-27T03:38:44.133301
+27,Review,Acyczole 50mg,Medicine,2026-06-03T00:40:44.133454
+10,Recommend,Albupril Plus,Medicine,2026-06-07T00:56:44.133628
+70,Recommend,Atorpril Plus,Medicine,2026-06-20T14:53:44.133867
+11,Review,Gout,Disease,2026-06-24T10:12:44.133961
+30,Search,Cytaxcin 50mg,Medicine,2026-06-05T18:14:44.134113
+100,Recommend,Atorstatin Plus,Medicine,2026-05-30T23:08:44.134272
+30,Recommend,Hepatitis,Disease,2026-06-12T07:56:44.134353
+75,Rating,Omepstatin 50mg,Medicine,2026-06-16T05:54:44.134505
+10,Search,Metforterol Plus,Medicine,2026-06-02T17:30:44.134664
+95,Rating,Pembrolmab Plus,Medicine,2026-06-23T13:20:44.134921
+57,Recommend,Bronchitis,Disease,2026-06-21T11:28:44.135014
+56,Rating,Malaria,Disease,2026-06-12T10:38:44.135085
+12,Recommend,Osteomyelitis,Disease,2026-06-06T02:44:44.135153
+50,Search,Metforterol Plus,Medicine,2026-06-01T10:53:44.135303
+72,Click,Chronic Obstructive Pulmonary...,Disease,2026-06-04T01:29:44.135385
+18,Recommend,Oseltamivir (Tamiflu) 75mg,Medicine,2026-06-21T11:29:44.135534
+56,Recommend,Albumin Plus,Medicine,2026-05-31T11:16:44.135691
+33,Click,Lyme Disease,Disease,2026-06-05T18:27:44.135850
+59,Search,Omeppril Plus,Medicine,2026-05-26T01:18:44.136014
+80,Rating,Gastroenteritis,Disease,2026-06-11T03:12:44.136095
+84,Review,Omeppril 50mg,Medicine,2026-06-05T15:27:44.136248
+62,Recommend,Naproprofen Plus,Medicine,2026-05-26T03:21:44.136406
+95,Rating,Spina Bifida,Disease,2026-06-18T03:15:44.136485
+36,Rating,Albuterol 50mg,Medicine,2026-06-07T07:02:44.136634
+70,Click,Multiple Sclerosis,Disease,2026-06-24T14:10:44.136714
+91,Click,Metformin 500mg,Medicine,2026-05-29T15:35:44.136955
+53,Rating,🍬 Glucose tablets,Medicine,2026-06-18T04:57:44.137120
+20,Rating,Bipolar Disorder,Disease,2026-06-10T18:09:44.137202
+75,Rating,Ulcerative Colitis,Disease,2026-06-03T00:05:44.137272
+5,Recommend,Testicular Cancer,Disease,2026-06-07T17:59:44.137345
+11,Search,Pneumonia,Disease,2026-06-04T02:29:44.137413
+83,Review,Amoxizole Plus,Medicine,2026-06-04T15:58:44.137562
+52,Recommend,Hypothyroidism,Disease,2026-06-22T13:33:44.137641
+34,Click,Marfan Syndrome,Disease,2026-06-07T18:55:44.137709
+74,Click,Naproprofen 50mg,Medicine,2026-06-10T16:02:44.137953
+89,Review,Metforpril 50mg,Medicine,2026-06-10T10:21:44.138120
+54,Search,Albupril 50mg,Medicine,2026-06-02T09:17:44.138280
+40,Recommend,Imbrustar 50mg,Medicine,2026-06-08T22:17:44.138437
+61,Search,Omepmin 50mg,Medicine,2026-06-11T03:35:44.138594
+39,Search,Cataracts,Disease,2026-06-25T02:58:44.138674
+14,Click,Schizophrenia,Disease,2026-06-17T21:28:44.138744
+71,Click,Acycmycin Plus,Medicine,2026-05-25T23:25:44.139017
+52,Click,Metformin 50mg,Medicine,2026-06-12T01:38:44.139178
+95,Review,Kidney Cancer,Disease,2026-06-07T00:15:44.139257
+1,Click,Lisinterol 50mg,Medicine,2026-06-03T11:03:44.139407
+14,Review,Omeppril Plus,Medicine,2026-06-18T23:32:44.139566
+34,Rating,Pancreatitis,Disease,2026-06-14T18:15:44.139646
+79,Rating,Gout,Disease,2026-06-13T23:00:44.139715
+23,Recommend,Osteoarthritis,Disease,2026-06-22T16:31:44.139869
+41,Search,Cytaxstar Plus,Medicine,2026-06-20T01:55:44.140031
+19,Review,Doxorcin 50mg,Medicine,2026-06-20T19:15:44.140190
+55,Click,Pembrolnib Plus,Medicine,2026-06-02T16:40:44.140347
+23,Review,🏃 Exercise prescription,Medicine,2026-06-21T08:19:44.140505
+58,Review,Valpopa Plus,Medicine,2026-05-26T13:08:44.140664
+18,Click,Mumps,Disease,2026-06-08T17:08:44.140743
+53,Rating,Lisinmin Plus,Medicine,2026-06-10T22:29:44.140993
+11,Review,Albupril 50mg,Medicine,2026-06-18T04:37:44.141154
+36,Click,Chronic Obstructive Pulmonary...,Disease,2026-05-31T23:03:44.141233
+96,Rating,Cataracts,Disease,2026-06-07T10:22:44.141303
+100,Review,Hemophilia,Disease,2026-06-08T11:51:44.141370
+93,Rating,Hypoglycemia,Disease,2026-06-21T13:46:44.141439
+84,Click,Sertraline 50mg,Medicine,2026-06-11T05:17:44.141586
+12,Rating,Cerebral Palsy,Disease,2026-06-01T06:26:44.141666
+95,Review,Typhoid Fever,Disease,2026-06-02T17:59:44.141736
+55,Click,Spina Bifida,Disease,2026-06-19T06:48:44.141889
+8,Review,Fluoxetine (Prozac) 20mg,Medicine,2026-06-05T20:29:44.142059
+42,Recommend,Atorstatin 50mg,Medicine,2026-05-25T20:42:44.142221
+87,Search,Lisinterol 50mg,Medicine,2026-05-30T23:41:44.142380
+8,Recommend,Chickenpox,Disease,2026-06-03T09:24:44.142460
+19,Recommend,Sickle Cell Anemia,Disease,2026-05-29T16:14:44.142533
+63,Click,Down Syndrome,Disease,2026-06-05T00:15:44.142601
+58,Search,Urinary Tract Infection,Disease,2026-06-01T11:14:44.142669
+66,Recommend,Urinary Tract Infection,Disease,2026-06-13T23:08:44.142737
+42,Review,Lisinstatin 50mg,Medicine,2026-05-28T14:34:44.143038
+94,Rating,Prostate Cancer,Disease,2026-06-14T10:49:44.143105
+69,Rating,Acycmycin Plus,Medicine,2026-05-30T07:08:44.143214
+35,Recommend,Glaucoma,Disease,2026-06-07T19:31:44.143270
+73,Rating,Williams Syndrome,Disease,2026-06-04T12:37:44.143319
+13,Rating,Lisinprazole Plus,Medicine,2026-05-29T08:11:44.143425
+59,Search,Hypoglycemia,Disease,2026-06-18T14:41:44.143480
+17,Recommend,Albuterol 50mg,Medicine,2026-05-28T05:34:44.143640
+84,Recommend,Naproprofen Plus,Medicine,2026-06-03T17:29:44.143763
+7,Rating,Rheumatoid Arthritis,Disease,2026-06-03T06:12:44.143820
+84,Search,Acne,Disease,2026-06-18T22:35:44.143870
+17,Review,Imbrutrex 50mg,Medicine,2026-06-11T13:39:44.143975
+90,Recommend,Typhoid Fever,Disease,2026-06-11T15:31:44.144031
+62,Search,Omepstatin 50mg,Medicine,2026-06-02T10:33:44.144137
+41,Recommend,Cholecystitis,Disease,2026-06-13T08:58:44.144192
+87,Click,Pembrolmab 50mg,Medicine,2026-06-24T17:58:44.144299
+22,Rating,Acetaminophen 500mg,Medicine,2026-06-04T14:30:44.144420
+53,Review,Typhoid Fever,Disease,2026-06-19T10:42:44.144535
+13,Click,Osteoarthritis,Disease,2026-06-02T01:17:44.144589
+55,Recommend,Depression,Disease,2026-06-16T17:34:44.144637
+32,Review,Rheumatoid Arthritis,Disease,2026-06-06T03:50:44.144684
+89,Search,Pneumonia,Disease,2026-05-28T04:26:44.144732
+67,Review,Scoliosis,Disease,2026-06-13T03:58:44.144779
+7,Click,Cytaxstar 50mg,Medicine,2026-06-17T21:59:44.144902
+77,Search,Allergic Rhinitis,Disease,2026-06-14T03:31:44.144963
+50,Review,Lisinterol Plus,Medicine,2026-06-04T07:51:44.145070
+61,Search,Keep emergency inhaler with you ALWAYS,Medicine,2026-06-25T05:26:44.145182
+6,Search,Hyperglycemia,Disease,2026-06-09T03:59:44.145237
+92,Review,Hypoglycemia,Disease,2026-06-03T01:34:44.145286
+82,Review,Chronic Kidney Disease,Disease,2026-06-17T11:20:44.145333
+11,Review,Testicular Cancer,Disease,2026-06-20T20:19:44.145381
+51,Review,Tonsillitis,Disease,2026-06-04T15:58:44.145428
+9,Recommend,Rubella,Disease,2026-05-26T06:36:44.145536
+32,Search,Cataracts,Disease,2026-06-10T18:01:44.145589
+8,Recommend,Pneumonia,Disease,2026-06-02T08:32:44.145636
+2,Click,Chronic Obstructive Pulmonary Disease (COPD),Disease,2026-06-10T02:06:44.145684
+67,Recommend,Dextromethorphan cough syrup,Medicine,2026-06-02T04:53:44.145791
+16,Search,Acycmycin Plus,Medicine,2026-06-16T21:35:44.145904
+34,Review,Lyme Disease,Disease,2026-06-10T21:16:44.145959
+8,Rating,Chronic Obstructive Pulmonary...,Disease,2026-06-14T08:23:44.146008
+99,Search,Polio,Disease,2026-06-02T10:25:44.146059
+95,Review,Lisinterol Plus,Medicine,2026-05-29T13:24:44.146165
+6,Rating,Levodroate Plus,Medicine,2026-06-21T07:40:44.146277
+5,Review,Rabies,Disease,2026-06-01T17:13:44.146333
+29,Recommend,Levodroate 50mg,Medicine,2026-06-02T03:22:44.146437
+10,Review,Ibuprofen 400mg,Medicine,2026-06-04T12:28:44.146602
+29,Review,Hypertension,Disease,2026-06-22T22:44:44.146659
+37,Recommend,Pembrolcin Plus,Medicine,2026-06-11T13:16:44.146765
+26,Recommend,Endometriosis,Disease,2026-06-01T18:24:44.146820
+60,Recommend,Lyme Disease,Disease,2026-06-01T06:53:44.146887
+70,Click,Albuterol 50mg,Medicine,2026-06-12T13:25:44.146998
+70,Recommend,Prader-Willi Syndrome,Disease,2026-05-28T13:18:44.147054
+1,Rating,Rubella,Disease,2026-06-16T10:26:44.147103
+68,Click,Azithzole 50mg,Medicine,2026-06-24T08:54:44.147208
+36,Search,Atorprazole Plus,Medicine,2026-05-27T21:13:44.147319
+90,Recommend,Amoxizole Plus,Medicine,2026-06-22T19:33:44.147430
+65,Click,Hyperglycemia,Disease,2026-06-22T19:03:44.147550
+8,Rating,Chickenpox,Disease,2026-06-18T04:23:44.147604
+41,Rating,Schizophrenia,Disease,2026-06-15T03:11:44.147653
+35,Click,Omeppril Plus,Medicine,2026-06-20T19:33:44.147761
+20,Search,Albuterol Plus,Medicine,2026-06-15T00:32:44.147874
+69,Recommend,Coronary Artery Disease,Disease,2026-06-11T04:10:44.147943
+34,Search,Atorprazole 50mg,Medicine,2026-06-04T03:47:44.148025
+91,Review,Metforterol Plus,Medicine,2026-05-29T03:30:44.148112
+12,Click,Hyperglycemia,Disease,2026-06-09T11:56:44.148155
+39,Recommend,Cirrhosis,Disease,2026-06-25T00:45:44.148193
+58,Review,Depression,Disease,2026-06-21T23:33:44.148230
+18,Search,Metforterol 50mg,Medicine,2026-06-01T06:31:44.148312
+26,Rating,Levodtrigine Plus,Medicine,2026-05-25T17:34:44.148437
+75,Review,Atorprazole 50mg,Medicine,2026-06-23T13:35:44.148526
+26,Rating,Brain Tumor,Disease,2026-05-28T03:32:44.148570
+6,Rating,Lisinprazole 50mg,Medicine,2026-06-06T23:47:44.148652
+93,Rating,Metforterol Plus,Medicine,2026-06-04T00:28:44.148737
+46,Click,Eating Disorders (Anorexia,Disease,2026-06-16T22:43:44.148779
+20,Search,Otitis Media (Ear Infection),Disease,2026-06-17T17:21:44.148817
+64,Rating,Liver Disease,Disease,2026-06-24T11:22:44.148853
+50,Click,Metforpril 50mg,Medicine,2026-05-27T21:24:44.148954
+81,Review,Hepatitis,Disease,2026-05-30T15:17:44.148998
+62,Review,Gout,Disease,2026-05-26T19:07:44.149035
+42,Rating,Metforpril 50mg,Medicine,2026-06-14T18:25:44.149116
+4,Recommend,Atorpril 50mg,Medicine,2026-06-09T01:50:44.149203
+75,Click,Breast Cancer,Disease,2026-06-17T16:24:44.149289
+35,Review,Schizophrenia,Disease,2026-06-24T06:03:44.149328
+50,Recommend,Tuberculosis,Disease,2026-06-20T08:24:44.149367
+76,Recommend,Prostate Cancer,Disease,2026-06-13T19:38:44.149403
+91,Recommend,Muscular Dystrophy,Disease,2026-06-20T19:27:44.149440
+64,Review,Metforpril Plus,Medicine,2026-06-24T11:36:44.149524
+30,Review,Albuterol 50mg,Medicine,2026-06-10T13:18:44.149610
+79,Click,Glaucoma,Disease,2026-06-03T07:41:44.149653
+42,Search,Clarifloxacin 50mg,Medicine,2026-06-03T08:50:44.149734
+15,Review,Bipolar Disorder,Disease,2026-06-13T14:57:44.149776
+51,Review,🍬 Glucose tablets,Medicine,2026-06-15T09:29:44.149857
+94,Rating,Lung Cancer,Disease,2026-06-05T03:28:44.149900
+91,Review,Otitis Media (Ear Infection),Disease,2026-05-31T02:25:44.149937
+86,Review,Hepatitis,Disease,2026-06-15T13:55:44.149974
+38,Click,Omeppril 50mg,Medicine,2026-05-25T15:03:44.150055
+51,Review,Napropentin 50mg,Medicine,2026-06-14T18:25:44.150143
+82,Review,Acetaminophen 500mg,Medicine,2026-06-21T02:52:44.150265
+10,Click,Lisinstatin Plus,Medicine,2026-06-19T16:43:44.150357
+12,Recommend,Doneproate Plus,Medicine,2026-06-19T05:55:44.150444
+9,Recommend,Pembrolmab Plus,Medicine,2026-06-02T13:36:44.150530
+50,Rating,Chronic Obstructive Pulmonary...,Disease,2026-05-28T00:08:44.150573
+49,Recommend,Breast Cancer,Disease,2026-05-29T21:49:44.150611
+74,Click,Dontrigine 50mg,Medicine,2026-05-31T12:21:44.150692
+3,Recommend,Pembrolmab 50mg,Medicine,2026-06-23T03:29:44.150778
+49,Click,Multiple Sclerosis,Disease,2026-05-26T11:18:44.150821
+77,Review,Psoriasis,Disease,2026-06-24T23:58:44.150859
+22,Review,Chronic Obstructive Pulmonary Disease (COPD),Disease,2026-06-24T10:18:44.150913
+27,Click,Pembrolcin Plus,Medicine,2026-06-01T14:05:44.150994
+34,Recommend,Oncotrex 50mg,Medicine,2026-06-24T01:03:44.151080
+71,Rating,Pembroltrex 50mg,Medicine,2026-06-25T00:34:44.151165
+38,Review,Oncotrex 50mg,Medicine,2026-06-25T07:29:44.151288
+82,Recommend,Liver Cancer,Disease,2026-05-29T10:20:44.151336
+51,Rating,Metformin Plus,Medicine,2026-06-17T10:58:44.151419
+70,Rating,Cytaxnib 50mg,Medicine,2026-06-13T02:28:44.151504
+58,Search,Albuterol Plus,Medicine,2026-06-17T05:46:44.151589
+35,Review,Lisinterol 50mg,Medicine,2026-06-02T16:33:44.151675
+11,Recommend,Hypertensive Heart Disease,Disease,2026-05-31T19:25:44.151719
+71,Search,Tetanus,Disease,2026-06-09T00:05:44.151757
+88,Rating,Dengue Fever,Disease,2026-06-10T04:34:44.151794
+51,Search,Zika Virus,Disease,2026-06-08T18:56:44.151831
+80,Click,Lisinterol Plus,Medicine,2026-06-11T08:29:44.151911
+28,Click,Acycmycin 50mg,Medicine,2026-06-22T16:12:44.151997
+26,Click,Diverticulitis,Disease,2026-06-14T13:41:44.152040
+9,Search,Naproprofen Plus,Medicine,2026-06-08T02:45:44.152121
+36,Review,Blood pressure medications,Medicine,2026-06-24T15:00:44.152205
+76,Review,Cataracts,Disease,2026-06-12T09:30:44.152292
+73,Review,Breast Cancer,Disease,2026-05-27T10:03:44.152331
+100,Search,Ulcerative Colitis,Disease,2026-06-08T01:43:44.152370
+53,Recommend,Metforpril 50mg,Medicine,2026-06-06T18:09:44.152452
+5,Click,Valpezil 50mg,Medicine,2026-06-05T17:56:44.152537
+89,Rating,Cytaxnib Plus,Medicine,2026-05-28T02:55:44.152622
+31,Search,Down Syndrome,Disease,2026-05-28T02:38:44.152665
+44,Recommend,Lisinmin Plus,Medicine,2026-06-09T14:56:44.152745
+13,Click,Atorpril Plus,Medicine,2026-06-01T22:50:44.152831
+42,Recommend,Osteoporosis,Disease,2026-06-05T11:27:44.152873
+57,Click,Hypertensive Heart Disease,Disease,2026-06-01T21:51:44.152939
+67,Recommend,Malaria,Disease,2026-05-31T08:35:44.152969
+40,Review,Lisinstatin Plus,Medicine,2026-05-28T20:43:44.153036
+73,Search,Lisinmin 50mg,Medicine,2026-05-30T06:46:44.153106
+8,Click,Atorstatin 50mg,Medicine,2026-05-27T01:54:44.153204
+26,Recommend,Albuterol 50mg,Medicine,2026-06-09T00:59:44.153280
+16,Search,Metforpril Plus,Medicine,2026-06-05T23:28:44.153351
+61,Review,Gout,Disease,2026-06-20T04:52:44.153386
+89,Search,Metforterol 50mg,Medicine,2026-06-24T07:45:44.153452
+74,Click,Parkinson's Disease,Disease,2026-06-17T16:26:44.153487
+35,Rating,Typhoid Fever,Disease,2026-05-31T16:39:44.153517
+61,Click,Osteomyelitis,Disease,2026-05-31T13:25:44.153548
+33,Review,Epilepsy,Disease,2026-06-02T14:58:44.153578
+36,Rating,Turner Syndrome,Disease,2026-06-13T23:23:44.153608
+28,Rating,Atorprazole Plus,Medicine,2026-05-29T18:14:44.153673
+75,Search,Metformin Plus,Medicine,2026-05-26T02:04:44.153743
+83,Review,Endometriosis,Disease,2026-06-04T10:09:44.153777
+9,Recommend,Pancreatitis,Disease,2026-06-15T05:23:44.153807
+84,Recommend,Atorprazole 50mg,Medicine,2026-06-01T05:42:44.153873
+8,Review,Lisinstatin Plus,Medicine,2026-06-04T08:53:44.153943
+4,Rating,Diverticulitis,Disease,2026-05-27T00:14:44.153977
+50,Search,Myocardial Infarction (Heart...,Disease,2026-05-30T07:18:44.154008
+93,Click,Pancreatitis,Disease,2026-05-30T21:41:44.154076
+86,Recommend,Tuberculosis,Disease,2026-06-19T15:43:44.154109
+72,Click,Atorpril 50mg,Medicine,2026-06-20T14:23:44.154179
+93,Review,Colorectal Cancer,Disease,2026-05-25T15:42:44.154214
+43,Search,🍯 Honey with warm lemon water,Medicine,2026-06-02T04:13:44.154280
+43,Recommend,Insulin (if prescribed),Medicine,2026-06-11T10:09:44.154351
+7,Review,Ovarian Cancer,Disease,2026-06-22T21:43:44.154387
+25,Review,Imbrutrex 50mg,Medicine,2026-06-12T21:20:44.154469
+53,Search,Chronic Kidney Disease,Disease,2026-06-21T07:18:44.154507
+53,Review,Kidney Disease,Disease,2026-06-21T02:44:44.154538
+92,Click,Lung Cancer,Disease,2026-06-14T17:28:44.154569
+41,Search,Sertraline (Zoloft) 50mg,Medicine,2026-06-19T08:03:44.154637
+98,Click,Albupril Plus,Medicine,2026-06-01T11:31:44.154709
+79,Rating,Hypertension,Disease,2026-06-11T22:15:44.154744
+1,Search,Rubella,Disease,2026-06-14T12:42:44.154775
+42,Review,Clarivir Plus,Medicine,2026-06-24T16:53:44.154845
+32,Click,Gout,Disease,2026-06-16T09:33:44.154881
+50,Review,Chronic Obstructive Pulmonary...,Disease,2026-06-23T12:20:44.154928
+38,Rating,Osteomyelitis,Disease,2026-06-09T03:12:44.154959
+88,Click,Doxortrex 50mg,Medicine,2026-06-10T01:51:44.155028
+25,Click,Testicular Cancer,Disease,2026-06-13T13:25:44.155128
+29,Click,Donezil Plus,Medicine,2026-06-06T21:29:44.155202
+16,Recommend,Stroke,Disease,2026-06-24T00:43:44.155238
+82,Recommend,Ovarian Cancer,Disease,2026-06-23T18:36:44.155269
+85,Search,Alzheimer's Disease,Disease,2026-06-23T15:32:44.155300
+54,Rating,Pembrolcin 50mg,Medicine,2026-06-16T21:55:44.155369
+20,Click,Pancreatic Cancer,Disease,2026-06-25T04:13:44.155407
+85,Search,Down Syndrome,Disease,2026-06-05T17:55:44.155440
+18,Rating,Bronchitis,Disease,2026-06-08T14:00:44.155473
+16,Recommend,Pembrolmab Plus,Medicine,2026-06-10T07:01:44.155543
+26,Recommend,Conjunctivitis (Pink Eye),Disease,2026-06-13T15:13:44.155580
+38,Click,Acetaminophen 500mg,Medicine,2026-05-27T06:55:44.155650
+62,Recommend,Metforstatin Plus,Medicine,2026-06-04T10:41:44.155720
+15,Review,Chronic Kidney Disease,Disease,2026-05-26T10:50:44.155755
+66,Search,Breast Cancer,Disease,2026-05-28T04:58:44.155787
+30,Rating,Eczema,Disease,2026-06-16T23:36:44.155817
+13,Click,Turner Syndrome,Disease,2026-06-16T01:48:44.155847
+87,Recommend,Cytaxstar Plus,Medicine,2026-06-22T12:39:44.155913
+18,Click,Azithfloxacin 50mg,Medicine,2026-06-10T18:22:44.155990
+94,Search,Metforterol Plus,Medicine,2026-06-20T10:14:44.156118
+52,Rating,Metforterol 50mg,Medicine,2026-06-02T21:48:44.156198
+54,Click,Omepmin 50mg,Medicine,2026-06-02T11:45:44.156271
+21,Search,Clarifloxacin Plus,Medicine,2026-06-09T18:56:44.156344
+57,Click,Sleep Apnea,Disease,2026-06-13T18:38:44.156380
+88,Click,Metforpril 50mg,Medicine,2026-06-22T00:11:44.156447
+6,Search,Lisinstatin 50mg,Medicine,2026-06-24T14:44:44.156526
+87,Review,Myocardial Infarction (Heart...,Disease,2026-06-01T19:25:44.156565
+86,Recommend,Prader-Willi Syndrome,Disease,2026-06-02T18:33:44.156600
+56,Click,Metformin Plus,Medicine,2026-06-03T17:15:44.156674
+20,Review,Otitis Media (Ear Infection),Disease,2026-06-24T12:58:44.156711
+21,Review,Turner Syndrome,Disease,2026-06-10T08:35:44.156748
+97,Rating,Azithmycin 50mg,Medicine,2026-06-17T12:07:44.156821
+29,Review,Hypertension,Disease,2026-05-30T06:34:44.156860
+59,Rating,Kidney Cancer,Disease,2026-06-22T22:11:44.156892
+41,Search,Scoliosis,Disease,2026-06-05T13:33:44.156942
+52,Rating,Pembrolcin 50mg,Medicine,2026-06-25T10:49:44.157014
+78,Review,Urinary Tract Infection (UTI),Disease,2026-06-08T20:26:44.157103
+84,Rating,Hemophilia,Disease,2026-05-30T11:47:44.157136
+29,Rating,Cytaxcin 50mg,Medicine,2026-06-05T18:09:44.157235
+92,Recommend,Cataracts,Disease,2026-06-21T16:25:44.157273
+1,Recommend,Lisinmin 50mg,Medicine,2026-05-26T04:04:44.157341
+67,Recommend,Appendicitis,Disease,2026-05-28T08:08:44.157377
+18,Rating,Lamotrigine 50mg,Medicine,2026-06-19T07:32:44.157455
+51,Click,Omepmin 50mg,Medicine,2026-06-18T15:18:44.157529
+14,Rating,Lisinmin 50mg,Medicine,2026-05-29T16:02:44.157601
+16,Rating,Clarifloxacin 50mg,Medicine,2026-05-25T21:31:44.157675
+64,Search,Asthma,Disease,2026-06-07T23:46:44.157711
+75,Rating,Sleep Apnea,Disease,2026-05-27T07:55:44.157742
+75,Click,Chickenpox,Disease,2026-06-22T00:57:44.157773
+77,Review,Lymphoma,Disease,2026-05-28T01:13:44.157803
+78,Click,Azithzole 50mg,Medicine,2026-06-15T04:11:44.157877
+18,Click,Omepmin Plus,Medicine,2026-05-27T14:07:44.157937
+39,Review,Rabies,Disease,2026-06-01T19:59:44.157967
+28,Click,Azithfloxacin 50mg,Medicine,2026-06-15T16:17:44.158022
+87,Click,Pneumocystis Pneumonia (PCP),Disease,2026-05-26T08:07:44.158084
+70,Recommend,Sickle Cell Anemia,Disease,2026-06-13T20:09:44.158111
+75,Review,Psoriasis,Disease,2026-06-11T15:52:44.158137
+69,Recommend,Hypoglycemia,Disease,2026-05-31T13:06:44.158163
+14,Search,Atorstatin Plus,Medicine,2026-06-04T12:27:44.158219
+35,Click,Polycystic Ovary Syndrome (PCOS),Disease,2026-06-17T08:46:44.158250
+8,Recommend,Lisinterol 50mg,Medicine,2026-06-24T01:47:44.158305
+58,Search,Polio,Disease,2026-06-01T19:44:44.158336
+29,Review,Pembrolstar 50mg,Medicine,2026-05-30T15:21:44.158395
+89,Search,Hepatitis B,Disease,2026-06-11T16:19:44.158424
+71,Search,Albumin 50mg,Medicine,2026-06-18T17:44:44.158481
+100,Rating,Pancreatitis,Disease,2026-06-02T14:58:44.158514
+48,Review,Osteoporosis,Disease,2026-06-18T14:27:44.158564
+38,Rating,Imbrutrex 50mg,Medicine,2026-06-23T08:28:44.158700
+95,Review,Alprazolam 0.25mg,Medicine,2026-06-12T05:04:44.158802
+34,Click,Albuprazole 50mg,Medicine,2026-06-17T13:18:44.158963
+60,Click,Lisinprazole Plus,Medicine,2026-06-14T18:36:44.159082
+100,Review,Endometriosis,Disease,2026-06-09T19:04:44.159130
+46,Search,Esophageal Cancer,Disease,2026-06-09T06:28:44.159173
+67,Search,Chronic Obstructive Pulmonary Disease (COPD),Disease,2026-06-11T20:05:44.159214
+52,Search,Cytaxnib 50mg,Medicine,2026-06-18T16:18:44.159364
+43,Recommend,Albustatin Plus,Medicine,2026-05-31T18:06:44.159467
+61,Review,Pneumocystis Pneumonia (PCP),Disease,2026-06-25T09:57:44.159512
+45,Rating,Metforpril 50mg,Medicine,2026-06-05T18:24:44.159608
+6,Recommend,Sumatpentin Plus,Medicine,2026-05-26T10:15:44.159789
+33,Review,Anemia,Disease,2026-05-26T20:47:44.159843
+99,Recommend,Malaria,Disease,2026-06-10T22:37:44.159930
+38,Click,Albuterol Plus,Medicine,2026-05-26T10:29:44.160036
+99,Review,Pancreatic Cancer,Disease,2026-06-23T06:57:44.160086
+81,Click,Hypoglycemia,Disease,2026-05-30T10:26:44.160131
+69,Rating,Bipolar Disorder,Disease,2026-06-01T16:30:44.160175
+4,Rating,Anxiety Disorders,Disease,2026-06-23T11:36:44.160216
+23,Recommend,Myocardial Infarction (Heart...,Disease,2026-05-30T05:41:44.160260
+34,Rating,Levodtrigine Plus,Medicine,2026-06-13T00:19:44.160365
+3,Rating,Melanoma,Disease,2026-06-24T16:53:44.160413
+80,Search,Obsessive-Compulsive Disorde...,Disease,2026-06-23T14:45:44.160455
+10,Recommend,Bronchitis,Disease,2026-06-15T16:20:44.160495
+78,Search,Lisinprazole Plus,Medicine,2026-06-11T01:14:44.160592
+85,Search,Pembrolnib 50mg,Medicine,2026-06-18T08:52:44.160693
+51,Review,Lisinmin 50mg,Medicine,2026-06-21T03:56:44.160809
+94,Recommend,Allergic Rhinitis,Disease,2026-06-07T20:30:44.160857
+16,Search,Doxorcin 50mg,Medicine,2026-06-12T20:04:44.161090
+11,Recommend,Atorpril Plus,Medicine,2026-05-27T14:17:44.161194
+28,Rating,Tuberculosis,Disease,2026-06-09T09:29:44.161248
+24,Click,Diabetes,Disease,2026-06-19T10:28:44.161293
+86,Review,Tuberculosis,Disease,2026-05-31T20:10:44.161334
+83,Review,Albuterol Plus,Medicine,2026-06-23T05:33:44.161435
+26,Review,Azithmycin 50mg,Medicine,2026-06-14T08:57:44.161539
+84,Click,Omepstatin 50mg,Medicine,2026-06-23T07:19:44.161639
+63,Rating,Metformin 50mg,Medicine,2026-06-15T15:02:44.161737
+20,Review,Testicular Cancer,Disease,2026-06-15T00:29:44.161781
+1,Recommend,Vitamin C 1000mg,Medicine,2026-06-02T13:58:44.161875
+56,Recommend,Cholecystitis,Disease,2026-06-03T14:18:44.161971
+62,Rating,Lisinstatin 50mg,Medicine,2026-06-15T22:04:44.162071
+14,Click,Bladder Cancer,Disease,2026-05-30T04:45:44.162114
+18,Review,Oxygen therapy if O2 saturation <92%,Medicine,2026-05-27T17:35:44.162206
+94,Search,Tuberculosis,Disease,2026-06-08T17:38:44.162255
+75,Review,Clarifloxacin Plus,Medicine,2026-06-19T12:04:44.162353
+34,Review,Migraine,Disease,2026-06-09T16:50:44.162399
+20,Recommend,Azithfloxacin 50mg,Medicine,2026-05-31T18:53:44.162496
+38,Click,Pembrolstar 50mg,Medicine,2026-06-23T01:16:44.162594
+65,Search,Tuberculosis,Disease,2026-05-25T17:56:44.162638
+22,Review,Metforpril 50mg,Medicine,2026-06-19T19:03:44.162735
+85,Click,Liver Disease,Disease,2026-05-26T02:37:44.162779
+29,Rating,Doneproate Plus,Medicine,2026-06-14T06:37:44.162926
+86,Click,Stroke,Disease,2026-06-14T01:09:44.162971
+59,Search,Celetriptan 50mg,Medicine,2026-06-15T09:54:44.163058
+67,Recommend,Diverticulitis,Disease,2026-06-06T20:03:44.163097
+23,Rating,Hemophilia,Disease,2026-06-06T16:42:44.163133
+10,Review,Atorpril Plus,Medicine,2026-05-27T06:06:44.163218
+52,Recommend,Gout,Disease,2026-06-09T21:43:44.163259
+78,Search,Cholecystitis,Disease,2026-06-11T08:25:44.163295
+10,Review,Crohn's Disease,Disease,2026-06-21T08:29:44.163331
+47,Review,Cerebral Palsy,Disease,2026-06-04T06:13:44.163366
+43,Search,Albumin 50mg,Medicine,2026-06-10T07:02:44.163450
+21,Rating,🧘 Cognitive Behavioral Therapy,Medicine,2026-06-20T19:02:44.163538
+21,Click,Appendicitis,Disease,2026-05-27T19:30:44.163579
+8,Click,Metformin 50mg,Medicine,2026-06-09T01:01:44.163664
+73,Search,Rubella,Disease,2026-06-04T04:34:44.163705
+28,Rating,Liver Cancer,Disease,2026-05-28T22:29:44.163792
+29,Rating,Stroke,Disease,2026-06-07T08:00:44.163833
+85,Review,Azithromycin 500mg,Medicine,2026-06-04T02:40:44.163921
+59,Review,Dementia,Disease,2026-06-13T01:31:44.163952
+14,Search,🚨 EMERGENCY,Medicine,2026-05-26T20:56:44.164018
+54,Click,Cirrhosis,Disease,2026-06-09T18:01:44.164052
+5,Review,Cerebral Palsy,Disease,2026-06-22T21:57:44.164082
+17,Review,Acne,Disease,2026-05-27T15:58:44.164111
+56,Review,Blood pressure medications,Medicine,2026-06-23T15:06:44.164179
+55,Click,Liver Disease,Disease,2026-05-31T01:17:44.164210
+76,Review,Lisinterol 50mg,Medicine,2026-06-16T21:50:44.164278
+30,Search,Lisinmin 50mg,Medicine,2026-06-08T00:23:44.164355
+25,Search,Stroke,Disease,2026-06-24T19:06:44.164388
+16,Review,Celetriptan Plus,Medicine,2026-06-18T14:48:44.164457
+41,Rating,Atormin Plus,Medicine,2026-06-11T17:02:44.164526
+33,Recommend,Hypoglycemia,Disease,2026-06-07T02:00:44.164559
+36,Rating,Hypertensive Heart Disease,Disease,2026-06-07T20:09:44.164622
+23,Recommend,Liver Disease,Disease,2026-06-17T04:03:44.164657
+45,Rating,Turner Syndrome,Disease,2026-05-28T16:32:44.164689
+96,Click,Omepmin Plus,Medicine,2026-05-26T08:33:44.164761
+28,Review,Metforterol 50mg,Medicine,2026-05-30T20:00:44.164846
+90,Search,Azithzole 50mg,Medicine,2026-06-05T12:48:44.164902
+12,Click,Doxorcin Plus,Medicine,2026-06-12T11:35:44.164993
+34,Click,Napropentin Plus,Medicine,2026-06-23T14:15:44.165051
+52,Review,Ebola Virus,Disease,2026-06-02T18:36:44.165074
+100,Click,Influenza,Disease,2026-06-25T06:45:44.165093
+85,Review,Sertraline 50mg,Medicine,2026-05-30T18:07:44.165134
+67,Click,Polio,Disease,2026-06-24T02:24:44.165169
+84,Search,Brain Tumor,Disease,2026-06-17T01:17:44.165201
+86,Rating,Omeppril Plus,Medicine,2026-06-09T12:52:44.165277
+91,Search,Multiple Sclerosis,Disease,2026-06-15T13:46:44.165311
+72,Review,Azithzole 50mg,Medicine,2026-05-30T05:25:44.165380
+78,Click,Albuprazole Plus,Medicine,2026-06-07T13:23:44.165454
+23,Rating,Mumps,Disease,2026-06-22T21:21:44.165488
+44,Search,Diabetes,Disease,2026-05-27T19:47:44.165521
+74,Recommend,Hepatitis,Disease,2026-06-06T21:50:44.165543
+32,Recommend,Kidney Disease,Disease,2026-06-03T22:42:44.165562
+76,Search,Doneproate 50mg,Medicine,2026-06-23T00:59:44.165607
+29,Click,Hypertensive Heart Disease,Disease,2026-05-26T02:06:44.165663
+69,Search,Diverticulitis,Disease,2026-06-18T04:34:44.165682
+52,Recommend,Albuterol 50mg,Medicine,2026-06-19T22:19:44.165724
+46,Click,Down Syndrome,Disease,2026-06-19T13:56:44.165746
+25,Rating,Dengue Fever,Disease,2026-06-02T05:44:44.165764
+34,Click,Metforterol Plus,Medicine,2026-06-17T18:17:44.165805
+20,Search,Albuterol 50mg,Medicine,2026-06-03T16:08:44.165863
+79,Search,Migraine,Disease,2026-05-26T11:45:44.165900
+62,Recommend,Lyme Disease,Disease,2026-05-27T18:44:44.165933
+36,Rating,Albupril Plus,Medicine,2026-05-26T21:22:44.165983
+51,Click,Chickenpox,Disease,2026-06-23T20:48:44.166008
+55,Rating,Anxiety Disorders,Disease,2026-06-09T02:14:44.166052
+88,Click,Albuterol inhaler,Medicine,2026-06-02T21:10:44.166105
+41,Search,Imbrustar Plus,Medicine,2026-06-12T19:33:44.166157
+42,Recommend,Diverticulitis,Disease,2026-06-19T20:23:44.166183
+31,Recommend,Lamotrigine 50mg,Medicine,2026-06-15T02:28:44.166240
+64,Rating,Omepmin Plus,Medicine,2026-06-01T02:16:44.166286
+52,Recommend,Clarivir 50mg,Medicine,2026-06-20T18:56:44.166330
+30,Search,Systemic Lupus Erythematosus...,Disease,2026-06-17T20:12:44.166351
+49,Click,Azithvir Plus,Medicine,2026-06-02T09:09:44.166392
+2,Click,Lisinterol 50mg,Medicine,2026-05-27T17:06:44.166434
+69,Recommend,Endometriosis,Disease,2026-06-16T19:45:44.166456
+73,Search,Pembrolmab 50mg,Medicine,2026-06-20T12:26:44.166496
+33,Rating,Breast Cancer,Disease,2026-06-10T14:18:44.166517
+34,Recommend,Atorprazole 50mg,Medicine,2026-05-27T05:17:44.166557
+3,Rating,tPA (tissue plasminogen activator),Medicine,2026-06-03T18:27:44.166604
+74,Review,Melanoma,Disease,2026-06-20T04:17:44.166658
+42,Review,Atorpril 50mg,Medicine,2026-06-11T11:15:44.166702
+79,Recommend,Azithvir 50mg,Medicine,2026-06-21T07:59:44.166745
+44,Rating,Myocardial Infarction (Heart...,Disease,2026-06-13T11:34:44.166766
+21,Recommend,Lisinstatin Plus,Medicine,2026-06-05T03:54:44.166807
+35,Review,Down Syndrome,Disease,2026-05-27T22:50:44.166829
+47,Review,Kidney Cancer,Disease,2026-06-12T08:28:44.166848
+3,Click,Pneumonia,Disease,2026-06-16T13:55:44.166866
+96,Search,Naproprofen Plus,Medicine,2026-06-22T10:35:44.166906
+61,Review,Cytaxcin Plus,Medicine,2026-06-12T20:51:44.166957
+11,Search,Atormin Plus,Medicine,2026-06-22T16:40:44.167001
+50,Recommend,Atorpril 50mg,Medicine,2026-06-15T22:59:44.167044
+17,Click,Chronic Obstructive Pulmonary...,Disease,2026-06-25T11:57:44.167065
+46,Recommend,Klinefelter Syndrome,Disease,2026-05-28T19:40:44.167084
+35,Review,Atorpril 50mg,Medicine,2026-05-25T15:05:44.167124
+23,Review,Pancreatic Cancer,Disease,2026-06-01T16:43:44.167145
+73,Rating,Pancreatitis,Disease,2026-06-08T03:41:44.167164
+45,Rating,Testicular Cancer,Disease,2026-06-22T23:20:44.167183
+47,Rating,🍬 Glucose tablets,Medicine,2026-06-25T13:06:44.167223
+98,Click,Atorpril 50mg,Medicine,2026-06-08T12:55:44.167266
+63,Rating,Cytaxcin 50mg,Medicine,2026-06-12T04:01:44.167334
+30,Search,Common Cold,Disease,2026-06-11T20:12:44.167360
+51,Click,Atorpril 50mg,Medicine,2026-06-05T00:46:44.167415
+49,Click,Acycmycin 50mg,Medicine,2026-06-05T06:06:44.167466
+98,Review,Polycystic Ovary Syndrome (PCOS),Disease,2026-06-17T03:58:44.167492
+96,Review,Hypertensive Heart Disease,Disease,2026-06-19T11:28:44.167517
+18,Recommend,Losartan 50mg,Medicine,2026-06-05T23:22:44.167566
+90,Review,Omeppril 50mg,Medicine,2026-06-25T09:36:44.167617
+69,Search,Pembrolmab 50mg,Medicine,2026-06-16T05:31:44.167694
+92,Rating,Dementia,Disease,2026-06-23T09:39:44.167724
+64,Click,Metforstatin Plus,Medicine,2026-05-30T22:16:44.167773
+60,Search,Lisinmin Plus,Medicine,2026-06-01T09:36:44.167824
+35,Rating,Atorpril 50mg,Medicine,2026-06-20T06:42:44.167887
+33,Rating,Cerebral Palsy,Disease,2026-05-31T15:24:44.167909
+50,Rating,Sertraline 50mg,Medicine,2026-06-18T22:52:44.167952
+99,Search,Coronary Artery Disease,Disease,2026-06-10T00:56:44.167975
+40,Recommend,Acetaminophen for fever and pain,Medicine,2026-06-23T13:40:44.168018
+71,Review,Albumin Plus,Medicine,2026-06-05T04:27:44.168063
+47,Search,Crohn's Disease,Disease,2026-06-22T05:59:44.168086
+56,Recommend,Sumatpentin Plus,Medicine,2026-06-16T19:32:44.168129
+51,Click,Alprazolam 0.25mg,Medicine,2026-06-06T15:09:44.168174
+89,Review,Cytaxcin Plus,Medicine,2026-06-23T06:29:44.168219
+64,Search,Glaucoma,Disease,2026-05-26T17:36:44.168241
+8,Recommend,Prostate Cancer,Disease,2026-06-08T10:31:44.168262
+63,Click,Atorprazole 50mg,Medicine,2026-05-30T16:51:44.168304
+45,Rating,Alzheimer's Disease,Disease,2026-06-03T01:17:44.168327
+93,Click,Alprazolam 0.25mg,Medicine,2026-06-09T15:11:44.168369
+72,Recommend,Lung Cancer,Disease,2026-06-18T19:28:44.168391
+70,Recommend,Albuterol Plus,Medicine,2026-06-16T17:41:44.168434
+71,Click,Atormin Plus,Medicine,2026-06-11T03:47:44.168482
+34,Review,Omeppril 50mg,Medicine,2026-05-31T17:07:44.168528
+49,Click,Ovarian Cancer,Disease,2026-05-29T01:50:44.168551
+80,Click,Montelukast 10mg,Medicine,2026-06-03T19:47:44.168594
+50,Click,Lyme Disease,Disease,2026-05-31T20:30:44.168616
+79,Recommend,Metforpril 50mg,Medicine,2026-06-15T10:33:44.168682
+67,Search,Albupril 50mg,Medicine,2026-06-21T07:44:44.168732
+5,Click,Omeppril Plus,Medicine,2026-06-22T12:03:44.168778
+83,Rating,Measles,Disease,2026-06-05T15:02:44.168801
+33,Search,Napropentin Plus,Medicine,2026-06-03T11:39:44.168843
+27,Rating,Tonsillitis,Disease,2026-06-22T22:48:44.168866
+82,Search,Amoxizole 50mg,Medicine,2026-05-25T23:47:44.168909
+48,Search,Down Syndrome,Disease,2026-06-09T11:53:44.168932
+10,Recommend,Pseudoephedrine 30mg,Medicine,2026-05-25T21:33:44.168984
+13,Click,Common Cold,Disease,2026-06-18T20:57:44.169011
+32,Review,Cirrhosis,Disease,2026-06-07T14:04:44.169032
+54,Search,Myocardial Infarction (Heart...,Disease,2026-06-13T16:10:44.169052
+90,Rating,Chronic Obstructive Pulmonary...,Disease,2026-05-31T08:04:44.169071
+52,Review,Metforpril 50mg,Medicine,2026-06-07T18:11:44.169113
+46,Recommend,Fibromyalgia,Disease,2026-05-29T02:13:44.169136
+98,Rating,Fibromyalgia,Disease,2026-06-06T06:03:44.169156
+70,Click,Pembrolcin 50mg,Medicine,2026-05-26T14:23:44.169198
+47,Rating,Naproprofen Plus,Medicine,2026-06-24T14:37:44.169243
+37,Review,Lisinterol 50mg,Medicine,2026-05-28T04:39:44.169288
+39,Click,Lisinstatin 50mg,Medicine,2026-06-24T14:47:44.169333
+36,Review,Myocardial Infarction (Heart...,Disease,2026-05-26T19:30:44.169356
+13,Search,Atormin Plus,Medicine,2026-06-21T05:16:44.169399
+75,Click,Atorprazole Plus,Medicine,2026-06-16T11:03:44.169444
+52,Review,Rubella,Disease,2026-06-22T14:19:44.169466
+62,Click,Doxortrex 50mg,Medicine,2026-06-02T15:03:44.169509
+13,Review,Anxiety Disorders,Disease,2026-06-01T19:15:44.169531
+11,Search,Gastroenteritis,Disease,2026-06-14T00:13:44.169552
+16,Click,Tuberculosis,Disease,2026-06-06T12:59:44.169572
+100,Rating,Albuterol 50mg,Medicine,2026-06-24T03:05:44.169615
+73,Click,Omepmin 50mg,Medicine,2026-06-18T09:36:44.169684
+87,Rating,Sepsis,Disease,2026-06-05T19:07:44.169708
+12,Click,Omepmin Plus,Medicine,2026-06-13T09:31:44.169755
+44,Search,Amoxizole 50mg,Medicine,2026-06-23T20:14:44.169800
+34,Search,Cipromycin Plus,Medicine,2026-05-31T15:31:44.169845
+98,Click,Omeppril 50mg,Medicine,2026-06-10T00:58:44.169891
+74,Click,Schizophrenia,Disease,2026-06-09T06:24:44.169914
+10,Recommend,Fibromyalgia,Disease,2026-06-03T19:34:44.169934
+15,Rating,Lisinmin Plus,Medicine,2026-06-19T03:17:44.169977
+77,Search,Chronic Obstructive Pulmonary...,Disease,2026-06-13T17:47:44.170000
+57,Review,🧘 Cognitive Behavioral Therapy,Medicine,2026-05-27T06:27:44.170043
+88,Recommend,Acetaminophen for fever and pain,Medicine,2026-05-29T11:32:44.170088
+95,Search,Omepstatin 50mg,Medicine,2026-05-27T08:44:44.170133
+37,Search,Albumin Plus,Medicine,2026-06-22T04:11:44.170178
+61,Search,Atorpril Plus,Medicine,2026-06-08T07:26:44.170224
+70,Review,Multiple Sclerosis,Disease,2026-06-09T17:53:44.170247
+19,Search,Doxortrex Plus,Medicine,2026-06-03T21:37:44.170290
+33,Click,Omeppril Plus,Medicine,2026-05-30T15:00:44.170337
+35,Search,Albupril Plus,Medicine,2026-06-25T11:15:44.170383
+85,Recommend,Pneumonia,Disease,2026-06-14T10:38:44.170406
+38,Rating,Metforterol Plus,Medicine,2026-06-08T15:33:44.170449
+41,Rating,Melanoma,Disease,2026-06-23T08:27:44.170472
+65,Rating,Rabies,Disease,2026-06-25T12:24:44.170493
+68,Recommend,Naproprofen 50mg,Medicine,2026-06-02T08:38:44.170537
+45,Recommend,🍬 Glucose tablets,Medicine,2026-06-17T21:22:44.170582
+8,Recommend,Urinary Tract Infection (UTI),Disease,2026-05-30T13:04:44.170605
+36,Click,Azithfloxacin Plus,Medicine,2026-06-12T16:31:44.170670
+12,Rating,Polio,Disease,2026-06-05T16:56:44.170695
+30,Rating,Atormin Plus,Medicine,2026-06-12T03:41:44.170738
+78,Recommend,Use warm mist humidifier continuously,Medicine,2026-06-18T17:31:44.170783
+75,Review,Conjunctivitis (Pink Eye),Disease,2026-05-29T09:20:44.170806
+89,Review,Hypothyroidism,Disease,2026-05-27T08:58:44.170826
+73,Click,Atorprazole 50mg,Medicine,2026-06-07T14:32:44.170869
+24,Recommend,Cholera,Disease,2026-06-02T12:51:44.170892
+41,Rating,Endometriosis,Disease,2026-06-10T13:40:44.170916
+82,Recommend,Omeppril 50mg,Medicine,2026-06-22T09:28:44.170966
+4,Review,Osteoporosis,Disease,2026-06-06T18:25:44.170991
+77,Click,Metforpril 50mg,Medicine,2026-06-14T10:55:44.171034
+100,Rating,Albuprazole 50mg,Medicine,2026-06-05T21:54:44.171079
+84,Recommend,Metforterol Plus,Medicine,2026-06-09T22:31:44.171124
+21,Click,Atorstatin 50mg,Medicine,2026-06-01T12:40:44.171169
+35,Rating,Albuterol Plus,Medicine,2026-06-19T07:35:44.171215
+23,Rating,Lung Cancer,Disease,2026-06-03T02:44:44.171238
+59,Click,Lisinstatin 50mg,Medicine,2026-06-23T17:52:44.171282
+49,Recommend,Albupril 50mg,Medicine,2026-06-01T19:01:44.171331
+69,Review,Psoriasis,Disease,2026-05-31T12:06:44.171355
+14,Rating,Lisinmin 50mg,Medicine,2026-06-24T06:06:44.171398
+69,Rating,Appendicitis,Disease,2026-06-08T01:06:44.171467
+98,Search,Lisinterol 50mg,Medicine,2026-06-13T03:50:44.171515
+37,Rating,Insulin (if prescribed),Medicine,2026-06-06T11:55:44.171561
+67,Click,Metforpril Plus,Medicine,2026-06-11T10:53:44.171606
+65,Search,Albumin Plus,Medicine,2026-05-25T15:05:44.171674
+18,Rating,Amlodipine 5mg,Medicine,2026-06-25T08:10:44.171722
+76,Click,Brain Tumor,Disease,2026-06-17T02:55:44.171746
+84,Click,Cerebral Palsy,Disease,2026-06-23T09:54:44.171766
+58,Recommend,Doneproate Plus,Medicine,2026-06-12T13:49:44.171808
+66,Review,Hepatitis,Disease,2026-06-08T01:37:44.171831
+99,Click,Muscular Dystrophy,Disease,2026-05-28T15:44:44.171850
+20,Click,Cirrhosis,Disease,2026-05-31T15:36:44.171870
+54,Recommend,Cytaxcin 50mg,Medicine,2026-05-25T23:21:44.171912
+81,Click,Use warm mist humidifier continuously,Medicine,2026-05-26T07:39:44.171956
+80,Recommend,Acetaminophen 500mg,Medicine,2026-05-28T22:05:44.172001
+1,Review,Dengue Fever,Disease,2026-06-18T18:57:44.172023
+61,Rating,Albuterol 50mg,Medicine,2026-06-05T18:39:44.172065
+32,Review,Levodtrigine 50mg,Medicine,2026-06-08T07:36:44.172110
+24,Click,Lisinmin Plus,Medicine,2026-06-24T08:45:44.172154
+5,Review,Endometriosis,Disease,2026-06-15T11:36:44.172180
+14,Rating,Chronic Obstructive Pulmonary Disease (COPD),Disease,2026-06-04T04:00:44.172200
+85,Review,Mumps,Disease,2026-06-19T22:52:44.172222
+75,Recommend,Brain Tumor,Disease,2026-06-01T04:19:44.172243
+48,Rating,Sickle Cell Anemia,Disease,2026-06-11T20:35:44.172263
+38,Rating,Pembrolmab Plus,Medicine,2026-05-29T05:18:44.172305
+68,Rating,Prostate Cancer,Disease,2026-06-18T18:36:44.172327
+14,Review,Pancreatic Cancer,Disease,2026-06-09T11:09:44.172347
+93,Review,Psoriasis,Disease,2026-06-16T00:01:44.172368
+41,Recommend,Ovarian Cancer,Disease,2026-06-14T09:00:44.172388
+73,Rating,Pancreatic Cancer,Disease,2026-06-09T21:48:44.172407
+24,Review,Metformin 500mg,Medicine,2026-06-19T13:32:44.172450
+4,Rating,Cerebral Palsy,Disease,2026-06-02T06:48:44.172472
+79,Rating,Azithmycin Plus,Medicine,2026-06-13T19:48:44.172515
+82,Click,Omeppril Plus,Medicine,2026-06-03T04:23:44.172559
+9,Recommend,Pembrolcin 50mg,Medicine,2026-06-15T13:32:44.172604
+88,Recommend,Azithromycin 500mg,Medicine,2026-06-06T18:38:44.172674
+23,Click,Metforterol 50mg,Medicine,2026-05-26T16:09:44.172722
+61,Search,Liver Disease,Disease,2026-06-20T17:10:44.172745
+69,Recommend,Atorprazole 50mg,Medicine,2026-06-11T14:36:44.172787
+67,Recommend,Polio,Disease,2026-06-14T20:05:44.172810
+3,Click,Gastroenteritis,Disease,2026-05-31T02:35:44.172830
+20,Recommend,Glaucoma,Disease,2026-06-12T17:05:44.172850
+22,Review,Colorectal Cancer,Disease,2026-06-06T09:44:44.172882
+97,Recommend,Esophageal Cancer,Disease,2026-06-03T12:22:44.172899
+53,Search,Albupril 50mg,Medicine,2026-06-13T22:46:44.172937
+39,Click,Cirrhosis,Disease,2026-06-22T01:49:44.172965
+5,Click,Influenza,Disease,2026-06-09T12:48:44.172983
+62,Review,Metforterol Plus,Medicine,2026-05-26T21:53:44.173021
+68,Recommend,Cholera,Disease,2026-06-01T09:47:44.173041
+67,Click,Buspirone 10mg,Medicine,2026-06-11T00:54:44.173079
+67,Search,Albuterol 50mg,Medicine,2026-06-23T15:45:44.173120
+77,Search,Cytaxnib Plus,Medicine,2026-06-24T10:06:44.173163
+99,Recommend,Albupril 50mg,Medicine,2026-06-15T16:42:44.173203
+27,Recommend,🏃 Exercise prescription,Medicine,2026-06-16T20:19:44.173243
+99,Rating,Down Syndrome,Disease,2026-06-21T08:22:44.173263
+15,Search,Mumps,Disease,2026-06-09T10:26:44.173280
+70,Recommend,Down Syndrome,Disease,2026-06-20T14:48:44.173298
+37,Review,Dontrigine 50mg,Medicine,2026-06-15T17:42:44.173335
+44,Review,Use warm mist humidifier continuously,Medicine,2026-06-24T21:42:44.173375
+87,Search,Atorstatin Plus,Medicine,2026-06-23T00:14:44.173414
+23,Review,Pancreatic Cancer,Disease,2026-05-29T14:55:44.173434
+58,Review,Azithmycin Plus,Medicine,2026-05-30T06:54:44.173475
+98,Review,Lisinprazole 50mg,Medicine,2026-05-31T23:03:44.173517
+17,Search,Prostate Cancer,Disease,2026-06-11T10:10:44.173539
+40,Rating,Albustatin 50mg,Medicine,2026-06-18T08:44:44.173597
+79,Recommend,Hyperglycemia,Disease,2026-06-19T14:41:44.173620
+86,Recommend,Urinary Tract Infection,Disease,2026-06-14T23:08:44.173638
+4,Search,Lisinmin Plus,Medicine,2026-06-09T22:45:44.173676
+22,Recommend,Osteoporosis,Disease,2026-06-07T09:07:44.173695
+14,Rating,Stroke,Disease,2026-06-22T03:04:44.173713
+84,Search,Melanoma,Disease,2026-06-11T01:02:44.173730
+53,Click,Multiple Sclerosis,Disease,2026-06-19T22:15:44.173747
+9,Recommend,Pembrolmab Plus,Medicine,2026-06-06T23:49:44.173785
+56,Review,Migraine,Disease,2026-06-03T06:28:44.173807
+85,Search,Rabies,Disease,2026-06-06T22:32:44.173826
+76,Review,Atorprazole 50mg,Medicine,2026-06-21T23:28:44.173866
+40,Rating,Pembrolmab Plus,Medicine,2026-06-03T17:50:44.173907
+49,Recommend,Metformin Plus,Medicine,2026-06-24T11:26:44.173947
+18,Review,Pancreatitis,Disease,2026-05-31T12:51:44.173967
+19,Click,Metformin 500mg,Medicine,2026-06-12T18:03:44.174005
+58,Click,Lisinmin 50mg,Medicine,2026-06-15T04:03:44.174044
+87,Recommend,Hypothyroidism,Disease,2026-06-03T02:34:44.174064
+75,Search,Malaria,Disease,2026-06-13T08:45:44.174085
+38,Search,Pembrolcin 50mg,Medicine,2026-05-26T12:39:44.174123
+91,Review,HIV/AIDS,Disease,2026-06-22T03:44:44.174143
+4,Click,Clarifloxacin Plus,Medicine,2026-06-12T17:19:44.174181
+92,Rating,Cipromycin Plus,Medicine,2026-06-08T06:57:44.174221
+23,Rating,Atorprazole 50mg,Medicine,2026-06-13T01:46:44.174261
+54,Click,Blood pressure medications,Medicine,2026-06-04T09:31:44.174301
+2,Search,Cholera,Disease,2026-06-01T21:57:44.174321
+56,Click,Metforpril 50mg,Medicine,2026-05-30T23:44:44.174360
+59,Review,Ovarian Cancer,Disease,2026-06-19T23:07:44.174380
+55,Review,Hepatitis B,Disease,2026-06-14T06:28:44.174398
+55,Review,Acetaminophen 500mg,Medicine,2026-05-28T14:24:44.174435
+92,Review,Lisinprazole Plus,Medicine,2026-06-07T19:16:44.174475
+5,Search,Psoriasis,Disease,2026-06-14T10:02:44.174496
+62,Search,Oxygen therapy if O2 saturation <92%,Medicine,2026-06-09T05:10:44.174553
+67,Search,Otitis Media (Ear Infection),Disease,2026-06-23T06:09:44.174577
+81,Search,Migraine,Disease,2026-05-30T19:20:44.174595
+79,Search,Melanoma,Disease,2026-06-01T13:09:44.174612
+59,Review,Myocardial Infarction (Heart...,Disease,2026-06-02T03:13:44.174630
+46,Recommend,Buspirone 10mg,Medicine,2026-06-02T17:52:44.174669
+39,Review,Levodtrigine Plus,Medicine,2026-06-09T19:29:44.174710
+74,Search,Eczema,Disease,2026-05-30T14:00:44.174730
+4,Recommend,Dextromethorphan cough syrup,Medicine,2026-06-09T10:45:44.174769
+36,Recommend,Fluoxetine (Prozac) 20mg,Medicine,2026-06-17T05:39:44.174809
+95,Search,Osteoarthritis,Disease,2026-06-02T08:57:44.174829
+58,Recommend,Diverticulitis,Disease,2026-05-30T15:24:44.174847
+63,Click,Typhoid Fever,Disease,2026-06-24T03:34:44.174864
+19,Review,Chronic Kidney Disease,Disease,2026-05-29T21:51:44.174882
+53,Rating,Lisinterol 50mg,Medicine,2026-06-01T17:29:44.174920
+27,Review,Gout,Disease,2026-06-23T17:23:44.174940
+97,Search,Albuterol 50mg,Medicine,2026-06-12T22:20:44.174987
+61,Review,Imbrutrex 50mg,Medicine,2026-06-03T01:09:44.175028
+34,Click,Hypothyroidism,Disease,2026-06-25T03:40:44.175052
+58,Rating,Measles,Disease,2026-06-04T12:33:44.175070
+69,Recommend,Hypothyroidism,Disease,2026-06-05T16:45:44.175088
+35,Recommend,Albumin Plus,Medicine,2026-06-22T04:58:44.175160
+75,Rating,Clarivir 50mg,Medicine,2026-06-02T05:53:44.175227
+87,Review,Marfan Syndrome,Disease,2026-06-14T15:55:44.175253
+24,Recommend,Polio,Disease,2026-06-25T11:39:44.175271
+53,Search,Polycystic Ovary Syndrome (PCOS),Disease,2026-06-11T02:25:44.175289
+93,Recommend,Sertraline 50mg,Medicine,2026-06-24T18:34:44.175327
+8,Review,Tonsillitis,Disease,2026-06-18T17:59:44.175351
+16,Search,Napropentin 50mg,Medicine,2026-06-21T00:57:44.175393
+98,Review,Colorectal Cancer,Disease,2026-05-28T09:55:44.175414
+24,Recommend,Metformin Plus,Medicine,2026-05-27T10:59:44.175452
+59,Recommend,Prader-Willi Syndrome,Disease,2026-05-27T15:50:44.175472
+99,Recommend,Lisinstatin Plus,Medicine,2026-06-23T04:50:44.175511
+8,Rating,Fluticasone (Controller) 110mcg,Medicine,2026-06-17T05:28:44.175582
+57,Search,Lisinprazole Plus,Medicine,2026-06-18T18:14:44.175623
+23,Rating,Lisinterol 50mg,Medicine,2026-06-01T00:26:44.175664
+79,Search,Rabies,Disease,2026-06-17T10:37:44.175684
+10,Search,Diabetes,Disease,2026-05-31T23:38:44.175702
+64,Click,Acne,Disease,2026-05-27T11:57:44.175719
+50,Recommend,Azithmycin 50mg,Medicine,2026-05-28T01:03:44.175757
+1,Review,Sinusitis,Disease,2026-06-09T22:12:44.175777
+52,Search,Acne,Disease,2026-06-12T14:47:44.175795
+100,Rating,Pembrolnib Plus,Medicine,2026-05-27T02:18:44.175833
+88,Recommend,Levodtrigine Plus,Medicine,2026-05-25T17:34:44.175874
+47,Review,Glaucoma,Disease,2026-06-22T22:51:44.175894
+99,Recommend,Cirrhosis,Disease,2026-06-08T12:15:44.175911
+85,Click,Metforterol Plus,Medicine,2026-05-28T09:59:44.175949
+89,Recommend,Cytaxnib 50mg,Medicine,2026-06-04T22:52:44.175990
+25,Click,Metforpril 50mg,Medicine,2026-06-01T19:24:44.176030
+63,Rating,Lisinterol 50mg,Medicine,2026-06-05T04:08:44.176070
+69,Rating,Alzheimer's Disease,Disease,2026-06-24T03:36:44.176094
+44,Search,Acetaminophen 500mg,Medicine,2026-05-30T16:57:44.176133
+67,Rating,Ulcerative Colitis,Disease,2026-05-28T20:30:44.176153
+95,Review,Dontrigine 50mg,Medicine,2026-06-23T14:30:44.176191
+63,Search,Levodroate Plus,Medicine,2026-06-06T12:24:44.176230
+90,Click,Levodtrigine Plus,Medicine,2026-06-24T03:47:44.176271
+13,Rating,Tonsillitis,Disease,2026-06-07T10:47:44.176326
+14,Search,Albumin 50mg,Medicine,2026-06-06T06:35:44.176367
+26,Rating,Metforterol Plus,Medicine,2026-06-01T16:14:44.176408
+42,Search,Myocardial Infarction (Heart...,Disease,2026-06-08T09:19:44.176429
+28,Search,Gastroenteritis,Disease,2026-06-23T10:22:44.176447
+19,Rating,Naproprofen 50mg,Medicine,2026-06-08T08:11:44.176486
+32,Review,Oncotrex Plus,Medicine,2026-05-30T17:00:44.176546
+49,Click,Metforpril 50mg,Medicine,2026-06-23T13:39:44.176591
+23,Search,Osteoarthritis,Disease,2026-05-28T04:13:44.176612
+89,Rating,Coronary Artery Disease,Disease,2026-06-20T17:22:44.176630
+67,Rating,Albupril 50mg,Medicine,2026-06-19T17:55:44.176668
+5,Review,Acetaminophen 500mg,Medicine,2026-06-06T10:59:44.176712
+39,Recommend,Atorprazole 50mg,Medicine,2026-06-18T07:32:44.176753
+68,Search,Typhoid Fever,Disease,2026-05-31T20:07:44.176774
+29,Rating,Pneumonia,Disease,2026-06-19T05:36:44.176792
+25,Search,Polycystic Ovary Syndrome (PCOS),Disease,2026-05-28T22:08:44.176809
+23,Click,Appendicitis,Disease,2026-06-23T17:16:44.176827
+37,Click,Azithmycin Plus,Medicine,2026-06-05T23:37:44.176865
+14,Search,Cirrhosis,Disease,2026-06-20T13:08:44.176886
+66,Search,Albupril 50mg,Medicine,2026-06-01T23:02:44.176925
+75,Recommend,Amoxizole Plus,Medicine,2026-06-04T03:25:44.176972
+100,Search,Oncotrex Plus,Medicine,2026-06-17T14:13:44.177015
+26,Rating,Bipolar Disorder,Disease,2026-06-09T19:08:44.177038
+7,Rating,Lisinprazole Plus,Medicine,2026-06-05T23:28:44.177078
+50,Recommend,Amoxicillin 500mg,Medicine,2026-06-18T17:17:44.177120
+35,Click,Sertraline 50mg,Medicine,2026-06-02T19:36:44.177161
+36,Click,Albuterol Plus,Medicine,2026-06-11T00:29:44.177205
+98,Recommend,Insulin (if prescribed),Medicine,2026-06-06T07:49:44.177247
+82,Review,Myocardial Infarction (Heart...,Disease,2026-06-08T06:34:44.177267
+53,Review,Pseudoephedrine 30mg,Medicine,2026-06-06T21:46:44.177307
+60,Recommend,Acycmycin Plus,Medicine,2026-06-02T06:24:44.177347
+42,Rating,Williams Syndrome,Disease,2026-05-26T19:30:44.177367
+74,Search,🧘 Cognitive Behavioral Therapy,Medicine,2026-06-23T21:53:44.177406
+99,Review,Albuterol Plus,Medicine,2026-06-12T21:48:44.177447
+90,Search,Albupril Plus,Medicine,2026-06-22T19:51:44.177583
+2,Rating,Chickenpox,Disease,2026-06-14T04:24:44.177614
+83,Search,Albuterol Plus,Medicine,2026-06-16T07:54:44.177661
+59,Review,Anemia,Disease,2026-06-10T22:50:44.177684
+18,Rating,Blood pressure medications,Medicine,2026-06-13T17:10:44.177724
+91,Search,Bipolar Disorder,Disease,2026-06-12T15:18:44.177744
+68,Search,Lisinterol 50mg,Medicine,2026-06-16T15:00:44.177783
+70,Review,Spina Bifida,Disease,2026-06-04T11:00:44.177803
+43,Search,Polio,Disease,2026-06-14T12:32:44.177821
+50,Recommend,Alprazolam 0.25mg,Medicine,2026-06-14T02:28:44.177872
+83,Review,Mumps,Disease,2026-06-03T07:31:44.177892
+43,Click,Pneumocystis Pneumonia (PCP),Disease,2026-06-09T13:51:44.177910
+75,Click,Sickle Cell Anemia,Disease,2026-06-18T03:17:44.177928
+35,Review,Eating Disorders (Anorexia,Disease,2026-06-24T11:16:44.177945
+45,Rating,Albuterol 50mg,Medicine,2026-05-30T10:09:44.177982
+91,Review,Melanoma,Disease,2026-05-28T04:11:44.178002
+80,Recommend,Prader-Willi Syndrome,Disease,2026-05-31T11:27:44.178019
+59,Search,Azithfloxacin Plus,Medicine,2026-06-20T04:35:44.178057
+14,Click,Omepmin 50mg,Medicine,2026-06-20T22:30:44.178096
+27,Review,Alzheimer's Disease,Disease,2026-06-15T23:56:44.178116
+70,Click,Atorprazole Plus,Medicine,2026-06-10T13:58:44.178154
+3,Recommend,Donezil Plus,Medicine,2026-05-29T05:46:44.178193
+67,Recommend,Metforterol Plus,Medicine,2026-06-04T16:49:44.178233
+42,Rating,Prostate Cancer,Disease,2026-06-08T20:11:44.178255
+59,Recommend,Williams Syndrome,Disease,2026-05-31T04:29:44.178273
+34,Click,Atorpril 50mg,Medicine,2026-06-16T12:30:44.178311
+46,Recommend,Cipromycin 50mg,Medicine,2026-06-06T07:54:44.178350
+69,Recommend,Omepprazole 50mg,Medicine,2026-05-29T14:55:44.178389
+86,Click,Cytaxstar Plus,Medicine,2026-06-24T03:03:44.178428
+17,Rating,Metformin Plus,Medicine,2026-06-18T19:54:44.178468
+5,Recommend,Cholera,Disease,2026-06-13T23:05:44.178487
+21,Review,Levodroate Plus,Medicine,2026-06-25T00:40:44.178550
+64,Click,Esophageal Cancer,Disease,2026-06-21T12:52:44.178573
+70,Review,Doneproate 50mg,Medicine,2026-06-15T21:42:44.178611
+38,Review,Systemic Lupus Erythematosus...,Disease,2026-06-06T13:41:44.178631
+57,Recommend,Rubella,Disease,2026-06-10T12:31:44.178648
+87,Review,Metforpril 50mg,Medicine,2026-06-12T17:46:44.178685
+29,Rating,Omeppril Plus,Medicine,2026-06-23T17:58:44.178724
+25,Review,Spina Bifida,Disease,2026-05-27T05:27:44.178744
+3,Search,Kidney Cancer,Disease,2026-06-03T16:34:44.178764
+66,Rating,Lisinstatin Plus,Medicine,2026-06-05T18:07:44.178803
+8,Recommend,Azithfloxacin Plus,Medicine,2026-05-29T00:16:44.178842
+50,Recommend,Lisinmin 50mg,Medicine,2026-06-14T04:11:44.178881
+72,Search,Cytaxnib Plus,Medicine,2026-06-10T14:13:44.178921
+57,Recommend,Acetaminophen for fever and pain,Medicine,2026-05-27T23:53:44.178966
+54,Click,Osteomyelitis,Disease,2026-06-23T09:26:44.178989
+39,Rating,Measles,Disease,2026-06-15T10:40:44.179006
+76,Rating,Atorstatin 50mg,Medicine,2026-06-05T05:13:44.179043
+23,Review,Pembrolmab Plus,Medicine,2026-06-01T09:27:44.179082
+24,Rating,Metforpril Plus,Medicine,2026-06-24T03:46:44.179122
+75,Recommend,Atorpril Plus,Medicine,2026-06-11T06:38:44.179161
+1,Click,Azithvir 50mg,Medicine,2026-06-04T17:09:44.179200
+16,Recommend,Metforpril Plus,Medicine,2026-05-26T14:58:44.179239
+32,Search,Sertraline (Zoloft) 50mg,Medicine,2026-06-10T11:01:44.179278
+96,Recommend,Muscular Dystrophy,Disease,2026-06-12T04:59:44.179298
+88,Rating,Tetanus,Disease,2026-06-22T02:07:44.179318
+94,Review,Doneproate 50mg,Medicine,2026-06-19T19:36:44.179355
+19,Recommend,Pembrolmab Plus,Medicine,2026-06-21T02:29:44.179394
+7,Recommend,Lisinmin 50mg,Medicine,2026-05-27T02:36:44.179432
+38,Recommend,Bipolar Disorder,Disease,2026-06-09T06:50:44.179452
+81,Click,Osteomyelitis,Disease,2026-06-01T08:05:44.179469
+42,Recommend,Polycystic Ovary Syndrome (PCOS),Disease,2026-05-31T04:22:44.179486
+88,Recommend,Albumin 50mg,Medicine,2026-06-14T09:39:44.179550
+18,Review,Lisinstatin Plus,Medicine,2026-06-10T00:18:44.179589
+21,Search,Ibuprofen 400mg,Medicine,2026-06-18T06:49:44.179629
+72,Review,Measles,Disease,2026-05-28T19:54:44.179649
+71,Search,Levodroate 50mg,Medicine,2026-06-23T09:47:44.179689
+17,Search,Metforstatin Plus,Medicine,2026-06-03T02:31:44.179729
+57,Review,Glaucoma,Disease,2026-06-19T15:20:44.179749
+4,Search,Lisinterol Plus,Medicine,2026-06-03T08:55:44.179786
+30,Recommend,Use warm mist humidifier continuously,Medicine,2026-06-22T23:55:44.179825
+98,Search,Lisinstatin 50mg,Medicine,2026-06-10T00:37:44.179864
+26,Search,Metformin 50mg,Medicine,2026-06-08T19:36:44.179902
+61,Search,Appendicitis,Disease,2026-06-23T03:57:44.179922
+2,Search,Osteoporosis,Disease,2026-06-18T18:42:44.179939
+26,Click,Anemia,Disease,2026-06-23T08:45:44.179955
+96,Recommend,Gout,Disease,2026-06-14T07:45:44.179972
+65,Review,Pembrolmab Plus,Medicine,2026-06-23T09:47:44.180009
+75,Search,Rabies,Disease,2026-06-19T04:29:44.180028
+97,Review,Azithromycin 500mg,Medicine,2026-06-22T06:41:44.180065
+65,Rating,Clarifloxacin 50mg,Medicine,2026-06-19T22:56:44.180104
+14,Click,Hepatitis,Disease,2026-06-12T07:07:44.180123
+30,Rating,Lisinstatin 50mg,Medicine,2026-06-21T23:32:44.180160
+67,Click,Pembroltrex 50mg,Medicine,2026-06-03T04:04:44.180198
+93,Search,Oseltamivir (Tamiflu) 75mg,Medicine,2026-06-22T01:21:44.180238
+59,Review,Polycystic Ovary Syndrome (PCOS),Disease,2026-05-29T23:25:44.180257
+71,Rating,Lisinterol 50mg,Medicine,2026-06-12T06:45:44.180295
+9,Rating,Hemorrhoids,Disease,2026-06-20T12:56:44.180317
+63,Search,Atorprazole Plus,Medicine,2026-06-03T16:34:44.180355
+16,Click,Pembrolmab Plus,Medicine,2026-06-07T09:52:44.180395
+22,Search,Omeppril 50mg,Medicine,2026-06-15T07:01:44.180434
+52,Search,Acycmycin 50mg,Medicine,2026-06-01T22:22:44.180476
+98,Review,Sepsis,Disease,2026-05-30T17:14:44.180521
+46,Rating,Hypertension,Disease,2026-06-09T21:22:44.180540
+19,Rating,Albumin 50mg,Medicine,2026-06-09T22:25:44.180579
+81,Click,Atorpril 50mg,Medicine,2026-06-24T11:08:44.180619
+87,Search,Hepatitis,Disease,2026-06-05T16:19:44.180638
+20,Recommend,Breast Cancer,Disease,2026-06-01T10:57:44.180656
+97,Review,Stroke,Disease,2026-06-11T07:21:44.180672
+85,Rating,Doneproate 50mg,Medicine,2026-06-08T02:48:44.180709
+70,Review,Albupril Plus,Medicine,2026-06-23T23:43:44.180748
+16,Rating,Lisinterol 50mg,Medicine,2026-06-12T23:10:44.180788
+5,Search,Metformin 50mg,Medicine,2026-05-29T03:43:44.180826
+91,Click,Lisinterol 50mg,Medicine,2026-06-15T15:15:44.180865
+63,Search,Lung Cancer,Disease,2026-06-03T19:56:44.180885
+70,Review,Atorprazole Plus,Medicine,2026-05-29T08:07:44.180922
+8,Rating,Clarifloxacin Plus,Medicine,2026-06-12T17:56:44.180967
+46,Recommend,Metforpril Plus,Medicine,2026-06-07T12:31:44.181009
+47,Recommend,Obsessive-Compulsive Disorde...,Disease,2026-06-24T17:18:44.181028
+49,Search,Valpopa Plus,Medicine,2026-06-12T02:36:44.181066
+85,Click,Metforpril Plus,Medicine,2026-06-15T19:34:44.181105
+89,Search,Cataracts,Disease,2026-06-15T08:38:44.181125
+69,Recommend,Metformin 50mg,Medicine,2026-05-29T00:03:44.181161
+66,Rating,Omepmin 50mg,Medicine,2026-06-09T19:38:44.181200
+41,Rating,Fibromyalgia,Disease,2026-06-07T09:48:44.181220
+63,Search,Coronary Artery Disease,Disease,2026-06-14T22:07:44.181237
+55,Click,Acetaminophen 500mg,Medicine,2026-06-25T14:02:01.141442
+55,Click,Acetaminophen 500mg,Medicine,2026-06-25T14:07:11.124952
+55,Search,Asthma,Disease,2026-06-25T14:14:46.119986
+55,Click,Acetaminophen 500mg,Medicine,2026-06-25T14:15:07.351622
+55,Click,Acetaminophen 500mg,Medicine,2026-06-25T14:18:25.905524
+23,Click,Acetaminophen 500mg,Medicine,2026-06-25T14:21:53.942889
+55,Search,Chronic Obstructive Pulmonary...,Disease,2026-06-25T17:24:11.359515

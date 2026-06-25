@@ -1,0 +1,1006 @@
+user_id,medicine_id,rating,review_text,sentiment
+1,63,3.7,"It is fine, does the job but nothing special.",Neutral
+1,58,3.4,Decent effectiveness but had some mild fatigue.,Neutral
+1,36,3.8,"Standard medication, neither outstanding nor bad.",Neutral
+1,189,4.3,"Very satisfied with this medication, minor side effects but worth it.",Positive
+1,27,3.4,It worked okay but took a long time to see results.,Neutral
+1,174,3.4,Decent effectiveness but had some mild fatigue.,Neutral
+1,190,4.3,"Very satisfied with this medication, minor side effects but worth it.",Positive
+1,229,3.9,"Standard medication, neither outstanding nor bad.",Neutral
+1,140,3.3,"Standard medication, neither outstanding nor bad.",Neutral
+2,8,3.8,"It is fine, does the job but nothing special.",Neutral
+2,24,3.3,"Average medicine, symptoms improved slightly.",Neutral
+2,56,3.3,"It is fine, does the job but nothing special.",Neutral
+2,60,3.6,"Standard medication, neither outstanding nor bad.",Neutral
+2,130,2.5,"Had an allergic reaction, had to stop immediately.",Negative
+3,180,2.6,Decent effectiveness but had some mild fatigue.,Neutral
+3,140,3.2,Decent effectiveness but had some mild fatigue.,Neutral
+3,108,3.0,"Standard medication, neither outstanding nor bad.",Neutral
+3,57,3.7,"Standard medication, neither outstanding nor bad.",Neutral
+3,115,3.0,"It is fine, does the job but nothing special.",Neutral
+3,151,2.8,"It is fine, does the job but nothing special.",Neutral
+3,72,5.0,"Very satisfied with this medication, minor side effects but worth it.",Positive
+3,208,3.4,"Average medicine, symptoms improved slightly.",Neutral
+3,223,3.5,"Average medicine, symptoms improved slightly.",Neutral
+3,2,3.8,"Standard medication, neither outstanding nor bad.",Neutral
+3,195,3.2,"It is fine, does the job but nothing special.",Neutral
+3,207,3.6,"Average medicine, symptoms improved slightly.",Neutral
+3,41,2.9,"It is fine, does the job but nothing special.",Neutral
+3,179,3.7,It worked okay but took a long time to see results.,Neutral
+3,109,3.2,Decent effectiveness but had some mild fatigue.,Neutral
+4,56,3.4,"It is fine, does the job but nothing special.",Neutral
+4,246,3.2,"It is fine, does the job but nothing special.",Neutral
+4,196,4.4,"Worked exactly as expected, highly recommend.",Positive
+4,87,3.5,"Average medicine, symptoms improved slightly.",Neutral
+4,27,3.0,"It is fine, does the job but nothing special.",Neutral
+4,24,3.9,It worked okay but took a long time to see results.,Neutral
+4,98,2.9,"Average medicine, symptoms improved slightly.",Neutral
+5,155,3.6,"Standard medication, neither outstanding nor bad.",Neutral
+5,68,2.5,"Not satisfied, too expensive and ineffective.",Negative
+5,207,2.8,Decent effectiveness but had some mild fatigue.,Neutral
+5,12,4.6,This medicine is highly effective and helped me recover fast.,Positive
+5,187,3.9,"It is fine, does the job but nothing special.",Neutral
+5,118,3.6,It worked okay but took a long time to see results.,Neutral
+5,138,3.4,"Standard medication, neither outstanding nor bad.",Neutral
+5,32,3.3,"It is fine, does the job but nothing special.",Neutral
+5,250,2.8,It worked okay but took a long time to see results.,Neutral
+5,237,3.1,"Average medicine, symptoms improved slightly.",Neutral
+6,76,4.3,"Worked exactly as expected, highly recommend.",Positive
+6,213,4.0,Excellent response! My symptoms cleared up in a few days.,Positive
+6,161,3.7,It worked okay but took a long time to see results.,Neutral
+6,159,2.6,"It is fine, does the job but nothing special.",Neutral
+6,227,3.7,Decent effectiveness but had some mild fatigue.,Neutral
+6,221,4.3,"Very satisfied with this medication, minor side effects but worth it.",Positive
+6,93,3.2,"Standard medication, neither outstanding nor bad.",Neutral
+6,148,3.8,"It is fine, does the job but nothing special.",Neutral
+6,50,4.0,This medicine is highly effective and helped me recover fast.,Positive
+6,181,4.0,"Very satisfied with this medication, minor side effects but worth it.",Positive
+6,18,3.1,"Standard medication, neither outstanding nor bad.",Neutral
+6,12,3.3,"It is fine, does the job but nothing special.",Neutral
+6,170,3.7,Decent effectiveness but had some mild fatigue.,Neutral
+7,219,4.0,"Worked exactly as expected, highly recommend.",Positive
+7,60,3.3,"Standard medication, neither outstanding nor bad.",Neutral
+7,222,3.4,It worked okay but took a long time to see results.,Neutral
+7,26,2.9,"Standard medication, neither outstanding nor bad.",Neutral
+7,98,2.9,It worked okay but took a long time to see results.,Neutral
+7,72,3.9,"Average medicine, symptoms improved slightly.",Neutral
+8,95,4.2,"Very satisfied with this medication, minor side effects but worth it.",Positive
+8,91,3.5,"Average medicine, symptoms improved slightly.",Neutral
+8,54,4.0,This medicine is highly effective and helped me recover fast.,Positive
+8,172,4.7,"Worked exactly as expected, highly recommend.",Positive
+8,69,3.2,It worked okay but took a long time to see results.,Neutral
+8,180,3.7,It worked okay but took a long time to see results.,Neutral
+8,240,4.3,"Worked exactly as expected, highly recommend.",Positive
+9,187,3.5,"Average medicine, symptoms improved slightly.",Neutral
+9,63,4.3,"Very satisfied with this medication, minor side effects but worth it.",Positive
+9,42,2.2,Felt dizzy and had bad side effects after taking it.,Negative
+9,119,3.9,It worked okay but took a long time to see results.,Neutral
+9,98,3.5,Decent effectiveness but had some mild fatigue.,Neutral
+9,70,3.4,It worked okay but took a long time to see results.,Neutral
+9,237,3.5,Decent effectiveness but had some mild fatigue.,Neutral
+9,164,2.5,"Extremely slow recovery, not effective.",Negative
+9,177,3.4,Decent effectiveness but had some mild fatigue.,Neutral
+9,143,3.7,"It is fine, does the job but nothing special.",Neutral
+9,57,4.2,Excellent response! My symptoms cleared up in a few days.,Positive
+9,176,3.2,"Average medicine, symptoms improved slightly.",Neutral
+9,84,3.1,"Standard medication, neither outstanding nor bad.",Neutral
+10,207,3.2,"It is fine, does the job but nothing special.",Neutral
+10,81,4.0,"Great relief from symptoms, would recommend to others.",Positive
+10,103,3.7,"Average medicine, symptoms improved slightly.",Neutral
+10,69,3.2,"Average medicine, symptoms improved slightly.",Neutral
+10,17,3.8,"Average medicine, symptoms improved slightly.",Neutral
+11,168,3.5,It worked okay but took a long time to see results.,Neutral
+11,128,4.0,"Great relief from symptoms, would recommend to others.",Positive
+11,102,3.1,"It is fine, does the job but nothing special.",Neutral
+11,227,3.3,"Standard medication, neither outstanding nor bad.",Neutral
+11,235,3.3,"Average medicine, symptoms improved slightly.",Neutral
+11,165,2.8,"It is fine, does the job but nothing special.",Neutral
+11,118,3.6,"Standard medication, neither outstanding nor bad.",Neutral
+11,37,3.6,"Average medicine, symptoms improved slightly.",Neutral
+12,191,3.5,"Average medicine, symptoms improved slightly.",Neutral
+12,144,3.4,"It is fine, does the job but nothing special.",Neutral
+12,138,2.8,Decent effectiveness but had some mild fatigue.,Neutral
+12,68,3.3,"It is fine, does the job but nothing special.",Neutral
+12,192,3.3,Decent effectiveness but had some mild fatigue.,Neutral
+12,150,3.1,It worked okay but took a long time to see results.,Neutral
+12,110,3.4,"It is fine, does the job but nothing special.",Neutral
+12,230,3.7,Decent effectiveness but had some mild fatigue.,Neutral
+13,36,4.4,"Great relief from symptoms, would recommend to others.",Positive
+13,131,3.6,"Average medicine, symptoms improved slightly.",Neutral
+13,127,3.6,It worked okay but took a long time to see results.,Neutral
+13,24,3.5,"It is fine, does the job but nothing special.",Neutral
+13,194,2.5,"Extremely slow recovery, not effective.",Negative
+13,13,3.5,"Standard medication, neither outstanding nor bad.",Neutral
+13,221,4.5,"Very satisfied with this medication, minor side effects but worth it.",Positive
+13,29,4.7,"Worked exactly as expected, highly recommend.",Positive
+14,109,3.4,Decent effectiveness but had some mild fatigue.,Neutral
+14,153,3.7,"It is fine, does the job but nothing special.",Neutral
+14,17,3.5,Decent effectiveness but had some mild fatigue.,Neutral
+14,99,2.9,"Average medicine, symptoms improved slightly.",Neutral
+14,98,4.1,"Worked exactly as expected, highly recommend.",Positive
+14,120,3.9,"It is fine, does the job but nothing special.",Neutral
+14,136,3.9,It worked okay but took a long time to see results.,Neutral
+14,65,3.0,"Average medicine, symptoms improved slightly.",Neutral
+14,249,4.2,"Worked exactly as expected, highly recommend.",Positive
+14,142,2.8,"Standard medication, neither outstanding nor bad.",Neutral
+14,221,3.8,Decent effectiveness but had some mild fatigue.,Neutral
+14,242,4.6,"Great relief from symptoms, would recommend to others.",Positive
+14,3,3.0,Decent effectiveness but had some mild fatigue.,Neutral
+14,175,3.2,Decent effectiveness but had some mild fatigue.,Neutral
+14,185,3.5,It worked okay but took a long time to see results.,Neutral
+15,88,4.2,"Worked exactly as expected, highly recommend.",Positive
+15,29,2.7,Decent effectiveness but had some mild fatigue.,Neutral
+15,76,3.5,It worked okay but took a long time to see results.,Neutral
+15,112,3.0,"Standard medication, neither outstanding nor bad.",Neutral
+15,41,3.7,It worked okay but took a long time to see results.,Neutral
+15,117,3.0,"Standard medication, neither outstanding nor bad.",Neutral
+15,1,5.0,"Worked exactly as expected, highly recommend.",Positive
+15,245,3.1,Decent effectiveness but had some mild fatigue.,Neutral
+15,185,3.3,"Average medicine, symptoms improved slightly.",Neutral
+15,225,3.9,"Standard medication, neither outstanding nor bad.",Neutral
+15,68,2.9,Decent effectiveness but had some mild fatigue.,Neutral
+15,249,3.6,"Average medicine, symptoms improved slightly.",Neutral
+15,129,4.2,Excellent response! My symptoms cleared up in a few days.,Positive
+15,196,2.7,"Standard medication, neither outstanding nor bad.",Neutral
+15,46,3.6,Decent effectiveness but had some mild fatigue.,Neutral
+16,130,3.6,"Average medicine, symptoms improved slightly.",Neutral
+16,156,3.9,It worked okay but took a long time to see results.,Neutral
+16,51,2.9,It worked okay but took a long time to see results.,Neutral
+16,40,2.8,Decent effectiveness but had some mild fatigue.,Neutral
+16,96,3.8,"It is fine, does the job but nothing special.",Neutral
+16,196,3.6,It worked okay but took a long time to see results.,Neutral
+16,42,3.6,"Standard medication, neither outstanding nor bad.",Neutral
+16,139,3.7,Decent effectiveness but had some mild fatigue.,Neutral
+16,245,3.2,"Average medicine, symptoms improved slightly.",Neutral
+16,200,3.6,It worked okay but took a long time to see results.,Neutral
+16,237,3.6,Decent effectiveness but had some mild fatigue.,Neutral
+16,136,3.1,Decent effectiveness but had some mild fatigue.,Neutral
+16,236,4.4,"Worked exactly as expected, highly recommend.",Positive
+16,1,4.7,Excellent response! My symptoms cleared up in a few days.,Positive
+16,154,2.9,"Average medicine, symptoms improved slightly.",Neutral
+17,29,3.8,"Average medicine, symptoms improved slightly.",Neutral
+17,238,3.0,"Standard medication, neither outstanding nor bad.",Neutral
+17,93,3.9,Decent effectiveness but had some mild fatigue.,Neutral
+17,225,4.1,"Great relief from symptoms, would recommend to others.",Positive
+17,213,3.1,"Standard medication, neither outstanding nor bad.",Neutral
+18,62,4.0,"Very satisfied with this medication, minor side effects but worth it.",Positive
+18,225,3.7,"Average medicine, symptoms improved slightly.",Neutral
+18,146,3.9,Decent effectiveness but had some mild fatigue.,Neutral
+18,243,4.4,"Worked exactly as expected, highly recommend.",Positive
+18,21,3.4,Decent effectiveness but had some mild fatigue.,Neutral
+19,251,3.1,Decent effectiveness but had some mild fatigue.,Neutral
+19,195,3.1,It worked okay but took a long time to see results.,Neutral
+19,137,3.1,"It is fine, does the job but nothing special.",Neutral
+19,197,3.5,It worked okay but took a long time to see results.,Neutral
+19,33,3.7,"Average medicine, symptoms improved slightly.",Neutral
+19,169,3.6,"Average medicine, symptoms improved slightly.",Neutral
+20,136,3.9,"It is fine, does the job but nothing special.",Neutral
+20,224,4.5,"Great relief from symptoms, would recommend to others.",Positive
+20,156,4.2,"Very satisfied with this medication, minor side effects but worth it.",Positive
+20,109,3.4,It worked okay but took a long time to see results.,Neutral
+20,247,4.9,"Worked exactly as expected, highly recommend.",Positive
+20,55,3.8,It worked okay but took a long time to see results.,Neutral
+20,238,3.1,Decent effectiveness but had some mild fatigue.,Neutral
+20,139,3.0,"Standard medication, neither outstanding nor bad.",Neutral
+20,194,3.7,It worked okay but took a long time to see results.,Neutral
+21,172,3.4,"It is fine, does the job but nothing special.",Neutral
+21,167,3.9,Decent effectiveness but had some mild fatigue.,Neutral
+21,96,3.7,Decent effectiveness but had some mild fatigue.,Neutral
+21,113,3.5,"Standard medication, neither outstanding nor bad.",Neutral
+21,231,3.1,"It is fine, does the job but nothing special.",Neutral
+21,133,2.7,Decent effectiveness but had some mild fatigue.,Neutral
+21,116,3.3,It worked okay but took a long time to see results.,Neutral
+21,31,3.9,"Average medicine, symptoms improved slightly.",Neutral
+21,64,3.6,"It is fine, does the job but nothing special.",Neutral
+21,58,2.9,It worked okay but took a long time to see results.,Neutral
+21,17,3.6,"Standard medication, neither outstanding nor bad.",Neutral
+22,142,3.7,"Standard medication, neither outstanding nor bad.",Neutral
+22,59,3.1,Decent effectiveness but had some mild fatigue.,Neutral
+22,151,3.6,"Standard medication, neither outstanding nor bad.",Neutral
+22,57,3.5,"Average medicine, symptoms improved slightly.",Neutral
+22,2,2.9,It worked okay but took a long time to see results.,Neutral
+22,19,4.7,"Worked exactly as expected, highly recommend.",Positive
+22,182,3.8,Decent effectiveness but had some mild fatigue.,Neutral
+22,162,4.0,"Worked exactly as expected, highly recommend.",Positive
+22,16,4.0,This medicine is highly effective and helped me recover fast.,Positive
+22,18,2.8,"Average medicine, symptoms improved slightly.",Neutral
+22,232,3.0,It worked okay but took a long time to see results.,Neutral
+22,9,3.8,It worked okay but took a long time to see results.,Neutral
+22,221,4.8,"Very satisfied with this medication, minor side effects but worth it.",Positive
+22,85,3.8,"It is fine, does the job but nothing special.",Neutral
+23,172,5.0,This medicine is highly effective and helped me recover fast.,Positive
+23,125,3.8,It worked okay but took a long time to see results.,Neutral
+23,55,4.1,Excellent response! My symptoms cleared up in a few days.,Positive
+23,139,4.0,"Great relief from symptoms, would recommend to others.",Positive
+23,34,3.8,"Average medicine, symptoms improved slightly.",Neutral
+23,186,3.3,"It is fine, does the job but nothing special.",Neutral
+23,240,3.9,"It is fine, does the job but nothing special.",Neutral
+23,226,3.1,Decent effectiveness but had some mild fatigue.,Neutral
+23,147,3.4,"Standard medication, neither outstanding nor bad.",Neutral
+24,207,3.3,"It is fine, does the job but nothing special.",Neutral
+24,105,3.5,"Standard medication, neither outstanding nor bad.",Neutral
+24,49,4.7,Excellent response! My symptoms cleared up in a few days.,Positive
+24,25,2.6,"It is fine, does the job but nothing special.",Neutral
+24,169,3.8,It worked okay but took a long time to see results.,Neutral
+24,111,2.7,"It is fine, does the job but nothing special.",Neutral
+24,91,3.3,"Standard medication, neither outstanding nor bad.",Neutral
+24,109,4.0,"Worked exactly as expected, highly recommend.",Positive
+24,106,3.5,Decent effectiveness but had some mild fatigue.,Neutral
+24,120,3.0,It worked okay but took a long time to see results.,Neutral
+24,222,4.1,"Very satisfied with this medication, minor side effects but worth it.",Positive
+24,187,3.8,"Average medicine, symptoms improved slightly.",Neutral
+25,104,3.1,"It is fine, does the job but nothing special.",Neutral
+25,187,3.6,"It is fine, does the job but nothing special.",Neutral
+25,87,4.5,Excellent response! My symptoms cleared up in a few days.,Positive
+25,205,3.2,Decent effectiveness but had some mild fatigue.,Neutral
+25,221,4.6,This medicine is highly effective and helped me recover fast.,Positive
+26,49,3.8,Decent effectiveness but had some mild fatigue.,Neutral
+26,138,2.5,"Not satisfied, too expensive and ineffective.",Negative
+26,115,3.6,Decent effectiveness but had some mild fatigue.,Neutral
+26,36,3.2,It worked okay but took a long time to see results.,Neutral
+26,109,3.9,"It is fine, does the job but nothing special.",Neutral
+26,47,3.1,Decent effectiveness but had some mild fatigue.,Neutral
+26,72,4.4,Excellent response! My symptoms cleared up in a few days.,Positive
+26,119,3.8,It worked okay but took a long time to see results.,Neutral
+27,207,3.9,"It is fine, does the job but nothing special.",Neutral
+27,221,2.9,It worked okay but took a long time to see results.,Neutral
+27,220,3.3,"Average medicine, symptoms improved slightly.",Neutral
+27,141,3.3,"Standard medication, neither outstanding nor bad.",Neutral
+27,26,3.2,It worked okay but took a long time to see results.,Neutral
+27,13,4.4,This medicine is highly effective and helped me recover fast.,Positive
+27,167,3.7,Decent effectiveness but had some mild fatigue.,Neutral
+27,139,2.9,"Average medicine, symptoms improved slightly.",Neutral
+27,215,4.0,Excellent response! My symptoms cleared up in a few days.,Positive
+27,4,4.6,"Great relief from symptoms, would recommend to others.",Positive
+27,249,4.0,Excellent response! My symptoms cleared up in a few days.,Positive
+27,24,2.7,It worked okay but took a long time to see results.,Neutral
+28,125,3.3,"Standard medication, neither outstanding nor bad.",Neutral
+28,124,4.1,Excellent response! My symptoms cleared up in a few days.,Positive
+28,55,3.1,"Standard medication, neither outstanding nor bad.",Neutral
+28,222,3.7,"Average medicine, symptoms improved slightly.",Neutral
+28,103,3.9,"Average medicine, symptoms improved slightly.",Neutral
+28,232,3.0,Decent effectiveness but had some mild fatigue.,Neutral
+28,16,3.5,"Average medicine, symptoms improved slightly.",Neutral
+28,43,1.9,"Not satisfied, too expensive and ineffective.",Negative
+28,98,3.0,It worked okay but took a long time to see results.,Neutral
+28,1,3.4,Decent effectiveness but had some mild fatigue.,Neutral
+28,100,2.9,"Average medicine, symptoms improved slightly.",Neutral
+29,109,4.3,Excellent response! My symptoms cleared up in a few days.,Positive
+29,179,2.8,"Standard medication, neither outstanding nor bad.",Neutral
+29,246,3.3,Decent effectiveness but had some mild fatigue.,Neutral
+29,188,3.6,"Average medicine, symptoms improved slightly.",Neutral
+29,201,4.2,This medicine is highly effective and helped me recover fast.,Positive
+29,143,2.8,It worked okay but took a long time to see results.,Neutral
+29,170,4.1,Excellent response! My symptoms cleared up in a few days.,Positive
+29,184,3.5,It worked okay but took a long time to see results.,Neutral
+29,125,3.0,Decent effectiveness but had some mild fatigue.,Neutral
+30,56,3.7,"Average medicine, symptoms improved slightly.",Neutral
+30,248,3.6,"Standard medication, neither outstanding nor bad.",Neutral
+30,15,3.2,Decent effectiveness but had some mild fatigue.,Neutral
+30,149,3.5,It worked okay but took a long time to see results.,Neutral
+30,189,3.3,"Average medicine, symptoms improved slightly.",Neutral
+30,139,3.6,Decent effectiveness but had some mild fatigue.,Neutral
+30,16,3.8,It worked okay but took a long time to see results.,Neutral
+30,192,4.3,Excellent response! My symptoms cleared up in a few days.,Positive
+30,81,2.9,"It is fine, does the job but nothing special.",Neutral
+31,123,4.6,"Great relief from symptoms, would recommend to others.",Positive
+31,129,2.5,Felt dizzy and had bad side effects after taking it.,Negative
+31,236,3.4,It worked okay but took a long time to see results.,Neutral
+31,219,3.8,"It is fine, does the job but nothing special.",Neutral
+31,136,3.6,"It is fine, does the job but nothing special.",Neutral
+31,41,3.2,Decent effectiveness but had some mild fatigue.,Neutral
+31,15,3.4,"Standard medication, neither outstanding nor bad.",Neutral
+31,246,3.3,"Standard medication, neither outstanding nor bad.",Neutral
+31,131,3.2,It worked okay but took a long time to see results.,Neutral
+31,21,3.9,"It is fine, does the job but nothing special.",Neutral
+31,218,3.7,"Standard medication, neither outstanding nor bad.",Neutral
+31,48,3.2,"Average medicine, symptoms improved slightly.",Neutral
+31,18,3.9,"Standard medication, neither outstanding nor bad.",Neutral
+31,153,3.7,It worked okay but took a long time to see results.,Neutral
+32,31,3.9,"Standard medication, neither outstanding nor bad.",Neutral
+32,242,3.8,Decent effectiveness but had some mild fatigue.,Neutral
+32,228,3.1,"It is fine, does the job but nothing special.",Neutral
+32,146,3.2,It worked okay but took a long time to see results.,Neutral
+32,64,3.9,It worked okay but took a long time to see results.,Neutral
+32,149,3.8,"It is fine, does the job but nothing special.",Neutral
+32,153,3.5,"It is fine, does the job but nothing special.",Neutral
+32,11,4.6,"Worked exactly as expected, highly recommend.",Positive
+32,159,4.1,This medicine is highly effective and helped me recover fast.,Positive
+32,21,3.2,"It is fine, does the job but nothing special.",Neutral
+32,108,3.8,"It is fine, does the job but nothing special.",Neutral
+33,172,4.4,This medicine is highly effective and helped me recover fast.,Positive
+33,184,3.4,It worked okay but took a long time to see results.,Neutral
+33,81,4.0,"Very satisfied with this medication, minor side effects but worth it.",Positive
+33,62,3.9,"Standard medication, neither outstanding nor bad.",Neutral
+33,68,3.9,"Average medicine, symptoms improved slightly.",Neutral
+33,102,4.2,This medicine is highly effective and helped me recover fast.,Positive
+33,34,3.5,"Average medicine, symptoms improved slightly.",Neutral
+33,166,3.8,Decent effectiveness but had some mild fatigue.,Neutral
+34,238,3.3,"Standard medication, neither outstanding nor bad.",Neutral
+34,193,3.7,"Standard medication, neither outstanding nor bad.",Neutral
+34,240,3.4,"Standard medication, neither outstanding nor bad.",Neutral
+34,19,3.5,Decent effectiveness but had some mild fatigue.,Neutral
+34,3,3.8,"It is fine, does the job but nothing special.",Neutral
+34,118,3.1,"Standard medication, neither outstanding nor bad.",Neutral
+34,160,4.5,"Great relief from symptoms, would recommend to others.",Positive
+34,145,3.0,Decent effectiveness but had some mild fatigue.,Neutral
+34,26,2.9,"It is fine, does the job but nothing special.",Neutral
+34,138,4.1,"Great relief from symptoms, would recommend to others.",Positive
+35,239,3.9,"Standard medication, neither outstanding nor bad.",Neutral
+35,90,3.8,"It is fine, does the job but nothing special.",Neutral
+35,226,3.8,It worked okay but took a long time to see results.,Neutral
+35,18,3.5,It worked okay but took a long time to see results.,Neutral
+35,63,3.1,"Standard medication, neither outstanding nor bad.",Neutral
+35,95,3.5,"Average medicine, symptoms improved slightly.",Neutral
+35,73,3.2,"It is fine, does the job but nothing special.",Neutral
+36,181,4.0,"Worked exactly as expected, highly recommend.",Positive
+36,78,3.4,"Average medicine, symptoms improved slightly.",Neutral
+36,157,3.1,"It is fine, does the job but nothing special.",Neutral
+36,252,3.3,Decent effectiveness but had some mild fatigue.,Neutral
+36,207,3.7,"It is fine, does the job but nothing special.",Neutral
+36,168,3.2,"It is fine, does the job but nothing special.",Neutral
+36,136,3.1,"It is fine, does the job but nothing special.",Neutral
+36,3,3.6,It worked okay but took a long time to see results.,Neutral
+36,171,3.6,Decent effectiveness but had some mild fatigue.,Neutral
+36,210,3.2,"It is fine, does the job but nothing special.",Neutral
+36,142,3.3,Decent effectiveness but had some mild fatigue.,Neutral
+36,77,3.6,Decent effectiveness but had some mild fatigue.,Neutral
+36,239,2.8,Decent effectiveness but had some mild fatigue.,Neutral
+37,30,2.8,"Average medicine, symptoms improved slightly.",Neutral
+37,228,3.1,"It is fine, does the job but nothing special.",Neutral
+37,28,3.4,It worked okay but took a long time to see results.,Neutral
+37,191,3.7,It worked okay but took a long time to see results.,Neutral
+37,142,4.2,This medicine is highly effective and helped me recover fast.,Positive
+37,40,3.9,It worked okay but took a long time to see results.,Neutral
+37,70,3.4,"It is fine, does the job but nothing special.",Neutral
+37,73,4.5,This medicine is highly effective and helped me recover fast.,Positive
+37,155,3.0,Decent effectiveness but had some mild fatigue.,Neutral
+38,176,3.5,"Average medicine, symptoms improved slightly.",Neutral
+38,163,3.4,"Standard medication, neither outstanding nor bad.",Neutral
+38,219,3.7,It worked okay but took a long time to see results.,Neutral
+38,68,3.1,"Standard medication, neither outstanding nor bad.",Neutral
+38,130,3.8,"Standard medication, neither outstanding nor bad.",Neutral
+38,126,4.3,"Great relief from symptoms, would recommend to others.",Positive
+38,65,3.4,Decent effectiveness but had some mild fatigue.,Neutral
+38,232,3.7,It worked okay but took a long time to see results.,Neutral
+39,109,3.8,"It is fine, does the job but nothing special.",Neutral
+39,213,3.3,Decent effectiveness but had some mild fatigue.,Neutral
+39,71,4.6,"Worked exactly as expected, highly recommend.",Positive
+39,12,4.5,This medicine is highly effective and helped me recover fast.,Positive
+39,1,4.5,"Very satisfied with this medication, minor side effects but worth it.",Positive
+39,86,3.1,"Standard medication, neither outstanding nor bad.",Neutral
+39,198,3.5,Decent effectiveness but had some mild fatigue.,Neutral
+39,34,3.7,Decent effectiveness but had some mild fatigue.,Neutral
+39,164,4.2,This medicine is highly effective and helped me recover fast.,Positive
+39,251,4.0,"Great relief from symptoms, would recommend to others.",Positive
+39,68,4.6,"Great relief from symptoms, would recommend to others.",Positive
+39,42,3.1,"Average medicine, symptoms improved slightly.",Neutral
+39,190,3.9,"Average medicine, symptoms improved slightly.",Neutral
+39,114,3.6,"It is fine, does the job but nothing special.",Neutral
+39,142,4.6,Excellent response! My symptoms cleared up in a few days.,Positive
+40,20,4.1,This medicine is highly effective and helped me recover fast.,Positive
+40,242,3.1,Decent effectiveness but had some mild fatigue.,Neutral
+40,227,3.2,"Standard medication, neither outstanding nor bad.",Neutral
+40,177,2.4,"Extremely slow recovery, not effective.",Negative
+40,232,3.2,It worked okay but took a long time to see results.,Neutral
+40,39,3.1,Decent effectiveness but had some mild fatigue.,Neutral
+41,142,3.6,"Standard medication, neither outstanding nor bad.",Neutral
+41,38,3.7,"Average medicine, symptoms improved slightly.",Neutral
+41,111,4.4,"Worked exactly as expected, highly recommend.",Positive
+41,33,4.0,"Great relief from symptoms, would recommend to others.",Positive
+41,11,4.2,"Great relief from symptoms, would recommend to others.",Positive
+41,79,3.1,"Standard medication, neither outstanding nor bad.",Neutral
+41,94,3.7,"Standard medication, neither outstanding nor bad.",Neutral
+41,231,2.8,It worked okay but took a long time to see results.,Neutral
+41,239,4.4,"Great relief from symptoms, would recommend to others.",Positive
+41,204,4.1,"Very satisfied with this medication, minor side effects but worth it.",Positive
+41,249,3.3,It worked okay but took a long time to see results.,Neutral
+41,221,2.6,"Average medicine, symptoms improved slightly.",Neutral
+41,92,4.2,"Very satisfied with this medication, minor side effects but worth it.",Positive
+41,54,3.4,Decent effectiveness but had some mild fatigue.,Neutral
+42,200,4.1,"Very satisfied with this medication, minor side effects but worth it.",Positive
+42,144,2.7,Decent effectiveness but had some mild fatigue.,Neutral
+42,227,3.2,It worked okay but took a long time to see results.,Neutral
+42,224,3.5,"Average medicine, symptoms improved slightly.",Neutral
+42,105,3.5,"Average medicine, symptoms improved slightly.",Neutral
+42,250,3.3,"Standard medication, neither outstanding nor bad.",Neutral
+42,159,3.8,"It is fine, does the job but nothing special.",Neutral
+42,192,3.0,It worked okay but took a long time to see results.,Neutral
+42,40,3.4,"Average medicine, symptoms improved slightly.",Neutral
+42,237,3.6,It worked okay but took a long time to see results.,Neutral
+43,226,3.8,It worked okay but took a long time to see results.,Neutral
+43,106,3.9,"Standard medication, neither outstanding nor bad.",Neutral
+43,7,2.9,"Average medicine, symptoms improved slightly.",Neutral
+43,46,2.7,"It is fine, does the job but nothing special.",Neutral
+43,189,4.1,"Worked exactly as expected, highly recommend.",Positive
+43,237,3.7,"It is fine, does the job but nothing special.",Neutral
+43,86,3.1,Decent effectiveness but had some mild fatigue.,Neutral
+44,41,4.3,Excellent response! My symptoms cleared up in a few days.,Positive
+44,202,3.6,Decent effectiveness but had some mild fatigue.,Neutral
+44,180,4.1,"Very satisfied with this medication, minor side effects but worth it.",Positive
+44,28,3.5,Decent effectiveness but had some mild fatigue.,Neutral
+44,98,4.5,"Great relief from symptoms, would recommend to others.",Positive
+44,224,5.0,"Great relief from symptoms, would recommend to others.",Positive
+44,10,3.4,It worked okay but took a long time to see results.,Neutral
+44,220,4.0,This medicine is highly effective and helped me recover fast.,Positive
+44,121,3.8,"Average medicine, symptoms improved slightly.",Neutral
+45,90,4.2,Excellent response! My symptoms cleared up in a few days.,Positive
+45,79,3.0,"Standard medication, neither outstanding nor bad.",Neutral
+45,211,3.8,It worked okay but took a long time to see results.,Neutral
+45,204,4.0,This medicine is highly effective and helped me recover fast.,Positive
+45,224,2.6,Decent effectiveness but had some mild fatigue.,Neutral
+45,59,2.9,"It is fine, does the job but nothing special.",Neutral
+45,58,2.5,"Had an allergic reaction, had to stop immediately.",Negative
+45,7,3.4,"It is fine, does the job but nothing special.",Neutral
+45,169,3.9,"Standard medication, neither outstanding nor bad.",Neutral
+45,50,4.3,"Worked exactly as expected, highly recommend.",Positive
+45,103,3.5,"It is fine, does the job but nothing special.",Neutral
+45,85,4.3,"Very satisfied with this medication, minor side effects but worth it.",Positive
+46,90,2.8,"Average medicine, symptoms improved slightly.",Neutral
+46,165,2.6,"Standard medication, neither outstanding nor bad.",Neutral
+46,131,3.5,It worked okay but took a long time to see results.,Neutral
+46,103,3.7,Decent effectiveness but had some mild fatigue.,Neutral
+46,174,3.5,"It is fine, does the job but nothing special.",Neutral
+46,252,2.5,Felt dizzy and had bad side effects after taking it.,Negative
+46,216,3.5,Decent effectiveness but had some mild fatigue.,Neutral
+46,138,2.8,"Standard medication, neither outstanding nor bad.",Neutral
+46,85,3.8,"It is fine, does the job but nothing special.",Neutral
+47,46,3.7,"Standard medication, neither outstanding nor bad.",Neutral
+47,149,3.0,Decent effectiveness but had some mild fatigue.,Neutral
+47,247,3.2,It worked okay but took a long time to see results.,Neutral
+47,252,3.0,"Average medicine, symptoms improved slightly.",Neutral
+47,68,3.5,"It is fine, does the job but nothing special.",Neutral
+47,10,5.0,"Great relief from symptoms, would recommend to others.",Positive
+47,28,3.0,It worked okay but took a long time to see results.,Neutral
+47,153,3.8,It worked okay but took a long time to see results.,Neutral
+47,112,3.2,"Average medicine, symptoms improved slightly.",Neutral
+48,156,3.1,Decent effectiveness but had some mild fatigue.,Neutral
+48,252,3.4,"Average medicine, symptoms improved slightly.",Neutral
+48,131,3.0,"Average medicine, symptoms improved slightly.",Neutral
+48,30,3.2,Decent effectiveness but had some mild fatigue.,Neutral
+48,99,2.9,Decent effectiveness but had some mild fatigue.,Neutral
+48,231,4.5,"Very satisfied with this medication, minor side effects but worth it.",Positive
+48,148,3.5,It worked okay but took a long time to see results.,Neutral
+48,49,3.2,It worked okay but took a long time to see results.,Neutral
+48,66,3.6,"It is fine, does the job but nothing special.",Neutral
+48,12,3.4,"It is fine, does the job but nothing special.",Neutral
+48,182,3.4,"Average medicine, symptoms improved slightly.",Neutral
+49,237,3.8,"Average medicine, symptoms improved slightly.",Neutral
+49,207,3.9,"It is fine, does the job but nothing special.",Neutral
+49,138,3.2,"Standard medication, neither outstanding nor bad.",Neutral
+49,176,3.2,"Average medicine, symptoms improved slightly.",Neutral
+49,185,3.4,"Standard medication, neither outstanding nor bad.",Neutral
+49,241,2.3,"Not satisfied, too expensive and ineffective.",Negative
+49,190,2.7,Decent effectiveness but had some mild fatigue.,Neutral
+49,189,4.2,This medicine is highly effective and helped me recover fast.,Positive
+49,172,5.0,"Worked exactly as expected, highly recommend.",Positive
+49,51,3.4,It worked okay but took a long time to see results.,Neutral
+49,94,3.8,"It is fine, does the job but nothing special.",Neutral
+49,111,3.7,It worked okay but took a long time to see results.,Neutral
+49,18,5.0,"Worked exactly as expected, highly recommend.",Positive
+50,218,4.1,This medicine is highly effective and helped me recover fast.,Positive
+50,32,3.4,Decent effectiveness but had some mild fatigue.,Neutral
+50,185,3.0,"Standard medication, neither outstanding nor bad.",Neutral
+50,231,2.7,"It is fine, does the job but nothing special.",Neutral
+50,77,4.6,"Great relief from symptoms, would recommend to others.",Positive
+50,130,3.1,"It is fine, does the job but nothing special.",Neutral
+50,80,2.8,"It is fine, does the job but nothing special.",Neutral
+50,171,4.2,"Very satisfied with this medication, minor side effects but worth it.",Positive
+50,105,3.0,It worked okay but took a long time to see results.,Neutral
+50,84,4.3,"Worked exactly as expected, highly recommend.",Positive
+50,104,3.9,It worked okay but took a long time to see results.,Neutral
+50,179,3.5,Decent effectiveness but had some mild fatigue.,Neutral
+50,76,5.0,Excellent response! My symptoms cleared up in a few days.,Positive
+50,142,3.5,"Standard medication, neither outstanding nor bad.",Neutral
+50,33,3.1,"It is fine, does the job but nothing special.",Neutral
+51,241,4.3,"Very satisfied with this medication, minor side effects but worth it.",Positive
+51,98,3.8,It worked okay but took a long time to see results.,Neutral
+51,174,3.0,"It is fine, does the job but nothing special.",Neutral
+51,192,3.4,It worked okay but took a long time to see results.,Neutral
+51,232,3.1,"Average medicine, symptoms improved slightly.",Neutral
+51,45,2.8,"It is fine, does the job but nothing special.",Neutral
+51,158,4.0,"Great relief from symptoms, would recommend to others.",Positive
+51,146,4.5,"Worked exactly as expected, highly recommend.",Positive
+51,78,2.8,"Standard medication, neither outstanding nor bad.",Neutral
+51,104,3.8,It worked okay but took a long time to see results.,Neutral
+51,141,3.2,"It is fine, does the job but nothing special.",Neutral
+51,214,3.3,Decent effectiveness but had some mild fatigue.,Neutral
+51,1,3.2,Decent effectiveness but had some mild fatigue.,Neutral
+51,74,3.1,"Average medicine, symptoms improved slightly.",Neutral
+51,54,3.5,Decent effectiveness but had some mild fatigue.,Neutral
+52,114,3.1,"Average medicine, symptoms improved slightly.",Neutral
+52,173,3.6,It worked okay but took a long time to see results.,Neutral
+52,55,3.5,"Standard medication, neither outstanding nor bad.",Neutral
+52,131,3.4,It worked okay but took a long time to see results.,Neutral
+52,122,3.0,"Standard medication, neither outstanding nor bad.",Neutral
+52,204,3.2,"Standard medication, neither outstanding nor bad.",Neutral
+52,231,3.9,"Average medicine, symptoms improved slightly.",Neutral
+52,246,3.8,Decent effectiveness but had some mild fatigue.,Neutral
+52,189,3.0,Decent effectiveness but had some mild fatigue.,Neutral
+52,44,3.5,"Average medicine, symptoms improved slightly.",Neutral
+52,169,3.9,"Average medicine, symptoms improved slightly.",Neutral
+52,22,2.7,It worked okay but took a long time to see results.,Neutral
+53,210,3.8,"Average medicine, symptoms improved slightly.",Neutral
+53,244,3.2,Decent effectiveness but had some mild fatigue.,Neutral
+53,193,3.8,"Average medicine, symptoms improved slightly.",Neutral
+53,61,3.1,"Average medicine, symptoms improved slightly.",Neutral
+53,173,2.6,"Standard medication, neither outstanding nor bad.",Neutral
+53,80,2.7,"Average medicine, symptoms improved slightly.",Neutral
+54,7,3.5,It worked okay but took a long time to see results.,Neutral
+54,12,3.6,"Average medicine, symptoms improved slightly.",Neutral
+54,63,3.0,"It is fine, does the job but nothing special.",Neutral
+54,252,3.8,"It is fine, does the job but nothing special.",Neutral
+54,122,2.7,"Standard medication, neither outstanding nor bad.",Neutral
+54,157,3.5,"Standard medication, neither outstanding nor bad.",Neutral
+54,218,2.9,"It is fine, does the job but nothing special.",Neutral
+55,227,3.2,"Standard medication, neither outstanding nor bad.",Neutral
+55,162,3.5,"Standard medication, neither outstanding nor bad.",Neutral
+55,148,3.1,Decent effectiveness but had some mild fatigue.,Neutral
+55,50,3.3,Decent effectiveness but had some mild fatigue.,Neutral
+55,184,4.0,Excellent response! My symptoms cleared up in a few days.,Positive
+55,179,3.2,"It is fine, does the job but nothing special.",Neutral
+55,99,3.9,It worked okay but took a long time to see results.,Neutral
+55,127,2.9,"It is fine, does the job but nothing special.",Neutral
+55,103,3.8,"It is fine, does the job but nothing special.",Neutral
+55,63,4.2,"Very satisfied with this medication, minor side effects but worth it.",Positive
+55,38,2.3,"Extremely slow recovery, not effective.",Negative
+56,57,3.1,"Standard medication, neither outstanding nor bad.",Neutral
+56,46,3.8,It worked okay but took a long time to see results.,Neutral
+56,206,3.4,Decent effectiveness but had some mild fatigue.,Neutral
+56,246,3.7,"Standard medication, neither outstanding nor bad.",Neutral
+56,179,3.2,It worked okay but took a long time to see results.,Neutral
+56,133,3.5,Decent effectiveness but had some mild fatigue.,Neutral
+56,119,3.4,"It is fine, does the job but nothing special.",Neutral
+56,13,4.1,"Worked exactly as expected, highly recommend.",Positive
+56,143,3.6,It worked okay but took a long time to see results.,Neutral
+56,64,3.7,It worked okay but took a long time to see results.,Neutral
+56,235,3.3,Decent effectiveness but had some mild fatigue.,Neutral
+57,206,3.3,Decent effectiveness but had some mild fatigue.,Neutral
+57,119,3.3,It worked okay but took a long time to see results.,Neutral
+57,171,3.7,It worked okay but took a long time to see results.,Neutral
+57,136,3.3,"Standard medication, neither outstanding nor bad.",Neutral
+57,144,3.6,"Standard medication, neither outstanding nor bad.",Neutral
+57,153,4.5,"Great relief from symptoms, would recommend to others.",Positive
+57,82,3.9,"It is fine, does the job but nothing special.",Neutral
+58,115,4.3,"Worked exactly as expected, highly recommend.",Positive
+58,230,4.1,"Great relief from symptoms, would recommend to others.",Positive
+58,41,3.3,"Standard medication, neither outstanding nor bad.",Neutral
+58,191,2.5,Felt dizzy and had bad side effects after taking it.,Negative
+58,221,4.0,"Worked exactly as expected, highly recommend.",Positive
+58,122,2.6,"Standard medication, neither outstanding nor bad.",Neutral
+58,116,4.3,Excellent response! My symptoms cleared up in a few days.,Positive
+58,67,3.5,Decent effectiveness but had some mild fatigue.,Neutral
+58,193,4.3,"Great relief from symptoms, would recommend to others.",Positive
+58,64,3.7,"It is fine, does the job but nothing special.",Neutral
+58,216,3.4,"Standard medication, neither outstanding nor bad.",Neutral
+58,164,3.9,"Average medicine, symptoms improved slightly.",Neutral
+58,71,2.4,Felt dizzy and had bad side effects after taking it.,Negative
+59,113,3.6,"It is fine, does the job but nothing special.",Neutral
+59,20,4.9,This medicine is highly effective and helped me recover fast.,Positive
+59,183,2.8,Decent effectiveness but had some mild fatigue.,Neutral
+59,74,4.1,This medicine is highly effective and helped me recover fast.,Positive
+59,61,3.7,"Standard medication, neither outstanding nor bad.",Neutral
+59,70,3.3,"Average medicine, symptoms improved slightly.",Neutral
+59,86,3.8,It worked okay but took a long time to see results.,Neutral
+59,82,4.6,Excellent response! My symptoms cleared up in a few days.,Positive
+59,229,3.6,"It is fine, does the job but nothing special.",Neutral
+60,60,3.6,"It is fine, does the job but nothing special.",Neutral
+60,99,3.3,"Standard medication, neither outstanding nor bad.",Neutral
+60,178,3.1,"Standard medication, neither outstanding nor bad.",Neutral
+60,40,3.9,"Standard medication, neither outstanding nor bad.",Neutral
+60,181,3.1,"Average medicine, symptoms improved slightly.",Neutral
+60,55,3.5,Decent effectiveness but had some mild fatigue.,Neutral
+60,17,3.3,Decent effectiveness but had some mild fatigue.,Neutral
+61,139,3.7,Decent effectiveness but had some mild fatigue.,Neutral
+61,120,3.7,"It is fine, does the job but nothing special.",Neutral
+61,107,4.0,"Worked exactly as expected, highly recommend.",Positive
+61,16,3.2,Decent effectiveness but had some mild fatigue.,Neutral
+61,53,3.4,"Standard medication, neither outstanding nor bad.",Neutral
+61,214,3.0,It worked okay but took a long time to see results.,Neutral
+61,108,3.3,Decent effectiveness but had some mild fatigue.,Neutral
+61,100,3.7,It worked okay but took a long time to see results.,Neutral
+61,232,3.9,Decent effectiveness but had some mild fatigue.,Neutral
+61,198,3.0,It worked okay but took a long time to see results.,Neutral
+62,2,4.9,"Great relief from symptoms, would recommend to others.",Positive
+62,242,4.2,"Worked exactly as expected, highly recommend.",Positive
+62,91,3.7,Decent effectiveness but had some mild fatigue.,Neutral
+62,77,4.4,"Very satisfied with this medication, minor side effects but worth it.",Positive
+62,193,3.1,"Standard medication, neither outstanding nor bad.",Neutral
+62,100,2.9,"Average medicine, symptoms improved slightly.",Neutral
+62,219,2.6,Decent effectiveness but had some mild fatigue.,Neutral
+62,229,4.2,This medicine is highly effective and helped me recover fast.,Positive
+62,245,3.8,"Standard medication, neither outstanding nor bad.",Neutral
+62,214,3.5,"Average medicine, symptoms improved slightly.",Neutral
+62,108,3.6,Decent effectiveness but had some mild fatigue.,Neutral
+62,138,2.9,Decent effectiveness but had some mild fatigue.,Neutral
+63,70,4.7,"Worked exactly as expected, highly recommend.",Positive
+63,112,3.6,"Average medicine, symptoms improved slightly.",Neutral
+63,125,3.6,"Standard medication, neither outstanding nor bad.",Neutral
+63,8,3.9,It worked okay but took a long time to see results.,Neutral
+63,100,3.7,Decent effectiveness but had some mild fatigue.,Neutral
+63,87,3.6,"Standard medication, neither outstanding nor bad.",Neutral
+63,172,3.1,"It is fine, does the job but nothing special.",Neutral
+63,174,3.7,Decent effectiveness but had some mild fatigue.,Neutral
+64,236,4.4,Excellent response! My symptoms cleared up in a few days.,Positive
+64,33,4.2,"Great relief from symptoms, would recommend to others.",Positive
+64,252,4.3,This medicine is highly effective and helped me recover fast.,Positive
+64,160,3.2,"It is fine, does the job but nothing special.",Neutral
+64,137,3.0,"Standard medication, neither outstanding nor bad.",Neutral
+64,7,3.4,Decent effectiveness but had some mild fatigue.,Neutral
+64,233,3.5,It worked okay but took a long time to see results.,Neutral
+64,101,4.0,"Very satisfied with this medication, minor side effects but worth it.",Positive
+64,152,2.7,Decent effectiveness but had some mild fatigue.,Neutral
+64,145,4.3,Excellent response! My symptoms cleared up in a few days.,Positive
+64,170,3.4,"Average medicine, symptoms improved slightly.",Neutral
+64,22,3.3,Decent effectiveness but had some mild fatigue.,Neutral
+65,47,3.0,"It is fine, does the job but nothing special.",Neutral
+65,13,2.7,"Average medicine, symptoms improved slightly.",Neutral
+65,67,3.9,"Average medicine, symptoms improved slightly.",Neutral
+65,98,3.5,"Average medicine, symptoms improved slightly.",Neutral
+65,84,2.9,"Average medicine, symptoms improved slightly.",Neutral
+65,55,2.9,It worked okay but took a long time to see results.,Neutral
+65,117,4.3,"Very satisfied with this medication, minor side effects but worth it.",Positive
+65,87,4.3,This medicine is highly effective and helped me recover fast.,Positive
+65,195,3.4,"Standard medication, neither outstanding nor bad.",Neutral
+65,226,2.7,"Standard medication, neither outstanding nor bad.",Neutral
+65,72,3.4,"Standard medication, neither outstanding nor bad.",Neutral
+65,193,3.4,It worked okay but took a long time to see results.,Neutral
+66,121,2.2,"Extremely slow recovery, not effective.",Negative
+66,5,3.5,"Standard medication, neither outstanding nor bad.",Neutral
+66,192,3.4,"Average medicine, symptoms improved slightly.",Neutral
+66,139,3.8,"Standard medication, neither outstanding nor bad.",Neutral
+66,14,4.4,"Worked exactly as expected, highly recommend.",Positive
+66,244,4.1,Excellent response! My symptoms cleared up in a few days.,Positive
+67,18,3.4,"Average medicine, symptoms improved slightly.",Neutral
+67,200,2.9,"Average medicine, symptoms improved slightly.",Neutral
+67,246,4.8,"Great relief from symptoms, would recommend to others.",Positive
+67,167,3.5,"Average medicine, symptoms improved slightly.",Neutral
+67,11,3.5,"It is fine, does the job but nothing special.",Neutral
+67,194,3.5,It worked okay but took a long time to see results.,Neutral
+67,8,3.6,"It is fine, does the job but nothing special.",Neutral
+67,244,3.4,Decent effectiveness but had some mild fatigue.,Neutral
+67,64,3.2,"Average medicine, symptoms improved slightly.",Neutral
+67,52,3.2,"It is fine, does the job but nothing special.",Neutral
+67,215,3.5,"Standard medication, neither outstanding nor bad.",Neutral
+67,6,3.2,Decent effectiveness but had some mild fatigue.,Neutral
+67,160,3.1,"It is fine, does the job but nothing special.",Neutral
+67,40,3.6,"Average medicine, symptoms improved slightly.",Neutral
+67,62,3.4,"Standard medication, neither outstanding nor bad.",Neutral
+68,30,4.3,Excellent response! My symptoms cleared up in a few days.,Positive
+68,145,2.2,"Extremely slow recovery, not effective.",Negative
+68,243,4.0,"Worked exactly as expected, highly recommend.",Positive
+68,56,4.1,Excellent response! My symptoms cleared up in a few days.,Positive
+68,120,2.5,"Extremely slow recovery, not effective.",Negative
+68,180,3.3,"Standard medication, neither outstanding nor bad.",Neutral
+68,66,3.3,"It is fine, does the job but nothing special.",Neutral
+68,197,2.8,"It is fine, does the job but nothing special.",Neutral
+68,95,3.1,Decent effectiveness but had some mild fatigue.,Neutral
+68,43,2.9,"It is fine, does the job but nothing special.",Neutral
+68,156,4.4,"Great relief from symptoms, would recommend to others.",Positive
+68,247,4.0,"Great relief from symptoms, would recommend to others.",Positive
+68,192,4.1,"Worked exactly as expected, highly recommend.",Positive
+68,184,3.9,"Average medicine, symptoms improved slightly.",Neutral
+68,200,2.9,"Average medicine, symptoms improved slightly.",Neutral
+69,149,3.2,"Standard medication, neither outstanding nor bad.",Neutral
+69,7,3.7,"Average medicine, symptoms improved slightly.",Neutral
+69,238,2.9,Decent effectiveness but had some mild fatigue.,Neutral
+69,80,3.9,It worked okay but took a long time to see results.,Neutral
+69,148,3.4,"It is fine, does the job but nothing special.",Neutral
+69,174,3.3,Decent effectiveness but had some mild fatigue.,Neutral
+70,20,4.9,"Great relief from symptoms, would recommend to others.",Positive
+70,152,3.7,It worked okay but took a long time to see results.,Neutral
+70,177,3.3,"Standard medication, neither outstanding nor bad.",Neutral
+70,213,4.1,This medicine is highly effective and helped me recover fast.,Positive
+70,161,3.0,Decent effectiveness but had some mild fatigue.,Neutral
+70,63,3.8,It worked okay but took a long time to see results.,Neutral
+70,27,3.8,"Average medicine, symptoms improved slightly.",Neutral
+70,179,3.3,Decent effectiveness but had some mild fatigue.,Neutral
+71,201,3.7,"It is fine, does the job but nothing special.",Neutral
+71,11,2.9,"Standard medication, neither outstanding nor bad.",Neutral
+71,89,4.0,Excellent response! My symptoms cleared up in a few days.,Positive
+71,137,3.4,"It is fine, does the job but nothing special.",Neutral
+71,110,3.2,It worked okay but took a long time to see results.,Neutral
+71,170,4.0,Excellent response! My symptoms cleared up in a few days.,Positive
+71,95,3.1,"It is fine, does the job but nothing special.",Neutral
+71,18,2.8,Decent effectiveness but had some mild fatigue.,Neutral
+71,130,2.7,It worked okay but took a long time to see results.,Neutral
+71,166,3.8,"It is fine, does the job but nothing special.",Neutral
+71,88,2.9,It worked okay but took a long time to see results.,Neutral
+71,4,4.4,"Worked exactly as expected, highly recommend.",Positive
+71,218,2.5,"Not satisfied, too expensive and ineffective.",Negative
+71,108,4.3,"Very satisfied with this medication, minor side effects but worth it.",Positive
+72,246,3.6,"Average medicine, symptoms improved slightly.",Neutral
+72,93,3.5,"It is fine, does the job but nothing special.",Neutral
+72,163,3.2,It worked okay but took a long time to see results.,Neutral
+72,229,3.7,Decent effectiveness but had some mild fatigue.,Neutral
+72,213,3.5,"Average medicine, symptoms improved slightly.",Neutral
+72,118,5.0,This medicine is highly effective and helped me recover fast.,Positive
+72,182,3.6,Decent effectiveness but had some mild fatigue.,Neutral
+72,40,3.6,It worked okay but took a long time to see results.,Neutral
+72,112,3.3,Decent effectiveness but had some mild fatigue.,Neutral
+72,46,3.5,"Average medicine, symptoms improved slightly.",Neutral
+72,188,3.7,"Average medicine, symptoms improved slightly.",Neutral
+73,112,2.6,It worked okay but took a long time to see results.,Neutral
+73,212,2.8,Decent effectiveness but had some mild fatigue.,Neutral
+73,188,3.9,"It is fine, does the job but nothing special.",Neutral
+73,152,3.6,"Average medicine, symptoms improved slightly.",Neutral
+73,69,3.4,"It is fine, does the job but nothing special.",Neutral
+73,83,3.5,"It is fine, does the job but nothing special.",Neutral
+73,219,3.7,"Standard medication, neither outstanding nor bad.",Neutral
+73,63,3.2,It worked okay but took a long time to see results.,Neutral
+73,213,3.1,It worked okay but took a long time to see results.,Neutral
+73,240,3.6,It worked okay but took a long time to see results.,Neutral
+73,23,3.0,Decent effectiveness but had some mild fatigue.,Neutral
+73,72,3.7,"Average medicine, symptoms improved slightly.",Neutral
+74,146,2.6,"Average medicine, symptoms improved slightly.",Neutral
+74,157,4.0,"Great relief from symptoms, would recommend to others.",Positive
+74,172,4.7,"Great relief from symptoms, would recommend to others.",Positive
+74,98,3.6,"Standard medication, neither outstanding nor bad.",Neutral
+74,87,4.0,"Worked exactly as expected, highly recommend.",Positive
+74,8,4.3,This medicine is highly effective and helped me recover fast.,Positive
+74,127,4.0,"Very satisfied with this medication, minor side effects but worth it.",Positive
+74,218,2.6,"Average medicine, symptoms improved slightly.",Neutral
+74,84,2.9,Decent effectiveness but had some mild fatigue.,Neutral
+74,47,3.2,It worked okay but took a long time to see results.,Neutral
+74,125,3.5,It worked okay but took a long time to see results.,Neutral
+74,55,3.8,"Average medicine, symptoms improved slightly.",Neutral
+75,72,3.1,"It is fine, does the job but nothing special.",Neutral
+75,226,3.6,"Standard medication, neither outstanding nor bad.",Neutral
+75,153,3.1,"It is fine, does the job but nothing special.",Neutral
+75,180,3.2,It worked okay but took a long time to see results.,Neutral
+75,71,2.8,It worked okay but took a long time to see results.,Neutral
+75,143,3.0,"It is fine, does the job but nothing special.",Neutral
+75,3,2.8,"Standard medication, neither outstanding nor bad.",Neutral
+75,133,3.0,"Standard medication, neither outstanding nor bad.",Neutral
+75,243,4.0,This medicine is highly effective and helped me recover fast.,Positive
+75,49,3.0,"Standard medication, neither outstanding nor bad.",Neutral
+76,126,4.8,"Great relief from symptoms, would recommend to others.",Positive
+76,143,3.7,"Average medicine, symptoms improved slightly.",Neutral
+76,195,3.6,"Average medicine, symptoms improved slightly.",Neutral
+76,62,3.1,Decent effectiveness but had some mild fatigue.,Neutral
+76,177,3.9,"It is fine, does the job but nothing special.",Neutral
+76,122,3.2,It worked okay but took a long time to see results.,Neutral
+76,166,3.6,"Standard medication, neither outstanding nor bad.",Neutral
+76,183,4.8,"Very satisfied with this medication, minor side effects but worth it.",Positive
+76,115,3.5,"Average medicine, symptoms improved slightly.",Neutral
+76,203,4.1,"Great relief from symptoms, would recommend to others.",Positive
+76,5,3.1,"It is fine, does the job but nothing special.",Neutral
+77,104,3.5,"Average medicine, symptoms improved slightly.",Neutral
+77,178,4.4,This medicine is highly effective and helped me recover fast.,Positive
+77,63,3.2,"Standard medication, neither outstanding nor bad.",Neutral
+77,79,4.4,"Very satisfied with this medication, minor side effects but worth it.",Positive
+77,170,3.9,It worked okay but took a long time to see results.,Neutral
+77,149,3.2,"Standard medication, neither outstanding nor bad.",Neutral
+77,95,3.8,"Standard medication, neither outstanding nor bad.",Neutral
+77,122,4.0,"Great relief from symptoms, would recommend to others.",Positive
+78,85,3.8,"Standard medication, neither outstanding nor bad.",Neutral
+78,91,2.7,"Standard medication, neither outstanding nor bad.",Neutral
+78,180,3.1,It worked okay but took a long time to see results.,Neutral
+78,117,4.4,"Worked exactly as expected, highly recommend.",Positive
+78,70,3.5,"It is fine, does the job but nothing special.",Neutral
+78,79,3.8,It worked okay but took a long time to see results.,Neutral
+78,65,3.6,"It is fine, does the job but nothing special.",Neutral
+78,60,2.8,Decent effectiveness but had some mild fatigue.,Neutral
+78,31,3.7,Decent effectiveness but had some mild fatigue.,Neutral
+78,185,3.8,It worked okay but took a long time to see results.,Neutral
+78,50,3.8,Decent effectiveness but had some mild fatigue.,Neutral
+78,81,4.0,This medicine is highly effective and helped me recover fast.,Positive
+78,191,3.9,Decent effectiveness but had some mild fatigue.,Neutral
+79,190,3.7,"Average medicine, symptoms improved slightly.",Neutral
+79,124,3.5,It worked okay but took a long time to see results.,Neutral
+79,71,2.7,"Standard medication, neither outstanding nor bad.",Neutral
+79,186,3.7,Decent effectiveness but had some mild fatigue.,Neutral
+79,151,3.6,"Average medicine, symptoms improved slightly.",Neutral
+79,251,3.6,It worked okay but took a long time to see results.,Neutral
+79,195,2.9,Decent effectiveness but had some mild fatigue.,Neutral
+79,135,3.0,"Standard medication, neither outstanding nor bad.",Neutral
+80,76,4.0,"Very satisfied with this medication, minor side effects but worth it.",Positive
+80,59,3.5,"Average medicine, symptoms improved slightly.",Neutral
+80,93,3.8,"It is fine, does the job but nothing special.",Neutral
+80,46,3.5,"It is fine, does the job but nothing special.",Neutral
+80,78,3.5,"Average medicine, symptoms improved slightly.",Neutral
+80,4,4.0,Excellent response! My symptoms cleared up in a few days.,Positive
+80,182,3.2,It worked okay but took a long time to see results.,Neutral
+80,137,3.5,"It is fine, does the job but nothing special.",Neutral
+81,250,3.3,It worked okay but took a long time to see results.,Neutral
+81,14,3.3,Decent effectiveness but had some mild fatigue.,Neutral
+81,142,3.3,"Average medicine, symptoms improved slightly.",Neutral
+81,75,3.6,It worked okay but took a long time to see results.,Neutral
+81,179,3.3,"Average medicine, symptoms improved slightly.",Neutral
+82,224,4.1,This medicine is highly effective and helped me recover fast.,Positive
+82,4,3.1,Decent effectiveness but had some mild fatigue.,Neutral
+82,147,3.4,Decent effectiveness but had some mild fatigue.,Neutral
+82,73,3.3,"Standard medication, neither outstanding nor bad.",Neutral
+82,121,4.2,"Worked exactly as expected, highly recommend.",Positive
+82,123,3.6,"Standard medication, neither outstanding nor bad.",Neutral
+83,248,4.0,"Worked exactly as expected, highly recommend.",Positive
+83,14,2.8,Decent effectiveness but had some mild fatigue.,Neutral
+83,65,3.6,It worked okay but took a long time to see results.,Neutral
+83,241,3.9,"Average medicine, symptoms improved slightly.",Neutral
+83,221,4.5,"Very satisfied with this medication, minor side effects but worth it.",Positive
+83,123,4.0,"Very satisfied with this medication, minor side effects but worth it.",Positive
+83,30,3.2,It worked okay but took a long time to see results.,Neutral
+84,19,4.2,"Very satisfied with this medication, minor side effects but worth it.",Positive
+84,148,4.6,"Very satisfied with this medication, minor side effects but worth it.",Positive
+84,162,3.3,It worked okay but took a long time to see results.,Neutral
+84,176,3.3,Decent effectiveness but had some mild fatigue.,Neutral
+84,14,4.2,"Worked exactly as expected, highly recommend.",Positive
+84,39,4.3,"Worked exactly as expected, highly recommend.",Positive
+84,208,3.2,"It is fine, does the job but nothing special.",Neutral
+84,145,3.3,"It is fine, does the job but nothing special.",Neutral
+84,243,3.4,Decent effectiveness but had some mild fatigue.,Neutral
+84,78,2.8,"Average medicine, symptoms improved slightly.",Neutral
+84,22,3.0,"It is fine, does the job but nothing special.",Neutral
+84,64,3.0,"It is fine, does the job but nothing special.",Neutral
+85,153,3.1,Decent effectiveness but had some mild fatigue.,Neutral
+85,203,3.5,"Standard medication, neither outstanding nor bad.",Neutral
+85,159,3.6,Decent effectiveness but had some mild fatigue.,Neutral
+85,58,4.3,This medicine is highly effective and helped me recover fast.,Positive
+85,199,3.0,"It is fine, does the job but nothing special.",Neutral
+85,134,4.0,This medicine is highly effective and helped me recover fast.,Positive
+85,98,3.4,"It is fine, does the job but nothing special.",Neutral
+85,116,3.5,"Standard medication, neither outstanding nor bad.",Neutral
+85,233,3.8,"Average medicine, symptoms improved slightly.",Neutral
+85,114,2.9,"Standard medication, neither outstanding nor bad.",Neutral
+85,77,3.7,Decent effectiveness but had some mild fatigue.,Neutral
+85,221,3.6,Decent effectiveness but had some mild fatigue.,Neutral
+85,151,3.7,It worked okay but took a long time to see results.,Neutral
+85,110,3.6,It worked okay but took a long time to see results.,Neutral
+86,246,4.7,"Very satisfied with this medication, minor side effects but worth it.",Positive
+86,190,3.2,Decent effectiveness but had some mild fatigue.,Neutral
+86,26,3.2,Decent effectiveness but had some mild fatigue.,Neutral
+86,243,3.2,"It is fine, does the job but nothing special.",Neutral
+86,196,3.2,"Standard medication, neither outstanding nor bad.",Neutral
+86,54,3.2,"It is fine, does the job but nothing special.",Neutral
+86,161,4.1,Excellent response! My symptoms cleared up in a few days.,Positive
+86,55,4.2,"Worked exactly as expected, highly recommend.",Positive
+86,68,3.2,Decent effectiveness but had some mild fatigue.,Neutral
+86,170,3.1,"It is fine, does the job but nothing special.",Neutral
+86,21,3.7,It worked okay but took a long time to see results.,Neutral
+86,41,3.2,Decent effectiveness but had some mild fatigue.,Neutral
+86,62,3.8,"Standard medication, neither outstanding nor bad.",Neutral
+86,45,3.6,"It is fine, does the job but nothing special.",Neutral
+87,105,2.7,Decent effectiveness but had some mild fatigue.,Neutral
+87,116,4.3,This medicine is highly effective and helped me recover fast.,Positive
+87,177,4.4,This medicine is highly effective and helped me recover fast.,Positive
+87,153,3.2,"It is fine, does the job but nothing special.",Neutral
+87,121,3.3,Decent effectiveness but had some mild fatigue.,Neutral
+88,74,3.6,"Standard medication, neither outstanding nor bad.",Neutral
+88,181,3.7,"Average medicine, symptoms improved slightly.",Neutral
+88,73,3.8,It worked okay but took a long time to see results.,Neutral
+88,180,4.5,Excellent response! My symptoms cleared up in a few days.,Positive
+88,221,3.4,"Standard medication, neither outstanding nor bad.",Neutral
+88,117,3.1,"It is fine, does the job but nothing special.",Neutral
+88,19,2.8,It worked okay but took a long time to see results.,Neutral
+88,176,3.1,"Average medicine, symptoms improved slightly.",Neutral
+89,151,3.5,It worked okay but took a long time to see results.,Neutral
+89,170,4.4,Excellent response! My symptoms cleared up in a few days.,Positive
+89,206,3.2,Decent effectiveness but had some mild fatigue.,Neutral
+89,240,3.6,Decent effectiveness but had some mild fatigue.,Neutral
+89,51,3.5,"It is fine, does the job but nothing special.",Neutral
+89,109,4.1,"Great relief from symptoms, would recommend to others.",Positive
+89,30,4.8,This medicine is highly effective and helped me recover fast.,Positive
+89,140,3.2,"Standard medication, neither outstanding nor bad.",Neutral
+89,58,3.3,"Average medicine, symptoms improved slightly.",Neutral
+89,166,4.0,"Worked exactly as expected, highly recommend.",Positive
+89,39,3.8,Decent effectiveness but had some mild fatigue.,Neutral
+89,233,4.4,"Very satisfied with this medication, minor side effects but worth it.",Positive
+89,69,3.8,"It is fine, does the job but nothing special.",Neutral
+89,212,3.3,It worked okay but took a long time to see results.,Neutral
+89,37,3.8,"Standard medication, neither outstanding nor bad.",Neutral
+90,203,4.1,Excellent response! My symptoms cleared up in a few days.,Positive
+90,79,3.9,"Standard medication, neither outstanding nor bad.",Neutral
+90,153,3.8,Decent effectiveness but had some mild fatigue.,Neutral
+90,192,4.0,"Worked exactly as expected, highly recommend.",Positive
+90,212,4.1,"Very satisfied with this medication, minor side effects but worth it.",Positive
+90,146,4.2,"Very satisfied with this medication, minor side effects but worth it.",Positive
+90,236,3.8,"Average medicine, symptoms improved slightly.",Neutral
+91,120,3.4,It worked okay but took a long time to see results.,Neutral
+91,177,3.6,It worked okay but took a long time to see results.,Neutral
+91,78,4.1,Excellent response! My symptoms cleared up in a few days.,Positive
+91,180,3.1,"It is fine, does the job but nothing special.",Neutral
+91,104,3.7,"Standard medication, neither outstanding nor bad.",Neutral
+91,242,3.3,"It is fine, does the job but nothing special.",Neutral
+92,21,3.5,"Standard medication, neither outstanding nor bad.",Neutral
+92,154,4.1,This medicine is highly effective and helped me recover fast.,Positive
+92,11,3.6,Decent effectiveness but had some mild fatigue.,Neutral
+92,228,3.5,Decent effectiveness but had some mild fatigue.,Neutral
+92,111,2.8,"It is fine, does the job but nothing special.",Neutral
+92,189,3.9,"Average medicine, symptoms improved slightly.",Neutral
+92,83,3.8,"Standard medication, neither outstanding nor bad.",Neutral
+92,155,4.6,"Very satisfied with this medication, minor side effects but worth it.",Positive
+92,65,3.3,"It is fine, does the job but nothing special.",Neutral
+92,7,3.6,"Average medicine, symptoms improved slightly.",Neutral
+92,24,3.6,It worked okay but took a long time to see results.,Neutral
+92,59,4.3,Excellent response! My symptoms cleared up in a few days.,Positive
+93,11,4.5,This medicine is highly effective and helped me recover fast.,Positive
+93,196,3.6,"It is fine, does the job but nothing special.",Neutral
+93,194,3.8,"Average medicine, symptoms improved slightly.",Neutral
+93,45,3.6,"It is fine, does the job but nothing special.",Neutral
+93,121,3.3,It worked okay but took a long time to see results.,Neutral
+93,133,3.6,Decent effectiveness but had some mild fatigue.,Neutral
+93,167,4.0,"Very satisfied with this medication, minor side effects but worth it.",Positive
+93,114,3.0,It worked okay but took a long time to see results.,Neutral
+93,235,3.6,"Standard medication, neither outstanding nor bad.",Neutral
+93,72,4.1,"Great relief from symptoms, would recommend to others.",Positive
+93,47,4.1,"Very satisfied with this medication, minor side effects but worth it.",Positive
+93,150,2.7,Decent effectiveness but had some mild fatigue.,Neutral
+93,112,3.2,"Average medicine, symptoms improved slightly.",Neutral
+93,163,3.7,"Average medicine, symptoms improved slightly.",Neutral
+94,90,4.3,"Very satisfied with this medication, minor side effects but worth it.",Positive
+94,105,3.5,"Standard medication, neither outstanding nor bad.",Neutral
+94,86,3.2,"Average medicine, symptoms improved slightly.",Neutral
+94,83,4.4,This medicine is highly effective and helped me recover fast.,Positive
+94,172,3.8,"Average medicine, symptoms improved slightly.",Neutral
+94,27,2.4,"Did not work for me, symptoms persisted.",Negative
+94,220,3.7,"Average medicine, symptoms improved slightly.",Neutral
+94,42,3.2,"It is fine, does the job but nothing special.",Neutral
+94,85,3.0,It worked okay but took a long time to see results.,Neutral
+94,106,3.9,Decent effectiveness but had some mild fatigue.,Neutral
+94,178,3.6,"Standard medication, neither outstanding nor bad.",Neutral
+94,127,3.2,"Standard medication, neither outstanding nor bad.",Neutral
+95,10,2.9,Decent effectiveness but had some mild fatigue.,Neutral
+95,117,3.9,"It is fine, does the job but nothing special.",Neutral
+95,23,3.8,"Standard medication, neither outstanding nor bad.",Neutral
+95,81,3.5,"Average medicine, symptoms improved slightly.",Neutral
+95,65,4.4,"Great relief from symptoms, would recommend to others.",Positive
+95,83,3.0,It worked okay but took a long time to see results.,Neutral
+95,30,2.7,It worked okay but took a long time to see results.,Neutral
+95,249,3.2,Decent effectiveness but had some mild fatigue.,Neutral
+95,198,3.5,"It is fine, does the job but nothing special.",Neutral
+95,104,3.6,"It is fine, does the job but nothing special.",Neutral
+95,222,3.4,"Standard medication, neither outstanding nor bad.",Neutral
+95,132,3.7,"It is fine, does the job but nothing special.",Neutral
+95,212,2.9,"It is fine, does the job but nothing special.",Neutral
+96,14,4.2,"Great relief from symptoms, would recommend to others.",Positive
+96,49,3.5,It worked okay but took a long time to see results.,Neutral
+96,133,4.1,Excellent response! My symptoms cleared up in a few days.,Positive
+96,93,3.7,Decent effectiveness but had some mild fatigue.,Neutral
+96,160,3.7,It worked okay but took a long time to see results.,Neutral
+96,194,3.8,"It is fine, does the job but nothing special.",Neutral
+96,128,3.7,"It is fine, does the job but nothing special.",Neutral
+96,161,3.8,"Standard medication, neither outstanding nor bad.",Neutral
+96,114,4.2,"Very satisfied with this medication, minor side effects but worth it.",Positive
+96,195,3.6,"Average medicine, symptoms improved slightly.",Neutral
+96,53,3.9,"Standard medication, neither outstanding nor bad.",Neutral
+97,113,3.5,"Standard medication, neither outstanding nor bad.",Neutral
+97,226,4.2,Excellent response! My symptoms cleared up in a few days.,Positive
+97,179,3.2,"Average medicine, symptoms improved slightly.",Neutral
+97,125,4.4,"Worked exactly as expected, highly recommend.",Positive
+97,32,3.5,"Standard medication, neither outstanding nor bad.",Neutral
+97,8,2.8,It worked okay but took a long time to see results.,Neutral
+97,250,3.6,It worked okay but took a long time to see results.,Neutral
+97,162,3.2,"Standard medication, neither outstanding nor bad.",Neutral
+97,156,3.9,"Average medicine, symptoms improved slightly.",Neutral
+98,142,3.2,Decent effectiveness but had some mild fatigue.,Neutral
+98,4,3.3,"Average medicine, symptoms improved slightly.",Neutral
+98,105,2.6,"Average medicine, symptoms improved slightly.",Neutral
+98,24,3.3,Decent effectiveness but had some mild fatigue.,Neutral
+98,58,2.3,"Did not work for me, symptoms persisted.",Negative
+98,216,2.7,Decent effectiveness but had some mild fatigue.,Neutral
+98,234,3.9,"Standard medication, neither outstanding nor bad.",Neutral
+98,30,3.9,Decent effectiveness but had some mild fatigue.,Neutral
+98,119,3.7,It worked okay but took a long time to see results.,Neutral
+99,239,3.0,Decent effectiveness but had some mild fatigue.,Neutral
+99,184,3.5,"Average medicine, symptoms improved slightly.",Neutral
+99,75,3.5,"Standard medication, neither outstanding nor bad.",Neutral
+99,131,2.9,Decent effectiveness but had some mild fatigue.,Neutral
+99,181,4.3,Excellent response! My symptoms cleared up in a few days.,Positive
+99,70,3.9,Decent effectiveness but had some mild fatigue.,Neutral
+99,107,3.4,"Standard medication, neither outstanding nor bad.",Neutral
+99,214,3.5,"Standard medication, neither outstanding nor bad.",Neutral
+99,124,3.6,It worked okay but took a long time to see results.,Neutral
+99,251,2.5,"Not satisfied, too expensive and ineffective.",Negative
+99,121,3.4,"Average medicine, symptoms improved slightly.",Neutral
+99,63,3.2,"Standard medication, neither outstanding nor bad.",Neutral
+100,49,3.0,"Standard medication, neither outstanding nor bad.",Neutral
+100,236,3.4,"Average medicine, symptoms improved slightly.",Neutral
+100,154,4.4,Excellent response! My symptoms cleared up in a few days.,Positive
+100,131,3.8,"Standard medication, neither outstanding nor bad.",Neutral
+100,192,3.2,"Standard medication, neither outstanding nor bad.",Neutral
+100,226,3.8,Decent effectiveness but had some mild fatigue.,Neutral
+100,35,4.2,"Great relief from symptoms, would recommend to others.",Positive
+100,222,5.0,This medicine is highly effective and helped me recover fast.,Positive
+100,18,3.5,It worked okay but took a long time to see results.,Neutral
+100,71,3.2,It worked okay but took a long time to see results.,Neutral
+100,198,3.8,It worked okay but took a long time to see results.,Neutral
