@@ -86,14 +86,20 @@ def predict_disease(features_dict, model_type='rf'):
     probabilities = model.predict_proba(input_df)[0]
     
     predicted_disease = disease_encoder.classes_[prediction]
-    confidence = float(probabilities[prediction] * 100)
+    
+    pred_positions = np.where(model.classes_ == prediction)[0]
+    if len(pred_positions) > 0:
+        confidence = float(probabilities[pred_positions[0]] * 100)
+    else:
+        confidence = float(np.max(probabilities) * 100)
     
     # Get top 5 predictions
     top_5_idx = np.argsort(probabilities)[-5:][::-1]
     top_5_predictions = []
     
     for idx in top_5_idx:
-        disease_name = disease_encoder.classes_[idx]
+        class_code = model.classes_[idx]
+        disease_name = disease_encoder.classes_[class_code]
         conf = float(probabilities[idx] * 100)
         top_5_predictions.append({
             'disease': disease_name,
